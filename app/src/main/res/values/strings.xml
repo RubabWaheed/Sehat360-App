@@ -1,0 +1,1430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sehat Scan 360</string>
+    <string name="tagline">Scan · Understand · Stay Healthy</string>
+    <string name="disclaimer">Screening only. Not a medical diagnosis. See a doctor if you feel unwell.</string>
+    <string name="screening_only">Screening only • Not a diagnosis</string>
+
+    <!-- generic -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="share">Share</string>
+    <string name="undo">Undo</string>
+    <string name="loading">Loading…</string>
+    <string name="deleting">Deleting…</string>
+    <string name="accept">I understand</string>
+    <string name="exit">Exit</string>
+
+    <string name="firebase_missing_title">Firebase is not set up</string>
+    <string name="firebase_missing_msg">Add your google-services.json file to the app folder, then rebuild. See README.md, section 1.</string>
+
+    <!-- auth -->
+    <string name="welcome_back">Welcome back</string>
+    <string name="login_sub">Log in to keep your scans safe and synced.</string>
+    <string name="username_or_email">Username or email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="log_in">Log in</string>
+    <string name="log_out">Log out</string>
+    <string name="log_in_or_sign_up">Log in or sign up</string>
+    <string name="create_account">Create account</string>
+    <string name="continue_guest">Continue as guest</string>
+    <string name="have_account">I already have an account</string>
+    <string name="full_name">Full name</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="phone_optional">Phone (optional)</string>
+    <string name="dob">Date of birth</string>
+    <string name="agree_terms">I agree to the Terms and Privacy Policy, and I understand this app is for screening only.</string>
+    <string name="username_available">Username is available</string>
+    <string name="verify_sent">Account created. We sent you a verification email.</string>
+    <string name="forgot_sub">Enter your email and we will send you a reset link.</string>
+    <string name="send_reset">Send reset link</string>
+    <string name="reset_sent">If this email is registered, a reset link is on its way.</string>
+    <string name="back_to_login">Back to login</string>
+    <string name="account_removed_title">Account removed</string>
+    <string name="account_removed_msg">This account was removed by the administrator. You can create a new account at any time.</string>
+
+    <!-- errors -->
+    <string name="err_name">Enter your name (2 to 50 letters).</string>
+    <string name="err_username_format">3 to 20 characters: start with a letter, then letters, numbers, dot or underscore.</string>
+    <string name="err_username_reserved">This username is not allowed.</string>
+    <string name="err_username_taken">This username is already taken.</string>
+    <string name="err_email">Enter a valid email address.</string>
+    <string name="err_email_in_use">This email is already registered.</string>
+    <string name="err_password">At least 8 characters with an uppercase letter, a lowercase letter and a number.</string>
+    <string name="err_weak_password">This password is too weak.</string>
+    <string name="err_confirm">Passwords do not match.</string>
+    <string name="err_phone">Enter 10 to 15 digits, optionally starting with +.</string>
+    <string name="err_dob_required">Select your date of birth.</string>
+    <string name="err_dob_future">Date of birth cannot be in the future.</string>
+    <string name="err_age">You must be at least 13 years old.</string>
+    <string name="err_terms">Please accept the terms to continue.</string>
+    <string name="err_login_id">Enter your username or email.</string>
+    <string name="err_pass_required">Enter your password.</string>
+    <string name="err_bad_login">Wrong username/email or password.</string>
+    <string name="err_disabled">This account has been disabled. Contact support.</string>
+    <string name="err_too_many">Too many attempts. Please wait a few minutes and try again.</string>
+    <string name="err_network">No internet connection. Please try again.</string>
+    <string name="err_generic">Something went wrong. Please try again.</string>
+    <string name="err_recent_login">Please log in again to do this.</string>
+    <string name="err_reset_offline">You need internet to reset your password.</string>
+    <string name="err_not_admin">This account is not an administrator.</string>
+    <string name="err_type_delete">Type DELETE in capital letters to confirm.</string>
+    <string name="err_camera">Could not start the camera.</string>
+    <string name="no_camera">This phone has no camera.</string>
+    <string name="no_flash">No flash on this phone. Use a bright light for a better reading.</string>
+
+    <!-- consent -->
+    <string name="consent_title">Before you start</string>
+    <string name="consent_body">Sehat Scan 360 is a screening tool. It is not a medical device and does not diagnose any disease. Results can be wrong. If you feel unwell, or have chest pain or trouble breathing, contact a doctor or emergency services right away.</string>
+
+    <!-- navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- home -->
+    <string name="hello_name">Hello, %1$s!</string>
+    <string name="good_morning">Good morning</string>
+    <string name="good_afternoon">Good afternoon</string>
+    <string name="good_evening">Good evening</string>
+    <string name="guest_name">Guest</string>
+    <string name="guest_hint">Log in to back up your scans</string>
+    <string name="health_snapshot">Health Snapshot</string>
+    <string name="snapshot_empty_title">No scan yet</string>
+    <string name="snapshot_empty_text">Take a heart rate scan to see your snapshot.</string>
+    <string name="quick_scans">Quick scans</string>
+    <string name="heart_rate_scan">Heart Rate Scan</string>
+    <string name="heart_rate_sub">Check your pulse in seconds</string>
+        <string name="recent_scans">Recent scans</string>
+    <string name="no_scans_yet">No scans yet. Tap Scan to begin.</string>
+    <string name="streak_days">%1$d day streak</string>
+    <string name="sync_local_only">Saved on this phone only (guest)</string>
+    <string name="sync_offline">Offline: scans will sync when you are back online</string>
+    <string name="sync_waiting">Waiting to sync</string>
+    <string name="sync_done">Synced %1$s</string>
+    <string name="not_synced_yet">Not synced yet</string>
+
+    <!-- scan -->
+    <string name="place_finger_help">Place your fingertip over the camera lens and the flash</string>
+    <string name="torch">Flash</string>
+    <string name="bpm">bpm</string>
+    <string name="bpm_placeholder">--</string>
+    <string name="status_place_finger">Place your finger on the camera</string>
+    <string name="status_steady">Keep your finger steady…</string>
+    <string name="status_almost">Almost done…</string>
+    <string name="camera_needed_title">Camera permission needed</string>
+    <string name="camera_needed_msg">The heart rate scan reads your pulse through the camera. Allow camera access in Settings.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="low_quality_title">Signal too weak</string>
+    <string name="low_quality_msg">We could not get a clear reading. Cover the camera and flash fully, press lightly, stay still and try again.</string>
+    <string name="retake">Retake</string>
+    <string name="signal_quality">Signal quality: %1$d%%</string>
+    <string name="hrv_experimental">Heart-rate variability: %1$d ms (experimental)</string>
+    <string name="was_resting">I was resting (seated for 5 minutes)</string>
+    <string name="chest_pain">I have chest pain or trouble breathing</string>
+    <string name="emergency_text">Please contact a doctor or emergency services now. Do not wait for an app.</string>
+    <string name="note_hint">Add a note (optional)</string>
+    <string name="scan_saved">Scan saved</string>
+    <string name="share_scan_text">My heart rate scan: %1$d bpm</string>
+
+    <!-- scan hub and new scans -->
+    <string name="scan_hub">Scan Hub</string>
+    <string name="choose_scan">Choose a scan to get started</string>
+    <string name="privacy_note">Your privacy is our priority. Sound and camera images are analysed on your phone and are never uploaded; only the result is saved.</string>
+    <string name="start">Start</string>
+    <string name="recording">Recording…</string>
+    <string name="sound_level">Sound level</string>
+    <string name="mic_needed_title">Microphone permission needed</string>
+    <string name="mic_needed_msg">This scan listens through the microphone. Allow microphone access in Settings.</string>
+    <string name="err_mic">Could not record. Close other apps that use the microphone and try again.</string>
+
+    <string name="cough_scan">Cough Scan</string>
+    <string name="cough_sub">Analyze your cough sound</string>
+    <string name="cough_help">Hold the phone about 15 to 20 cm from your mouth. Tap Start, then cough clearly 3 to 5 times. You can see the count go up while you cough.</string>
+    <string name="cough_label">Cough scan</string>
+    <string name="cough_msg">We counted %1$d cough(s) in 10 seconds.</string>
+    <string name="cough_note">Experimental. This version counts coughs and how sudden they are; it cannot tell what causes a cough. A cough that lasts more than 2 weeks, or comes with fever, blood or trouble breathing, needs a doctor.</string>
+    <string name="cough_retry_title">No clear cough heard</string>
+    <string name="cough_retry_msg">Move to a quieter place, hold the phone closer and cough clearly 3 times.</string>
+    <string name="share_cough">My cough scan: %1$d cough(s) detected</string>
+    <string name="scan_title_cough">Cough scan: %1$d cough(s)</string>
+
+    <string name="voice_check">Voice Check</string>
+    <string name="voice_sub">Assess your voice health</string>
+    <string name="voice_help">Take a deep breath, tap Start and say a long, steady “aaaah” at a comfortable volume until the timer ends.</string>
+    <string name="voice_label">Voice check</string>
+    <string name="voice_msg_green">Your voice sounded clear and steady (pitch about %1$d Hz, clarity %2$d%%).</string>
+    <string name="voice_msg_amber">Your voice sounded a little rough or unsteady today (pitch about %1$d Hz, clarity %2$d%%). Tiredness, a cold or a dry throat can cause this.</string>
+    <string name="voice_note">Experimental. A phone microphone cannot diagnose a voice problem. If hoarseness lasts more than 2 weeks, see a doctor.</string>
+    <string name="voice_retry_title">Not enough voice heard</string>
+    <string name="voice_retry_msg">Say a long steady “aaaah” for the whole 5 seconds, in a quiet room, with the phone close to your mouth.</string>
+    <string name="share_voice">My voice check: clarity %1$d%%</string>
+    <string name="scan_title_voice">Voice check</string>
+
+    <string name="eyelid_scan">Eyelid Scan</string>
+    <string name="eyelid_sub">Check for possible anemia</string>
+    <string name="eyelid_help">Gently pull your lower eyelid down. Fit the pink inner lid inside the green box, in good daylight, then tap Start.</string>
+    <string name="eyelid_hold">Hold still…</string>
+    <string name="eyelid_label">Eyelid scan</string>
+    <string name="eyelid_msg_green">The inner eyelid colour looks healthy pink.</string>
+    <string name="eyelid_msg_amber">The inner eyelid looks a little pale. Light can change this a lot, so retake it in bright daylight. If you often feel tired or dizzy, ask a doctor about a blood test.</string>
+    <string name="eyelid_note">Experimental. Colour depends on lighting and the camera. Only a blood test can show anemia.</string>
+    <string name="eyelid_retry_title">Could not read the colour</string>
+    <string name="eyelid_retry_msg">The picture was too dark, too bright or moved too much. Use daylight, hold the phone steady and keep the inner eyelid inside the box.</string>
+    <string name="share_eyelid">My eyelid scan result (screening only)</string>
+    <string name="scan_title_eyelid">Eyelid scan</string>
+
+    <string name="snapshot_summary">Based on %1$d scan(s) today. %2$s</string>
+    <string name="snap_green">Your results look normal.</string>
+    <string name="snap_amber">One or more results are a little outside the usual range. Rest and retake later.</string>
+    <string name="snap_red">One or more results are well outside the usual range. If you feel unwell, see a doctor.</string>
+
+    <!-- result words -->
+    <string name="label_low">Low</string>
+    <string name="label_normal">Normal</string>
+    <string name="label_high">High</string>
+    <string name="label_not_resting">Not at rest</string>
+    <string name="status_green">Good</string>
+    <string name="status_amber">Watch</string>
+    <string name="status_red">Attention</string>
+    <string name="status_none">Not rated</string>
+    <string name="insight_green">Your heart rate of %1$d bpm is in the usual resting range.</string>
+    <string name="insight_amber">Your heart rate of %1$d bpm is a little outside the usual resting range. Rest and measure again later.</string>
+    <string name="insight_red">Your heart rate of %1$d bpm is well outside the usual resting range. If you feel unwell, see a doctor.</string>
+    <string name="insight_none">This reading is saved but not rated, because it was not a clear resting scan.</string>
+
+    <!-- history -->
+    <string name="hr_trend">Heart rate trend (last 7 scans)</string>
+    <string name="filter_all">All</string>
+    <string name="history_empty">Nothing here yet.</string>
+    <string name="scan_title_heart">Heart rate: %1$d bpm</string>
+    <string name="scan_sub">%1$s · %2$s</string>
+    <string name="scan_deleted">Scan deleted</string>
+    <string name="confirm_delete_scan">Delete this scan?</string>
+    <string name="details_title">Scan details</string>
+    <string name="details_body">%1$s\nSignal quality: %2$d%%\nResult: %3$s\n%4$s</string>
+    <string name="save_note">Save note</string>
+    <string name="share_text">%1$s on %2$s</string>
+
+    <!-- profile -->
+    <string name="member_since">Member since %1$s</string>
+    <string name="scan_count">%1$d scans saved</string>
+    <string name="edit_name">Edit name</string>
+    <string name="theme">Theme</string>
+    <string name="change_password">Change password</string>
+    <string name="current_password">Current password</string>
+    <string name="new_password">New password</string>
+    <string name="password_changed">Password changed.</string>
+    <string name="sync_now">Sync now</string>
+    <string name="sync_guest">Log in to sync your scans.</string>
+    <string name="sync_started">Syncing…</string>
+    <string name="sync_queued">You are offline. Sync will run when internet returns.</string>
+    <string name="delete_account">Delete account</string>
+    <string name="delete_account_warning">This permanently deletes your profile and all your scans from the cloud and from this phone, and frees your username. It cannot be undone.</string>
+    <string name="type_delete">Type DELETE to confirm</string>
+    <string-array name="theme_options">
+        <item>Follow system</item>
+        <item>Light</item>
+        <item>Dark</item>
+    </string-array>
+
+    <!-- admin -->
+    <string name="admin_portal">Admin portal</string>
+    <string name="audit_log">Audit log</string>
+    <string name="audit_empty">No admin actions recorded yet.</string>
+    <string name="stat_users">Users</string>
+    <string name="stat_scans">User scans</string>
+    <string name="search_users">Search name, username or email</string>
+    <string name="no_users">No users found.</string>
+    <string name="no_scans_admin">No scans.</string>
+    <string name="user_gone">This user no longer exists.</string>
+    <string name="password_not_shown">Passwords are never shown. Firebase stores only a secure hash.</string>
+    <string name="disable_account">Disable account</string>
+    <string name="enable_account">Enable account</string>
+    <string name="admin_password">Your admin password</string>
+    <string name="delete_user_title">Delete this user permanently?</string>
+    <string name="delete_user_msg">All their data is erased and their username becomes free. Enter your admin password to confirm.</string>
+    <string name="user_deleted">User deleted.</string>
+
+    <!-- ===== Verdict / snapshot ===== -->
+    <string name="verdict_green">Looking good</string>
+    <string name="verdict_amber">Keep an eye on it</string>
+    <string name="verdict_red">See a doctor soon</string>
+    <string name="verdict_none">No verdict yet</string>
+    <string name="verdict_sub">Based on %1$d scan(s) · %2$d%% confidence</string>
+    <string name="verdict_none_sub">Take a scan to get your first verdict.</string>
+    <string name="snapshot_tap">%1$d scan(s) · %2$d%% confidence · tap for details</string>
+    <string name="why_we_say">Why we say this</string>
+    <string name="what_next">What to do next</string>
+    <string name="call_emergency">Call emergency number</string>
+    <string name="emergency_number">1122</string>
+    <string name="todays_scans">Latest scans (last 24 h)</string>
+    <string name="not_scanned_today">Not scanned yet: %1$s</string>
+    <string name="tap_to_scan">Tap to scan</string>
+    <string name="take_scan">Take a scan</string>
+    <string name="value_bpm">%1$d bpm</string>
+    <string name="value_coughs">%1$d coughs</string>
+    <string name="value_percent">%1$d%%</string>
+    <string name="quality_short">quality %1$d%%</string>
+    <string name="download_report">Download report (PDF)</string>
+    <string name="report_title">Health report</string>
+    <string name="err_report">Could not create the report.</string>
+
+    <string name="r_heart_ok">Your heart rate (%1$d bpm) is in the normal range.</string>
+    <string name="r_heart_high">Your heart rate (%1$d bpm) is a little high.</string>
+    <string name="r_heart_low">Your heart rate (%1$d bpm) is a little low.</string>
+    <string name="r_heart_very_high">Your heart rate (%1$d bpm) is very high.</string>
+    <string name="r_heart_very_low">Your heart rate (%1$d bpm) is very low.</string>
+    <string name="r_chest_pain">You reported chest pain. This needs attention.</string>
+    <string name="r_cough_ok">Only %1$d cough(s) were heard. That is normal.</string>
+    <string name="r_cough_many">%1$d coughs were heard, which is more than usual.</string>
+    <string name="r_cough_severe">%1$d coughs were heard, which is a lot.</string>
+    <string name="r_eyelid_ok">Your eyelid colour looks healthy.</string>
+    <string name="r_eyelid_pale">Your eyelid check shows some signs of paleness. This is only a rough screening.</string>
+    <string name="r_voice_ok">Your voice sounds clear and steady.</string>
+    <string name="r_voice_rough">Your voice sounds rough or unsteady.</string>
+    <string name="r_trend_up">Your heart rate is %1$d bpm higher than your recent average.</string>
+    <string name="r_trend_down">Your heart rate is %1$d bpm lower than your recent average.</string>
+
+    <string name="s_take_first_scan">Take your first scan to get a verdict.</string>
+    <string name="s_call_now">Call emergency services now.</string>
+    <string name="s_see_doctor">See a doctor as soon as you can.</string>
+    <string name="s_emergency_if_severe">If you feel faint, have chest pain or struggle to breathe, call emergency services.</string>
+    <string name="s_rest_retake">Rest for 5 minutes, then scan again.</string>
+    <string name="s_doctor_if_persist">If this keeps happening for a few days, see a doctor.</string>
+    <string name="s_keep_routine">Keep up your routine: sleep, water and movement.</string>
+    <string name="s_check_trend">Check how your numbers change over the next days.</string>
+    <string name="s_cough_two_weeks">A cough that lasts more than 2 weeks should be checked by a doctor.</string>
+    <string name="s_eyelid_daylight">Retake the eyelid scan in natural daylight.</string>
+    <string name="s_voice_rest">Rest your voice and drink water; see a doctor if hoarseness lasts over 2 weeks.</string>
+    <string name="s_scan_more">Do more scans (heart, cough, eyelid, voice) for a more reliable verdict.</string>
+
+    <!-- ===== Reminder ===== -->
+    <string name="daily_reminder">Daily check-in reminder</string>
+    <string name="reminder_on">Reminder on (around 9:00 every day).</string>
+    <string name="reminder_channel">Daily check-in</string>
+    <string name="reminder_title">Time for your check-in</string>
+    <string name="reminder_text">Take a quick scan to keep your health record up to date.</string>
+    <string name="err_notif_permission">Allow notifications to get the reminder.</string>
+
+    <!-- ===== Deleted scans / restore ===== -->
+    <string name="deleted_scans">Deleted scans</string>
+    <string name="deleted_info">Deleted scans are kept safely. To get one back, send a request. An admin must approve it.</string>
+    <string name="deleted_empty">You have no deleted scans.</string>
+    <string name="deleted_on">Deleted %1$s</string>
+    <string name="request_restore">Request restore</string>
+    <string name="request_pending">Request pending</string>
+    <string name="request_approved">Approved</string>
+    <string name="request_rejected">Rejected</string>
+    <string name="request_sent">Request sent. An admin will review it.</string>
+    <string name="edit_profile">Edit profile</string>
+
+    <!-- ===== Admin ===== -->
+    <string name="stat_guest_scans">Guest scans</string>
+    <string name="guest_activity">Guest activity</string>
+    <string name="guest_none">No guest activity yet.</string>
+    <string name="guest_day_line">%1$s\n%2$d session(s), %3$d scan(s): heart %4$d, cough %5$d, eyelid %6$d, voice %7$d</string>
+    <string name="restore_requests">Restore requests</string>
+    <string name="restore_request">Restore request</string>
+    <string name="restore_request_msg">%1$s wants to get back: %2$s</string>
+    <string name="requests_info">Users who deleted a scan can ask to get it back. Approve or reject.</string>
+    <string name="no_requests">No pending requests.</string>
+    <string name="approve">Approve</string>
+    <string name="reject">Reject</string>
+    <string name="restore_approved">Scan restored.</string>
+    <string name="restore_rejected">Request rejected.</string>
+    <string name="create_user">Create user</string>
+    <string name="create_user_info">Give the new user their password yourself. They can change it later.</string>
+    <string name="user_created">User created.</string>
+    <string name="scan_count_admin">%1$d scan(s), including ones the user deleted</string>
+    <string name="scan_details">Scan details</string>
+    <string name="deleted_by_user">deleted by user</string>
+    <string name="added_by_admin">added by admin</string>
+    <string name="delete_permanently">Delete permanently</string>
+    <string name="delete_scan_perm_msg">This removes the scan for good. It cannot be undone.</string>
+    <string name="edit">Edit</string>
+    <string name="restore">Restore</string>
+    <string name="note">Note</string>
+    <string name="phone">Phone</string>
+    <string name="dob_hint">Date of birth (DD/MM/YYYY)</string>
+    <string name="edit_user">Edit user</string>
+    <string name="add_scan">Add a scan</string>
+    <string name="add_scan_value">Value</string>
+    <string name="add_scan_hint">Heart: bpm. Cough: number of coughs. Eyelid: red share in %. Voice: clarity in %.</string>
+    <string name="err_number">Enter a valid number.</string>
+    <string name="send_reset_email">Send password reset email</string>
+    <string name="reset_sent_admin">Reset email sent to the user.</string>
+
+    <!-- eyelid trained model -->
+    <string name="risk_low">Low risk</string>
+    <string name="risk_medium">Medium risk</string>
+    <string name="risk_high">High risk</string>
+    <string name="eyelid_model_low">No clear signs of a pale inner eyelid.</string>
+    <string name="eyelid_model_medium">Some signs of a pale inner eyelid. Retake in bright daylight to be sure.</string>
+    <string name="eyelid_model_high">Strong signs of a pale inner eyelid. Please ask a doctor about a haemoglobin blood test.</string>
+    <string name="eyelid_model_note">This is a screening hint from a trained model, not a diagnosis. Only a blood test can show anemia.</string>
+    <string name="eyelid_unclear_title">Unclear, please retake</string>
+    <string name="eyelid_unclear_msg">The result was not clear. Retake in better light with the inner eyelid inside the box.</string>
+
+    <string name="about_ai">About the AI</string>
+    <string name="about_ai_body">What each scan uses\n\nHEART RATE\nNo AI model. Signal processing of the camera video (band-pass filter, peak detection, FFT check). Not a medical device.\n\nEYELID (anemia risk)\nA trained model (MobileNetV3-Large, file nazar_eye_v3). It gives a risk band: low, medium, high or unclear. Checked on 202 patients from the public Eyes-defy-anemia photos (India and Italy, CC BY 4.0): when read as P(anemic) the model separated anemic from normal with an AUC of about 0.87 to 0.91, but I do not know whether it had seen those patients in training, so treat this as a rough guide. Not yet checked with phone photos of many people. Only a blood test can show anemia.\n\nCOUGH\nCounts coughs with signal rules. A trained cough-pattern model was tried (YAMNet + small head on COUGHVID) and did not work (AUC 0.52, about chance). It is included only as an experimental hint, OFF by default (Profile), and it never changes the result or the verdict.\n\nVOICE\nMeasures how clear and steady the voice is with signal rules. An emotion model was tried (RAVDESS, acted speech) and reached only 48% for 3 classes. It also needs spoken sentences, while this scan records a held vowel, so it is not used.\n\nVERDICT\nThe green / amber / red verdict is a transparent rule set (see the reasons shown with it), not a learned model.\n\nThis app is a screening aid and does not diagnose any disease. If you feel unwell, see a doctor.</string>
+
+    <string name="exp_cough_switch">Experimental cough pattern hint (not reliable)</string>
+    <string name="cough_exp_hint">Experimental hint: the model gives %1$d%% for an unusual cough pattern. In tests this model was no better than chance, so please ignore it for any health decision. It does not change your result.</string>
+
+    <!-- Update 4: polish and wellness tools -->
+    <string name="stat_total">Scans</string>
+    <string name="stat_week">This week</string>
+    <string name="stat_last_hr">Last pulse</string>
+    <string name="stat_none">--</string>
+    <string name="stat_bpm">%1$d bpm</string>
+    <string name="tip_title">Tip of the day</string>
+    <string name="wellness_tools">Wellness tools</string>
+    <string name="tool_breathing">Breathing</string>
+    <string name="tool_breathing_sub">Calm down in 2 minutes</string>
+    <string name="tool_bmi">BMI</string>
+    <string name="tool_bmi_sub">Check your weight range</string>
+    <string-array name="daily_tips">
+        <item>Drink a glass of water first thing in the morning. Mild dehydration can raise your pulse.</item>
+        <item>Sit quietly for five minutes before a heart scan. A rested pulse is the most useful one.</item>
+        <item>Iron-rich foods like spinach, lentils and dates help your body make healthy blood. Add vitamin C to absorb more.</item>
+        <item>A 20 minute walk most days is good for your heart, mood and sleep.</item>
+        <item>Adults usually need 7 to 9 hours of sleep. Poor sleep can raise stress and resting pulse.</item>
+        <item>Cut down on salt and fried food. Your heart will thank you over the years.</item>
+        <item>Wash your hands often and cover your cough. It protects you and the people around you.</item>
+        <item>Take a few slow breaths when you feel stressed: in for 4, hold for 4, out for 6.</item>
+        <item>A scan is a screening, not a diagnosis. If you feel unwell, see a doctor.</item>
+    </string-array>
+
+    <string name="breathing_title">Calm breathing</string>
+    <string name="breathing_intro">Follow the circle. Breathe in for 4 seconds, hold for 4, breathe out for 6. Sit comfortably and relax your shoulders.</string>
+    <string name="breathe_ready">Ready?</string>
+    <string name="breathe_in">Breathe in</string>
+    <string name="breathe_hold">Hold</string>
+    <string name="breathe_out">Breathe out</string>
+    <string name="breathe_cycles">Cycles: %1$d</string>
+    <string name="breathe_stop">Stop</string>
+    <string name="breathe_done_tip">Nice. Wait a minute, then take a heart scan to see your calmer pulse.</string>
+
+    <string name="bmi_title">BMI calculator</string>
+    <string name="bmi_intro">BMI is a rough guide to a healthy weight for adults. It does not measure body fat or muscle.</string>
+    <string name="bmi_height">Height (cm)</string>
+    <string name="bmi_weight">Weight (kg)</string>
+    <string name="bmi_calculate">Calculate</string>
+    <string name="bmi_invalid">Enter a height between 100 and 250 cm and a weight between 20 and 300 kg.</string>
+    <string name="bmi_result">Your BMI is %1$.1f</string>
+    <string name="bmi_under">Below the usual range. If you are losing weight without trying, talk to a doctor.</string>
+    <string name="bmi_normal">In the usual healthy range. Keep up balanced food and regular movement.</string>
+    <string name="bmi_over">Above the usual range. Small steps like walking daily and less sugary food help.</string>
+    <string name="bmi_obese">Well above the usual range. A doctor or dietitian can give you a plan that suits you.</string>
+    <string name="bmi_note">Adults 18 and over only. Not for children or athletes.</string>
+
+    <string name="onb_skip">Skip</string>
+    <string name="onb_next">Next</string>
+    <string name="onb_start">Get started</string>
+    <string name="onb1_title">Scan in seconds</string>
+    <string name="onb1_body">Check your pulse with the camera, listen to your cough, look at your eyelid colour and check your voice.</string>
+    <string name="onb2_title">One clear answer</string>
+    <string name="onb2_body">Your scans are combined into a simple Green, Amber or Red summary, with the reasons and what to do next.</string>
+    <string name="onb3_title">Private and offline</string>
+    <string name="onb3_body">Scans are saved on your phone first and synced when you are online. This app is a screening aid, not a doctor.</string>
+
+    <string name="export_csv">Export</string>
+    <string name="export_empty">No scans to export yet.</string>
+    <string name="export_failed">Could not create the file.</string>
+    <string name="export_subject">Sehat Scan 360 history</string>
+    <string name="type_all">All types</string>
+    <string name="type_heart">Heart</string>
+    <string name="type_cough">Cough</string>
+    <string name="type_eyelid">Eyelid</string>
+    <string name="type_voice">Voice</string>
+    <string name="hist_summary">%1$d shown: %2$d green, %3$d amber, %4$d red</string>
+
+    <!-- Update 5: rich result screens -->
+    <string name="what_you_can_do">What you can do</string>
+    <string name="result_details_title">Scan details</string>
+    <string name="detail_quality">Signal quality</string>
+    <string name="detail_beats">Beats used</string>
+    <string name="detail_hrv">Beat-to-beat variation (HRV)</string>
+    <string name="detail_range">Usual resting range</string>
+    <string name="detail_range_val">60 to 100 bpm</string>
+    <string name="detail_count">Coughs counted</string>
+    <string name="detail_loud">Loudest cough</string>
+    <string name="detail_len">Average cough length</string>
+    <string name="detail_pitch">Average pitch</string>
+    <string name="detail_clarity">Voice clarity</string>
+    <string name="detail_steady">Pitch variation</string>
+    <string name="detail_risk">Estimated risk</string>
+    <string name="detail_light">Image brightness</string>
+    <string name="detail_redshare">Red share of the eyelid</string>
+    <string name="val_db">%1$d dB</string>
+    <string name="val_ms">%1$d ms</string>
+    <string name="val_hz">%1$d Hz</string>
+    <string name="val_pct">%1$d%%</string>
+    <string name="val_pct1">%1$.1f%%</string>
+    <string name="heart_caption">beats per minute</string>
+    <string name="cough_caption">coughs counted</string>
+    <string name="voice_caption">voice clarity</string>
+    <string name="eyelid_caption_model">estimated risk %1$d%%</string>
+    <string name="eyelid_caption_rule">red share of the eyelid</string>
+
+    <string name="cmp_first">This is your first resting heart scan. Scan at the same time each day to see your own trend.</string>
+    <string name="cmp_same">About the same as your recent average of %1$d bpm.</string>
+    <string name="cmp_up">%1$d bpm higher than your recent average of %2$d bpm.</string>
+    <string name="cmp_down">%1$d bpm lower than your recent average of %2$d bpm.</string>
+
+    <string name="heart_meaning_vlow">%1$d bpm is well below the usual resting range of 60 to 100. A very fit person or a deep sleeper can have a pulse like this, but if you feel dizzy, faint or short of breath, please see a doctor.</string>
+    <string name="heart_meaning_low">%1$d bpm is a little below 60. This is common in athletes and when you are very relaxed. If you feel well, it is usually not a concern.</string>
+    <string name="heart_meaning_ok">%1$d bpm is inside the usual resting range of 60 to 100. This is a healthy sign for the moment you scanned.</string>
+    <string name="heart_meaning_high">%1$d bpm is a little above 100. Tea, coffee, stress, a fast walk, fever or too little water can all raise it. Rest for 10 minutes and scan again.</string>
+    <string name="heart_meaning_vhigh">%1$d bpm is well above the usual resting range. If it stays this high after resting, or you have chest pain, dizziness or breathlessness, see a doctor today.</string>
+    <string name="heart_meaning_notrest">You said you were not resting, so this pulse is saved but is not used for your colour summary. Pulse rises with activity, so the number is not comparable.</string>
+
+    <string-array name="tips_heart_vlow">
+        <item>Sit or lie down and note how you feel: dizzy, tired or short of breath?</item>
+        <item>Scan again after 10 minutes of rest to check the number.</item>
+        <item>If it stays low and you feel unwell, or you take heart medicine, contact your doctor.</item>
+    </string-array>
+    <string-array name="tips_heart_low">
+        <item>If you exercise a lot, a lower pulse is often normal for you.</item>
+        <item>Drink water and scan again after you have been sitting quietly.</item>
+        <item>Mention it at your next check-up if it is always this low and you feel tired.</item>
+    </string-array>
+    <string-array name="tips_heart_ok">
+        <item>Keep a regular routine: sleep 7 to 9 hours and move for 20 minutes a day.</item>
+        <item>Scan at the same time each day to learn what is normal for you.</item>
+        <item>Limit salt, smoking and too much caffeine to protect your heart.</item>
+    </string-array>
+    <string-array name="tips_heart_high">
+        <item>Sit quietly for 10 minutes, breathe slowly, then scan again.</item>
+        <item>Drink a glass of water and skip tea or coffee for a while.</item>
+        <item>Try the Calm breathing tool on the Home screen.</item>
+    </string-array>
+    <string-array name="tips_heart_vhigh">
+        <item>Stop what you are doing, sit down and breathe slowly for a few minutes.</item>
+        <item>Scan again after resting. Hold your finger very still and cover the flash fully.</item>
+        <item>If it stays high, or you feel unwell, see a doctor the same day.</item>
+    </string-array>
+    <string-array name="tips_heart_notrest">
+        <item>Sit for 5 minutes without talking or looking at your phone, then scan again.</item>
+        <item>Rest your hand on a table so your finger does not move.</item>
+    </string-array>
+
+    <string-array name="tips_cough_green">
+        <item>A few coughs in a recording is normal. Keep drinking water.</item>
+        <item>If a cough lasts more than 3 weeks, see a doctor even if this scan looks fine.</item>
+    </string-array>
+    <string-array name="tips_cough_amber">
+        <item>Drink warm fluids and rest your voice.</item>
+        <item>Avoid smoke, dust and strong smells.</item>
+        <item>If the cough lasts more than a week or you have fever, see a doctor.</item>
+    </string-array>
+    <string-array name="tips_cough_red">
+        <item>A lot of coughing was heard. Sit upright and sip warm water.</item>
+        <item>If you also have breathlessness, chest pain, fever or blood in the cough, see a doctor today.</item>
+        <item>Wear a mask around other people until you feel better.</item>
+    </string-array>
+
+    <string-array name="tips_voice_green">
+        <item>Your voice sounded clear and steady. Keep drinking water through the day.</item>
+        <item>Rest your voice if you talk a lot, and avoid shouting.</item>
+    </string-array>
+    <string-array name="tips_voice_amber">
+        <item>Sip warm water and avoid whispering or shouting.</item>
+        <item>Try again in a quiet room, holding the sound steady for the full time.</item>
+        <item>If your voice stays hoarse for more than 2 weeks, see a doctor.</item>
+    </string-array>
+
+    <string-array name="tips_eye_low">
+        <item>No strong sign of low blood in this picture. Keep eating iron-rich food such as lentils, spinach and dates.</item>
+        <item>If you feel very tired or look pale, a blood test (CBC) is still the right check.</item>
+    </string-array>
+    <string-array name="tips_eye_medium">
+        <item>Retake in bright daylight, facing a window, without flash.</item>
+        <item>Add iron-rich food with vitamin C: lentils, spinach, dates, lemon.</item>
+        <item>Ask a lab for a simple CBC (haemoglobin) test to be sure.</item>
+    </string-array>
+    <string-array name="tips_eye_high">
+        <item>This picture looks paler than usual. It is a hint only, not a diagnosis.</item>
+        <item>Please get a CBC (haemoglobin) blood test soon.</item>
+        <item>If you feel faint, breathless or your heart races, see a doctor the same day.</item>
+    </string-array>
+    <string-array name="tips_eye_rule">
+        <item>Colour readings change a lot with light. Retake in bright daylight.</item>
+        <item>If you feel tired or look pale, a CBC blood test is the right check.</item>
+    </string-array>
+
+    <string name="bmi_under_title">Underweight</string>
+    <string name="bmi_normal_title">Healthy range</string>
+    <string name="bmi_over_title">Overweight</string>
+    <string name="bmi_obese_title">Obese range</string>
+    <string name="bmi_healthy_range">Healthy weight for your height: %1$d to %2$d kg</string>
+    <string name="bmi_diff_up">About %1$.1f kg above the top of your healthy range</string>
+    <string name="bmi_diff_down">About %1$.1f kg below the bottom of your healthy range</string>
+    <string name="bmi_diff_ok">Your weight is inside the healthy range for your height</string>
+    <string-array name="tips_bmi_under">
+        <item>Eat 3 meals and 2 snacks with protein: eggs, milk, lentils, nuts.</item>
+        <item>Add strength exercise so weight gain is muscle, not only fat.</item>
+        <item>If you lose weight without trying, see a doctor.</item>
+    </string-array>
+    <string-array name="tips_bmi_normal">
+        <item>Keep up balanced meals and 150 minutes of movement a week.</item>
+        <item>Check again every few months, not every day.</item>
+    </string-array>
+    <string-array name="tips_bmi_over">
+        <item>Walk 30 minutes most days and take the stairs.</item>
+        <item>Swap sugary drinks for water and eat smaller portions of fried food.</item>
+        <item>Aim for slow loss of about 0.5 kg a week.</item>
+    </string-array>
+    <string-array name="tips_bmi_obese">
+        <item>Talk to a doctor or dietitian about a plan that suits you.</item>
+        <item>Start gently: a 15 minute walk after meals, then build up.</item>
+        <item>Ask for blood sugar, blood pressure and cholesterol checks.</item>
+    </string-array>
+
+    <string name="trend_cough">Cough count trend (last 7 scans)</string>
+    <string name="trend_eyelid">Eyelid risk % trend (last 7 scans)</string>
+    <string name="trend_voice">Voice clarity % trend (last 7 scans)</string>
+    <string name="tile_last">Last: %1$s</string>
+    <string name="cough_live">Coughs heard: %1$d</string>
+    <string name="cough_retry_nosound">The microphone heard almost nothing. Make sure the microphone hole is not covered, hold the phone about 15 cm from your mouth and cough clearly.</string>
+
+    <!-- Update 6: more tools -->
+    <string name="tool_water">Water</string>
+    <string name="tool_water_sub">Track daily glasses</string>
+    <string name="tool_symptom">Symptom check</string>
+    <string name="tool_symptom_sub">Know when to see a doctor</string>
+    <string name="tool_medid">Medical ID</string>
+    <string name="tool_medid_sub">Blood group and emergency contact</string>
+    <string name="tool_hospital">Nearby hospitals</string>
+    <string name="tool_hospital_sub">Open in Maps</string>
+    <string name="tool_awards">Achievements</string>
+    <string name="tool_awards_sub">Badges for healthy habits</string>
+    <string name="call_emergency_n">Call emergency %1$s</string>
+    <string name="no_maps">Could not open a maps app or browser on this phone.</string>
+
+    <string name="water_title">Water tracker</string>
+    <string name="water_intro">Most adults need about 8 glasses of water a day. More in hot weather or when you exercise.</string>
+    <string name="water_count">%1$d of %2$d glasses</string>
+    <string name="water_add">+ Add a glass</string>
+    <string name="water_undo">Undo</string>
+    <string name="water_goal_label">Daily goal: %1$d glasses</string>
+    <string name="water_goal_minus">Less</string>
+    <string name="water_goal_plus">More</string>
+    <string name="water_done">Goal reached. Well done!</string>
+    <string name="water_left">%1$d more to go today.</string>
+    <string name="water_week">Last 7 days</string>
+
+    <string name="symptom_title">Symptom check</string>
+    <string name="symptom_intro">Tick what you feel right now. This gives general advice only and cannot diagnose an illness.</string>
+    <string name="symptom_red_title">Serious signs</string>
+    <string name="symptom_common_title">Other symptoms</string>
+    <string name="symptom_check">Check</string>
+    <string name="symptom_none">Tick at least one symptom first.</string>
+    <string-array name="symptoms_red">
+        <item>Chest pain or pressure</item>
+        <item>Trouble breathing</item>
+        <item>Fainting or confusion</item>
+        <item>Weakness or numbness on one side, or slurred speech</item>
+        <item>Heavy bleeding or a very high fever that will not come down</item>
+    </string-array>
+    <string-array name="symptoms_common">
+        <item>Fever</item>
+        <item>Cough</item>
+        <item>Sore throat</item>
+        <item>Headache</item>
+        <item>Body ache</item>
+        <item>Nausea or vomiting</item>
+        <item>Loose motions</item>
+        <item>Tiredness</item>
+        <item>Dizziness</item>
+        <item>Skin rash</item>
+    </string-array>
+    <string name="symptom_r_emergency_t">Get urgent help</string>
+    <string name="symptom_r_emergency_m">One or more of the signs you ticked can be serious. Do not wait. Call emergency services or go to the nearest hospital now.</string>
+    <string name="symptom_r_flu_t">Looks like a flu-like illness</string>
+    <string name="symptom_r_flu_m">Fever with cough, sore throat or body ache is often a viral infection. Most people get better with rest and fluids. See a doctor if it lasts more than 3 days, if you are short of breath, or if you are older or have a long-term illness.</string>
+    <string name="symptom_r_gut_t">Stomach upset</string>
+    <string name="symptom_r_gut_m">Vomiting or loose motions can dry you out quickly. Sip ORS (oral rehydration solution) often. See a doctor if you cannot keep fluids down, see blood, or it lasts more than 2 days.</string>
+    <string name="symptom_r_head_t">Headache or dizziness</string>
+    <string name="symptom_r_head_m">Often caused by tiredness, too little water or food, or stress. Drink water, eat something and rest in a quiet place. See a doctor if it is sudden and severe, keeps coming back, or comes with vision changes.</string>
+    <string name="symptom_r_many_t">Several symptoms together</string>
+    <string name="symptom_r_many_m">Having many symptoms at once is a good reason to see a doctor, even if each one is mild. Rest and drink fluids until then.</string>
+    <string name="symptom_r_mild_t">Mild symptoms</string>
+    <string name="symptom_r_mild_m">These are usually minor. Rest, drink fluids and watch how you feel. See a doctor if they get worse or last more than a few days.</string>
+    <string-array name="tips_sym_emergency">
+        <item>Call emergency services now, or ask someone to drive you to the nearest hospital.</item>
+        <item>Do not drive yourself. Sit down and stay calm.</item>
+        <item>Tell someone near you what is happening.</item>
+    </string-array>
+    <string-array name="tips_sym_flu">
+        <item>Rest, drink warm fluids and eat light food.</item>
+        <item>Take paracetamol for fever or pain as directed on the pack.</item>
+        <item>Cover your cough and wash your hands to protect others.</item>
+    </string-array>
+    <string-array name="tips_sym_gut">
+        <item>Drink ORS in small sips every few minutes.</item>
+        <item>Eat simple food such as rice, banana and toast.</item>
+        <item>Wash your hands well and drink boiled or bottled water.</item>
+    </string-array>
+    <string-array name="tips_sym_head">
+        <item>Drink a glass or two of water and eat something.</item>
+        <item>Rest in a quiet, dim room.</item>
+        <item>Get up slowly if you feel dizzy.</item>
+    </string-array>
+    <string-array name="tips_sym_many">
+        <item>Book a visit with a doctor in the next day or two.</item>
+        <item>Write down when each symptom started.</item>
+        <item>Take your Sehat Scan history with you.</item>
+    </string-array>
+    <string-array name="tips_sym_mild">
+        <item>Rest well and drink plenty of water.</item>
+        <item>Keep an eye on your temperature and how you feel.</item>
+    </string-array>
+
+    <string name="medid_title">Medical ID</string>
+    <string name="medid_intro">Keep key facts ready for an emergency. This is stored only on this phone.</string>
+    <string name="medid_blood">Blood group (for example B+)</string>
+    <string name="medid_age">Age</string>
+    <string name="medid_allergies">Allergies</string>
+    <string name="medid_conditions">Medical conditions</string>
+    <string name="medid_medicines">Medicines you take</string>
+    <string name="medid_contact_name">Emergency contact name</string>
+    <string name="medid_contact_phone">Emergency contact phone</string>
+    <string name="medid_saved">Medical ID saved.</string>
+    <string name="medid_call_contact">Call %1$s</string>
+    <string name="medid_no_contact">Add an emergency contact phone number and save to call from here.</string>
+
+    <string name="awards_title">Achievements</string>
+    <string name="awards_progress">%1$d of %2$d unlocked</string>
+    <string name="awards_card">%1$d of %2$d badges</string>
+    <string name="aw_first_t">First step</string>
+    <string name="aw_first_d">Save your first scan</string>
+    <string name="aw_ten_t">Getting serious</string>
+    <string name="aw_ten_d">Save 10 scans</string>
+    <string name="aw_twentyfive_t">Health champion</string>
+    <string name="aw_twentyfive_d">Save 25 scans</string>
+    <string name="aw_all_t">Full check-up</string>
+    <string name="aw_all_d">Use heart, cough, eyelid and voice scans at least once</string>
+    <string name="aw_streak3_t">On a roll</string>
+    <string name="aw_streak3_d">Scan 3 days in a row</string>
+    <string name="aw_streak7_t">One week strong</string>
+    <string name="aw_streak7_d">Scan 7 days in a row</string>
+    <string name="aw_heart5_t">Pulse keeper</string>
+    <string name="aw_heart5_d">Save 5 heart scans</string>
+    <string name="aw_green_t">Healthy heart</string>
+    <string name="aw_green_d">Get 3 green resting heart scans</string>
+    <string name="aw_unlocked">Unlocked</string>
+    <string name="aw_locked">%1$d of %2$d</string>
+
+    <!-- Update 7: navigation, quick tests -->
+    <string name="nav_ai">Ask AI</string>
+    <string name="quick_tests">Quick tests</string>
+    <string name="quick_tests_sub">No special sensors and no trained model. A rough idea only, not a diagnosis.</string>
+    <string name="test_reaction">Reaction time</string>
+    <string name="test_reaction_sub">Tap when it turns green</string>
+    <string name="test_breath">Breath hold</string>
+    <string name="test_breath_sub">How long can you hold?</string>
+    <string name="test_vision">Vision test</string>
+    <string name="test_vision_sub">Tumbling E chart</string>
+    <string name="test_hearing">Hearing test</string>
+    <string name="test_hearing_sub">Rough tone check</string>
+    <string name="detail_best">Fastest</string>
+    <string name="detail_avg">Average</string>
+    <string name="detail_rounds">Rounds</string>
+    <string name="detail_seconds">Held for</string>
+    <string name="detail_level">Level reached</string>
+    <string name="detail_eye">Eye tested</string>
+    <string name="detail_heard">Tones heard</string>
+    <string name="start_test">Start</string>
+    <string name="scan_title_reaction">Reaction time: %1$d ms</string>
+    <string name="scan_title_breath">Breath hold: %1$d s</string>
+    <string name="scan_title_vision">Vision test: level %1$d of 8</string>
+    <string name="scan_title_hearing">Hearing test: %1$d of 6 tones</string>
+
+    <string name="react_title">Reaction time</string>
+    <string name="react_intro">Tap the box as soon as it turns green. There are 5 rounds. Do not tap while it is red.</string>
+    <string name="react_ready">Tap Start when you are ready.</string>
+    <string name="react_wait">Wait for green</string>
+    <string name="react_tap">TAP!</string>
+    <string name="react_early">Too early! Wait for green.</string>
+    <string name="react_round">Round %1$d of %2$d</string>
+    <string name="react_ms">%1$d ms</string>
+    <string name="react_label">Reaction time</string>
+    <string name="react_caption">average reaction time</string>
+    <string name="react_msg_good">Your average of %1$d ms is quick. Good sleep, enough water and few distractions help keep it that way.</string>
+    <string name="react_msg_slow">Your average of %1$d ms is on the slower side today. Tiredness, little sleep, stress or distraction slow reactions down. Rest and try again later.</string>
+    <string-array name="tips_react_good">
+        <item>Keep a steady sleep routine of 7 to 9 hours.</item>
+        <item>Take short screen breaks to stay alert.</item>
+    </string-array>
+    <string-array name="tips_react_slow">
+        <item>Rest, drink water and try again in an hour.</item>
+        <item>Do not drive or use machines when you feel very sleepy.</item>
+        <item>If you are often slow and tired, mention it to a doctor.</item>
+    </string-array>
+
+    <string name="breath_title">Breath hold</string>
+    <string name="breath_intro">Sit comfortably, take a normal deep breath, tap Start and hold. Tap Stop when you need to breathe. Never push until you feel dizzy. Skip this test if you have a heart or lung condition or feel unwell.</string>
+    <string name="breath_start">Start holding</string>
+    <string name="breath_stop">Stop</string>
+    <string name="breath_label">Breath hold</string>
+    <string name="breath_caption">seconds held</string>
+    <string name="breath_msg_good">You held your breath for %1$d seconds. That is a comfortable result for an adult.</string>
+    <string name="breath_msg_low">You held your breath for %1$d seconds. Short holds are common with stress, tiredness, smoking or low fitness. This is not a medical measure.</string>
+    <string-array name="tips_breath_good">
+        <item>Regular walking and slow breathing keep lung comfort up.</item>
+        <item>Try the Calm breathing tool to relax.</item>
+    </string-array>
+    <string-array name="tips_breath_low">
+        <item>Build fitness slowly with daily walks.</item>
+        <item>If you smoke, quitting helps your lungs quickly.</item>
+        <item>If you often feel breathless, see a doctor.</item>
+    </string-array>
+
+    <string name="vision_title">Vision test</string>
+    <string name="vision_intro">Hold the phone at arm length, about 50 cm, with maximum screen brightness. Wear your glasses if you normally do. Tap the direction the open side of the E points to.</string>
+    <string name="vision_both">Both eyes</string>
+    <string name="vision_right">Right eye</string>
+    <string name="vision_left">Left eye</string>
+    <string name="vision_level">Level %1$d of 8</string>
+    <string name="vision_cant">I cannot see it</string>
+    <string name="vision_up">Up</string>
+    <string name="vision_down">Down</string>
+    <string name="vision_left_dir">Left</string>
+    <string name="vision_right_dir">Right</string>
+    <string name="vision_label">Vision test</string>
+    <string name="vision_caption">levels passed</string>
+    <string name="vision_msg_good">You passed %1$d of 8 levels. You read small letters well at this distance.</string>
+    <string name="vision_msg_low">You passed %1$d of 8 levels. Blurry small letters can mean you need an eye check or new glasses. Screens, light and tiredness also change the result.</string>
+    <string-array name="tips_vision_good">
+        <item>Look away from screens every 20 minutes (the 20-20-20 rule).</item>
+        <item>Get a full eye exam every 1 to 2 years.</item>
+    </string-array>
+    <string-array name="tips_vision_low">
+        <item>Repeat the test in good light holding the phone steady.</item>
+        <item>Book an eye test with an optometrist.</item>
+        <item>See a doctor at once if vision suddenly drops or you see flashes.</item>
+    </string-array>
+
+    <string name="hear_title">Hearing test</string>
+    <string name="hear_intro">Use headphones in a quiet room. Set the volume to about 40 percent and do not change it. You will hear 6 tones that start silent and slowly get louder. Tap the button the moment you hear a tone.</string>
+    <string name="hear_start">Start</string>
+    <string name="hear_heard">I hear it</string>
+    <string name="hear_tone">Tone %1$d of 6 (%2$d Hz)</string>
+    <string name="hear_label">Hearing test</string>
+    <string name="hear_caption">tones heard</string>
+    <string name="hear_msg_good">You heard %1$d of 6 tones at a comfortable volume.</string>
+    <string name="hear_msg_low">You needed a louder volume or did not hear some tones (%1$d of 6 heard comfortably). Phone speakers and headphones differ a lot, so this is only a hint.</string>
+    <string name="hear_hz">%1$d Hz</string>
+    <string name="hear_heard_row">Heard at %1$d%% volume</string>
+    <string name="hear_not_heard">Not heard</string>
+    <string-array name="tips_hear_good">
+        <item>Keep headphone volume below 60 percent and take breaks.</item>
+        <item>Protect your ears from very loud places.</item>
+    </string-array>
+    <string-array name="tips_hear_low">
+        <item>Repeat the test in a quiet room with different headphones.</item>
+        <item>If you notice you miss sounds in daily life, ask an ENT doctor for a hearing test.</item>
+        <item>Avoid cotton buds. Ear wax can also block hearing.</item>
+    </string-array>
+
+    <!-- Update 8: assistant, profile, auth -->
+    <string name="ai_title">Sehat Assistant</string>
+    <string name="ai_mode_offline">Offline guide · English, Roman Urdu, اردو</string>
+    <string name="ai_mode_smart">Smart mode ON (your Gemini key) · falls back offline</string>
+    <string name="ai_lang_auto">Auto</string>
+    <string name="ai_lang_en">English</string>
+    <string name="ai_lang_ru">Roman Urdu</string>
+    <string name="ai_lang_ur">اردو</string>
+    <string name="ai_hint">Ask a health question…</string>
+    <string name="ai_send">Send</string>
+    <string name="ai_thinking">Thinking…</string>
+    <string name="ai_not_ready">The assistant is still loading. Please try again in a moment.</string>
+    <string name="ai_disclaimer_short">General information only, not a diagnosis. In an emergency call 1122.</string>
+    <string name="ai_settings_title">Assistant settings</string>
+    <string name="ai_settings_info">Optional Smart mode: paste your own free Google Gemini API key (from Google AI Studio). Questions are then also sent to Google. Leave empty to stay fully offline.</string>
+    <string name="ai_key_hint">Gemini API key (optional)</string>
+    <string name="ai_model_hint">Model name (default %1$s)</string>
+    <string name="ai_share_label">Also share my latest scan summary with Smart mode</string>
+    <string name="ai_clear_chat">Clear chat</string>
+    <string name="ai_smart_failed">(Smart mode could not answer: %1$s. This is the offline guide answer.)</string>
+    <string-array name="ai_lang_options">
+        <item>Auto (same as my message)</item>
+        <item>English</item>
+        <item>Roman Urdu</item>
+        <item>اردو (Urdu)</item>
+    </string-array>
+
+    <string name="auth_tagline">Check your health. Anytime. Anywhere.</string>
+    <string name="signup_sub">One minute to start tracking your health.</string>
+
+    <string name="pf_account">ACCOUNT</string>
+    <string name="pf_health">HEALTH</string>
+    <string name="pf_settings">SETTINGS</string>
+    <string name="pf_about">ABOUT</string>
+    <string name="pf_medical_id">Medical ID</string>
+    <string name="pf_medical_id_sub">Blood group, allergies, emergency contact</string>
+    <string name="pf_achievements">Achievements</string>
+    <string name="pf_achievements_sub">Streaks and badges</string>
+    <string name="pf_reminder_sub">One gentle reminder per day</string>
+    <string name="pf_exp_sub">Off by default</string>
+    <string name="pf_ai_lang">Assistant language</string>
+    <string name="pf_smart">Smart mode (optional)</string>
+    <string name="pf_smart_sub">Use your own free Gemini key</string>
+    <string name="pf_privacy">Privacy and disclaimer</string>
+    <string name="pf_privacy_text">Sehat Scan 360 is a screening and awareness app. It does not diagnose disease and does not replace a doctor.\n\nYour scans are stored on this phone and, if you are logged in, synced to your own account. Guest data stays on this phone only and is removed automatically.\n\nThe assistant works offline by default. Only if you add a Gemini key does it send your questions to Google.\n\nIn an emergency call 1122 or go to the nearest hospital.</string>
+    <string name="pf_version">Version %1$s</string>
+
+    <!-- Update 9: vitals diary, mic -->
+    <string name="vit_title">Vitals diary</string>
+    <string name="vit_intro">Write down your own readings from a BP machine, glucometer, scale or sleep. They are saved with your scans.</string>
+    <string name="vit_bp">Blood pressure</string>
+    <string name="vit_sugar">Blood sugar</string>
+    <string name="vit_weight">Weight</string>
+    <string name="vit_sleep">Sleep</string>
+    <string name="vit_fasting">Fasting</string>
+    <string name="vit_random">After meal / random</string>
+    <string name="vit_hint_sys">Systolic (top number) mmHg</string>
+    <string name="vit_hint_dia">Diastolic (bottom number) mmHg</string>
+    <string name="vit_hint_sugar">Blood sugar mg/dL</string>
+    <string name="vit_hint_weight">Weight in kg</string>
+    <string name="vit_hint_sleep">Hours slept last night</string>
+    <string name="vit_save">Save reading</string>
+    <string name="vit_recent">RECENT READINGS</string>
+    <string name="vit_none">Nothing saved yet.</string>
+    <string name="vit_err">Please enter a valid number.</string>
+    <string name="vit_err_bp">Top number must be higher than the bottom number (for example 120 and 80).</string>
+    <string name="vit_urgent">This is a very abnormal reading. Rest, re-check once, and call 1122 or go to a hospital now if you feel unwell.</string>
+    <string name="vit_bp_normal">Normal. Keep up less salt, walking and good sleep.</string>
+    <string name="vit_bp_elevated">Slightly raised. Reduce salt, stay active, check again on a few different days and tell your doctor if it stays this way.</string>
+    <string name="vit_bp_high">High. Please show this to a doctor soon, especially if it repeats. Do not start or stop medicines on your own.</string>
+    <string name="vit_bp_crisis">Very high.</string>
+    <string name="vit_bp_low">Low. Sit or lie down, drink fluids, stand up slowly. See a doctor if you feel dizzy or faint often.</string>
+    <string name="vit_sugar_normal">In the usual range.</string>
+    <string name="vit_sugar_raised">A little raised. Watch sweets and refined carbs, walk after meals, and ask a doctor about a proper sugar test (HbA1c).</string>
+    <string name="vit_sugar_high">High. Please see a doctor for a proper test and advice.</string>
+    <string name="vit_sugar_veryhigh">Very high.</string>
+    <string name="vit_sugar_low">Low. If you feel shaky or sweaty, eat or drink something sweet and re-check.</string>
+    <string name="vit_sugar_verylow">Very low.</string>
+    <string name="vit_sleep_good">Good sleep. 7 to 9 hours suits most adults.</string>
+    <string name="vit_sleep_low">A bit short. Try a fixed bedtime and no phone for the last 30 minutes.</string>
+    <string name="vit_sleep_short">Very short. Poor sleep affects mood, sugar and heart. Try to catch up and keep a routine.</string>
+    <string name="vit_sleep_long">Quite long. If you feel tired even after long sleep, mention it to a doctor.</string>
+    <string name="vit_weight_saved">Weight saved. Weigh yourself at the same time of day for a fair comparison.</string>
+    <string name="scan_title_bp">Blood pressure: %1$d/%2$d</string>
+    <string name="scan_title_sugar">Blood sugar: %1$d mg/dL</string>
+    <string name="scan_title_weight">Weight: %1$s kg</string>
+    <string name="scan_title_sleep">Sleep: %1$s hours</string>
+    <string name="vit_tile_sub">BP, sugar, weight, sleep</string>
+    <string name="ai_mic">Speak your question</string>
+    <string name="ai_mic_prompt">Ask your health question</string>
+    <string name="ai_mic_missing">Voice input is not available on this phone.</string>
+    <string name="eyelid_hint_dark">Too dark. Move to daylight or near a bright lamp.</string>
+    <string name="eyelid_hint_bright">Too bright or glare. Turn away from the direct light.</string>
+    <string name="eyelid_hint_ok">Light is good. Pull the lower eyelid down, keep the pink inner lid in the box, about 15 cm away, then tap Start.</string>
+    <!-- Update 10: health score, medicine reminders -->
+    <string name="score_title">Wellness score</string>
+    <string name="score_none">Do a scan to see your score. It uses your last 14 days, water and streak.</string>
+    <string name="score_great">Great! Keep up your habits.</string>
+    <string name="score_ok">Fair. A few small habits can lift it.</string>
+    <string name="score_low">Low. Re-check the scans in amber or red and consider seeing a doctor.</string>
+    <string name="med_title">Medicine reminders</string>
+    <string name="med_intro">Add the name of your medicine and a time. You can repeat it every day, every few days (skipping days in between), or get a one-time reminder after some days. Always follow your doctor\'s instructions.</string>
+    <string name="med_add">Add a reminder</string>
+    <string name="med_next">Next: pick time</string>
+    <string name="med_name_hint">Medicine name</string>
+    <string name="med_name_err">Please enter a short name.</string>
+    <string name="med_empty">No reminders yet.</string>
+    <string name="med_delete">Delete</string>
+    <string name="med_delete_q">Delete the reminder for %1$s?</string>
+    <string name="med_note">Reminders stay on this phone. They do not give dosage advice.</string>
+    <string name="med_channel">Medicine reminders</string>
+    <string name="med_notif_title">Medicine time</string>
+    <string name="med_notif_text">Time to take %1$s</string>
+    <string name="med_tile_sub">Daily or every few days</string>
+    <string name="vision_acuity">Estimated acuity</string>
+    <string name="vision_worse">worse than 20/200</string>
+    <!-- Update 11: diet and allergies, label check, calories, guides, workout, mood -->
+    <string name="tools_title">Health tools</string>
+    <string name="tools_sub">Diet, first aid, guides and more. All work offline.</string>
+    <string name="tool_diet">Diet and allergies</string>
+    <string name="tool_diet_sub">Food chart, halal notes</string>
+    <string name="tool_label">Food label check</string>
+    <string name="tool_label_sub">Allergens and halal</string>
+    <string name="tool_calorie">Calorie needs</string>
+    <string name="tool_calorie_sub">Calories, protein, water</string>
+    <string name="tool_firstaid">First aid</string>
+    <string name="tool_firstaid_sub">Burns, bleeding, CPR</string>
+    <string name="tool_emergency">Emergency numbers</string>
+    <string name="tool_emergency_sub">1122, Edhi, police</string>
+    <string name="tool_vaccine">Vaccination guide</string>
+    <string name="tool_vaccine_sub">Child and adult</string>
+    <string name="tool_myths">Myth or fact</string>
+    <string name="tool_myths_sub">Common health beliefs</string>
+    <string name="tool_workout">Home workout</string>
+    <string name="tool_workout_sub">Guided with timer</string>
+
+    <string name="diet_title">Diet and allergy chart</string>
+    <string name="diet_intro">Tick your allergies and health conditions. The chart shows what you can eat, what to avoid, and a sample day. Your choices are saved on this phone.</string>
+    <string name="diet_allergies">MY ALLERGIES</string>
+    <string name="diet_conditions">MY HEALTH CONDITIONS</string>
+    <string name="diet_halal">Show halal notes</string>
+    <string name="diet_best">Best choices for you</string>
+    <string name="diet_avoid">Avoid or limit</string>
+    <string name="diet_safe">SAFE TO EAT</string>
+    <string name="diet_hidden">WHERE YOUR ALLERGENS HIDE</string>
+    <string name="diet_halal_title">HALAL</string>
+    <string name="diet_halal_head">Halal eating</string>
+    <string name="diet_halal_body">All meat in this chart means halal (zabiha) meat only.\n\nAvoid: pork (suar, khinzeer), lard, alcohol, and blood.\n\nCheck the label for: gelatin (only fish, plant or halal-certified gelatin is fine), E441, carmine or cochineal E120, E542, shellac E904, L-cysteine E920, rennet, and emulsifiers E471 to E477 or mono and diglycerides (they can come from animal fat). Scholars differ on a few of these, so choose products with a trusted halal logo when unsure.</string>
+    <string name="diet_plan">SAMPLE DAY</string>
+    <string name="meal_breakfast">Breakfast</string>
+    <string name="meal_lunch">Lunch</string>
+    <string name="meal_snack">Snack</string>
+    <string name="meal_dinner">Dinner</string>
+    <string name="diet_no_option">No safe option found. Please ask a dietitian.</string>
+    <string name="diet_next_plan">Show another day</string>
+    <string name="diet_footer">This chart is general guidance, not medical advice. Always read the full label, ask about ingredients when eating out, and follow your doctor or dietitian for your own plan.</string>
+    <string name="diet_allergy_alert_title">Allergy safety</string>
+    <string name="diet_allergy_alert">Call 1122 or go to a hospital at once if you get swelling of lips, face or throat, trouble breathing, wheezing, widespread hives, dizziness or fainting after eating. If a doctor gave you an adrenaline auto-injector, use it as taught. Tiny amounts can be enough, and cooking or shared oil can carry allergens.</string>
+
+    <string name="label_title">Food label check</string>
+    <string name="label_intro">Type or paste the ingredient list from a packet. We look for your allergens and for halal-doubtful ingredients.</string>
+    <string name="label_hint">Example: wheat flour, sugar, gelatin, E471. May contain peanuts.</string>
+    <string name="label_check">Check ingredients</string>
+    <string name="label_empty">Please type the ingredients first.</string>
+    <string name="label_my_allergies">Checking for your allergies</string>
+    <string name="label_danger">Contains your allergen</string>
+    <string name="label_danger_note">Do not eat this if you are allergic.</string>
+    <string name="label_none_mine">None of your allergens found</string>
+    <string name="label_none_mine_note">Still read the full label and the warning line yourself.</string>
+    <string name="label_other">Other allergens found</string>
+    <string name="label_trace">May contain traces of</string>
+    <string name="label_haram">Not halal: contains</string>
+    <string name="label_doubtful">Halal-doubtful ingredients</string>
+    <string name="label_doubtful_note">These can be plant or animal derived. Look for a halal logo or ask the maker.</string>
+    <string name="label_halal_ok">No haram or doubtful ingredient found</string>
+    <string name="label_halal_ok_note">Meat must also be halal (zabiha). A halal logo is the safest proof.</string>
+    <string name="label_footer">This only reads the words you typed. Names can differ between brands and languages, so it can miss things.</string>
+
+    <string name="cal_title">Calorie needs</string>
+    <string name="cal_intro">An estimate of how much energy, protein and water your body needs in a day.</string>
+    <string name="cal_male">Male</string>
+    <string name="cal_female">Female</string>
+    <string name="cal_age">Age (years)</string>
+    <string name="cal_height">Height (cm)</string>
+    <string name="cal_weight">Weight (kg)</string>
+    <string name="cal_activity">ACTIVITY</string>
+    <string name="cal_act0">Mostly sitting</string>
+    <string name="cal_act1">Light (1 to 3 days)</string>
+    <string name="cal_act2">Moderate (3 to 5 days)</string>
+    <string name="cal_act3">Very active</string>
+    <string name="cal_goal">GOAL</string>
+    <string name="cal_goal_lose">Lose weight slowly</string>
+    <string name="cal_goal_keep">Stay the same</string>
+    <string name="cal_goal_gain">Gain slowly</string>
+    <string name="cal_calc">Calculate</string>
+    <string name="cal_err">Please enter a valid age (15 to 90), height and weight.</string>
+    <string name="cal_result_kcal">%1$d calories a day</string>
+    <string name="cal_result_bmr">At complete rest your body uses about %1$d calories.</string>
+    <string name="cal_macros">Daily split</string>
+    <string name="cal_macros_body">Protein about %1$d g\nCarbohydrate about %2$d g\nFat about %3$d g</string>
+    <string name="cal_water">Water</string>
+    <string name="cal_water_body">About %1$.1f litres a day, more in hot weather or when you exercise.</string>
+    <string name="cal_note">This is a starting estimate. People with diabetes, kidney disease or other conditions should ask a doctor or dietitian.</string>
+
+    <string name="info_call">Call %1$s</string>
+    <string name="info_title_firstaid">First aid guide</string>
+    <string name="info_intro_firstaid">Tap a topic to open the steps. First aid is only the first help: call 1122 or go to a hospital for anything serious.</string>
+    <string name="info_title_emergency">Emergency numbers</string>
+    <string name="info_intro_emergency">Pakistan. Tap Call to open the dialler. Numbers can change, so check locally too.</string>
+    <string name="info_title_vaccine">Vaccination guide</string>
+    <string name="info_intro_vaccine">General outline based on the Pakistan EPI schedule. Schedules change, so confirm with your doctor or the nearest EPI centre.</string>
+
+    <string-array name="info_firstaid">
+        <item>Burns (jalna)::1. Cool the burn under running tap water for 20 minutes.\n2. Take off rings or watch before it swells.\n3. Cover loosely with a clean cloth or cling film.\n4. Do NOT use toothpaste, ice, butter or ghee. Do not burst blisters.\nGo to hospital if the burn is big, deep, on the face, hands or groin, or from chemicals or electricity.\n\nRoman Urdu: Jale hissay ko 20 minute nal ke thanday paani se dhoyen. Toothpaste, barf, makhan ya ghee na lagayen.</item>
+        <item>Bleeding (khoon behna)::1. Press firmly on the wound with a clean cloth for 10 minutes without lifting.\n2. Raise the injured arm or leg if you can.\n3. If blood soaks through, add more cloth on top. Do not remove the first one.\n4. Call 1122 if bleeding is heavy, spurting or does not stop.\n\nRoman Urdu: Saaf kapray se zakhm ko 10 minute zor se dabaye rakhein. Khoon na ruke to 1122.</item>
+        <item>Choking (gala band)::Adult or child: if the person cannot cough, speak or breathe:\n1. Give 5 firm back blows between the shoulder blades.\n2. Then 5 abdominal thrusts (Heimlich): fist above the navel, pull in and up.\n3. Repeat. Call 1122. If they become unresponsive start CPR.\nBaby under 1 year: 5 back blows and 5 chest thrusts with two fingers. No abdominal thrusts.\n\nRoman Urdu: 5 baar peeth par wazni thapki, phir 5 baar pait ke upar dabao. Saath hi 1122.</item>
+        <item>CPR (dil ruk jana)::If a person is unresponsive and not breathing normally:\n1. Shout for help and call 1122.\n2. Push hard and fast in the centre of the chest: 5 to 6 cm deep, 100 to 120 times a minute.\n3. If you are trained, give 2 breaths after every 30 pushes. If not, push without stopping.\n4. Keep going until help arrives. Use an AED if one is nearby.\n\nRoman Urdu: Seene ke beech mein tez aur gehra dabao (minute mein 100 se 120 baar), jab tak madad na aaye.</item>
+        <item>Fainting (behoshi)::1. Lay the person flat and raise the legs about 30 cm.\n2. Loosen tight clothes and give fresh air.\n3. They should wake within a minute. Do not give water until fully awake.\n4. Call 1122 if they do not wake, are hurt, have chest pain or are elderly.\n\nRoman Urdu: Seedha litayen, taangein uthayen, hawa aane dein.</item>
+        <item>Heat stroke (loo lagna)::Signs: very hot skin, confusion, headache, fast pulse, sometimes no sweating.\n1. Move to shade or a cool room. Call 1122.\n2. Remove extra clothes. Cool with wet cloths and a fan, especially neck and armpits.\n3. Give small sips of cool water or ORS only if fully awake.\n\nRoman Urdu: Thandi jagah le jayen, geelay kapray aur pankha, ORS ke ghoont, aur 1122.</item>
+        <item>Snake bite (saanp ka katna)::1. Keep the person calm and still. Remove rings and tight items.\n2. Keep the bitten limb still, at about heart level.\n3. Do NOT cut, suck, tie tightly, apply ice or herbs.\n4. Go to a hospital quickly where anti-venom is available. Call 1122.\n\nRoman Urdu: Zakhm ko cheeray ya choosay nahi, kas ke na bandhein. Foran hospital.</item>
+        <item>Nosebleed (naak se khoon)::1. Sit up and lean forward.\n2. Pinch the soft part of the nose for 10 minutes, breathe through the mouth.\n3. A cold cloth on the nose bridge helps.\nSee a doctor if it lasts over 20 minutes or follows a head injury.</item>
+        <item>Fracture or sprain (haddi ya moch)::1. Do not move the injured part. Support it as it is.\n2. For a sprain use ice in a cloth for 15 to 20 minutes, rest and raise the limb.\n3. If bone is sticking out, cover with a clean cloth and do not push it back.\n4. Get to hospital for X-ray. Call 1122 for neck or back injury.</item>
+        <item>Seizure (mirgi ka daura)::1. Clear the area and cushion the head.\n2. Do NOT put anything in the mouth or hold the person down.\n3. When jerking stops, turn them on their side.\n4. Time it. Call 1122 if it lasts over 5 minutes, repeats, or it is the first seizure.</item>
+        <item>Poisoning (zeher)::1. Call 1122 or go to the hospital at once with the container or tablets.\n2. Do NOT make the person vomit.\n3. Keep them awake and on their side if drowsy.\n\nRoman Urdu: Ulti na karwayen. Zeher ka dibba saath le kar foran hospital.</item>
+        <item>Severe allergic reaction::Signs: swelling of face or throat, trouble breathing, hives, dizziness.\n1. Call 1122.\n2. Use the prescribed adrenaline auto-injector if available.\n3. Lie down with legs raised, or sit up if breathing is hard.\n4. Stay with them until help arrives.</item>
+    </string-array>
+
+    <string-array name="info_emergency">
+        <item>Rescue 1122 (ambulance, fire, rescue)::1122|Free ambulance service in many cities and provinces of Pakistan.</item>
+        <item>Police::15|Police emergency.</item>
+        <item>Edhi ambulance::115|Edhi Foundation ambulance and help.</item>
+        <item>Chhipa ambulance::1020|Chhipa Welfare ambulance.</item>
+        <item>Aman ambulance::1021|Aman Foundation ambulance (Karachi).</item>
+        <item>Fire brigade::16|Fire emergency.</item>
+        <item>Motorway police::130|Highway and motorway help.</item>
+        <item>Child protection (Madadgar)::1098|Helpline for children and abuse.</item>
+        <item>Umang mental health helpline::0311 7786264|Free emotional support.</item>
+        <item>Rozan helpline::0304 1111741|Counselling and mental health support.</item>
+    </string-array>
+
+    <string-array name="info_vaccine">
+        <item>Birth::BCG (tuberculosis) and OPV 0 (polio). Hepatitis B birth dose where available.</item>
+        <item>6 weeks::OPV 1, Pentavalent 1 (diphtheria, tetanus, whooping cough, hepatitis B, Hib), PCV 1 (pneumonia), Rotavirus 1.</item>
+        <item>10 weeks::OPV 2, Pentavalent 2, PCV 2, Rotavirus 2.</item>
+        <item>14 weeks::OPV 3, Pentavalent 3, PCV 3, IPV (injectable polio).</item>
+        <item>9 months::Measles and rubella (MR 1). Typhoid conjugate vaccine where offered.</item>
+        <item>15 months::Measles and rubella (MR 2).</item>
+        <item>Adults and teenagers::Tetanus booster every 10 years, and after a dirty wound if your last dose was over 5 years ago.\nHepatitis B series if you were never vaccinated.\nTyphoid conjugate vaccine if your doctor advises.\nFlu shot every year for elderly people and people with diabetes, heart or lung disease.\nMeningococcal vaccine is required for Hajj and Umrah.</item>
+        <item>Remember::Keep the vaccination card safe. A mild fever or sore arm after a shot is common. Go to a doctor for a high fever, difficulty breathing or swelling of the face.</item>
+    </string-array>
+
+    <string name="wo_title">Home workout</string>
+    <string name="wo_intro">No equipment. 30 seconds per move with 10 seconds rest. Stop if you feel pain, dizziness or chest tightness.</string>
+    <string name="wo_gentle">Gentle</string>
+    <string name="wo_standard">Standard</string>
+    <string name="wo_total">%1$d moves, about %2$d minutes</string>
+    <string name="wo_ready">Ready?</string>
+    <string name="wo_start">Start workout</string>
+    <string name="wo_stop">Stop</string>
+    <string name="wo_step">Move %1$d of %2$d</string>
+    <string name="wo_rest">Rest</string>
+    <string name="wo_next_up">Next: %1$s</string>
+    <string name="wo_done">Well done! Workout complete.</string>
+    <string name="wo_note">If you have a heart, joint or blood pressure problem, ask your doctor before exercising.</string>
+    <string-array name="workout_gentle">
+        <item>March on the spot::Lift your knees gently and swing your arms.</item>
+        <item>Arm circles::Big slow circles with both arms, forwards then backwards.</item>
+        <item>Chair squats::Sit down and stand up from a chair, slowly, without using your hands.</item>
+        <item>Wall push-ups::Hands on a wall, bend your elbows and push back.</item>
+        <item>Calf raises::Stand tall, rise on your toes, hold a chair if needed.</item>
+        <item>Side bends::Feet apart, slide one hand down the leg, then the other side.</item>
+        <item>Shoulder rolls::Roll your shoulders backwards in big circles.</item>
+        <item>Deep breathing::Breathe in for 4, out for 6. Relax your shoulders.</item>
+    </string-array>
+    <string-array name="workout_standard">
+        <item>Jumping jacks::Jump feet apart while raising your arms, then back.</item>
+        <item>Squats::Feet shoulder width, sit back like onto a chair, knees over toes.</item>
+        <item>Push-ups::On knees or toes, keep the body straight, lower the chest.</item>
+        <item>High knees::Run on the spot lifting knees to hip height.</item>
+        <item>Lunges::Step forward, lower until both knees bend, switch legs.</item>
+        <item>Plank::On elbows and toes, body in a straight line. Breathe.</item>
+        <item>Mountain climbers::From a push-up position, bring knees to chest quickly.</item>
+        <item>Wall sit::Back on the wall, thighs flat, hold the position.</item>
+        <item>Stretch::Reach up, then fold forward gently. Breathe slowly.</item>
+    </string-array>
+
+    <string name="vit_mood">Mood</string>
+    <string name="vit_hint_mood">Mood today: 1 (very low) to 5 (great)</string>
+    <string name="vit_err_mood">Enter a number from 1 to 5.</string>
+    <string name="vit_mood_good">Good to hear. Keep doing what helps you feel well: sleep, walks and time with people you like.</string>
+    <string name="vit_mood_ok">An average day. A short walk, sunlight and talking to someone can help.</string>
+    <string name="vit_mood_low">A low mood. Be kind to yourself, rest, and talk to someone you trust. If it lasts more than two weeks or you feel hopeless, please see a doctor. Umang helpline: 0311 7786264.</string>
+    <string name="scan_title_mood">Mood: %1$d of 5</string>
+    <!-- profile clarity -->
+    <string name="edit_name_example">For example: Ayesha Khan</string>
+    <string name="edit_phone_example">For example: 0300 1234567</string>
+    <string name="edit_name_help">This name appears on your profile and in your PDF health report.</string>
+    <string name="edit_phone_help">Optional. Only used for your account and never shown to others.</string>
+    <string name="edit_account_info">Username: @%1$s\nEmail: %2$s\n(These two cannot be changed here.)</string>
+    <string name="pfs_edit">Change your name or phone number</string>
+    <string name="pfs_password">Choose a new password</string>
+    <string name="pfs_sync">Upload your scans to your account now</string>
+    <string name="pfs_deleted">Restore scans you deleted</string>
+    <string name="pfs_theme">Light, dark or follow the phone</string>
+    <string name="pfs_ailang">Language the assistant answers in</string>
+    <string name="pfs_about">How each scan works and its limits</string>
+    <string name="pfs_privacy">How your data is used</string>
+    <!-- Update 12: food diary, sunnah, drinks, recipes, home care, exercises -->
+    <string name="fd_title">Food diary</string>
+    <string name="fd_intro">Tick what you ate in each meal. You get a score for the day, warnings for your allergies and conditions, tips for tomorrow, and how your health may go if most days look like this.</string>
+    <string name="fd_today">Today</string>
+    <string name="fd_uses_profile">Your allergies and conditions from the Diet chart are being used.</string>
+    <string name="fd_set_profile">Tip: choose your allergies and conditions in Diet and allergies first, so the diary can warn you.</string>
+    <string name="fd_nothing">Nothing added yet.</string>
+    <string name="fd_add">Add or change foods</string>
+    <string name="fd_analysis">HOW WAS YOUR DAY?</string>
+    <string name="fd_score">Day score: %1$d of 100</string>
+    <string name="fd_today_counts">Food groups today</string>
+    <string name="fd_counts">Vegetables: %1$d\nFruit: %2$d\nProtein foods: %3$d\nSweets and fried snacks: %4$d</string>
+    <string name="fd_alerts">Allergy alert</string>
+    <string name="fd_alerts_note">Watch for swelling, hives, vomiting or trouble breathing. Call 1122 for a severe reaction.</string>
+    <string name="fd_warnings">Foods to limit for your conditions</string>
+    <string name="fd_goods">Good choices you made</string>
+    <string name="fd_tips">What to do next</string>
+    <string name="fd_week">LAST 7 DAYS</string>
+    <string name="fd_week_none">No days logged yet</string>
+    <string name="fd_week_avg">Average score %1$d (%2$d days logged)</string>
+    <string name="fd_footer">The score is a simple awareness guide, not a medical test. A long-term plan should come from your doctor or dietitian.</string>
+    <string name="tool_diary">Food diary</string>
+    <string name="tool_diary_sub">Score your day</string>
+    <string name="tool_sunnah">Sunnah foods</string>
+    <string name="tool_sunnah_sub">Honey, dates, habits</string>
+    <string name="tool_detox">Healthy drinks</string>
+    <string name="tool_detox_sub">Refreshing, low sugar</string>
+    <string name="tool_recipes">Healthy recipes</string>
+    <string name="tool_recipes_sub">Desi, sick-day, diabetic</string>
+    <string name="tool_remedies">Home care guide</string>
+    <string name="tool_remedies_sub">What to try, when to go</string>
+    <string name="tool_eyeex">Eye exercises</string>
+    <string name="tool_eyeex_sub">For screen tiredness</string>
+    <string name="tool_deskex">Desk stretches</string>
+    <string name="tool_deskex_sub">2 minute breaks</string>
+
+    <string name="info_title_sunnah">Sunnah foods and habits</string>
+    <string name="info_intro_sunnah">Healthy foods and habits linked to the Sunnah, with what modern science says. They support good health but do not replace medical treatment.</string>
+    <string name="info_title_detox">Healthy drinks</string>
+    <string name="info_intro_detox">Your liver and kidneys already clean your body every day. These drinks are refreshing and low in sugar. They are not miracle cures. Tap a drink for the recipe.</string>
+    <string name="info_title_recipes">Healthy recipes</string>
+    <string name="info_intro_recipes">Simple desi recipes. Each shows what it contains so you can avoid your allergens. Halal ingredients assumed.</string>
+    <string name="info_title_remedies">Home care guide</string>
+    <string name="info_intro_remedies">Safe things to try at home for common small problems, and the warning signs that mean you should see a doctor. Children under 5 and elderly people should see a doctor sooner.</string>
+    <string name="info_title_eyeex">Eye exercises</string>
+    <string name="info_intro_eyeex">Short exercises to relax tired eyes after screens. They do not change your eyesight number.</string>
+    <string name="info_title_deskex">Desk stretches</string>
+    <string name="info_intro_deskex">Two minute breaks for study or office. Move gently and stop if anything hurts.</string>
+
+    <string-array name="info_sunnah">
+        <item>Honey (shahad)::The Quran says about honey that "in it is healing for people" (16:69), and a narration in Bukhari and Muslim describes honey given to a man with a stomach upset.\nModern view: raw honey soothes sore throats and coughs and is a better sweetener than sugar, but it is still sugar.\nHow: 1 teaspoon in warm (not hot) water or tea.\nCare: never for babies under 1 year. People with diabetes should count it as sugar.</item>
+        <item>Black seed (kalonji)::Bukhari and Muslim report that black seed is a healing for every illness except death.\nModern view: small studies suggest modest help with cholesterol, blood sugar and blood pressure. It is a support, not a cure.\nHow: half a teaspoon of seeds or a little oil in food, honey or yogurt.\nCare: ask your doctor if you take blood thinners, sugar or blood pressure medicine.</item>
+        <item>Dates (khajoor)::The Prophet used to break his fast with fresh dates, or dry dates, or water (Abu Dawud and Tirmidhi).\nModern view: dates give quick energy, fibre, potassium and iron.\nHow: 2 or 3 dates to break the fast or as a snack.\nCare: dates are high in sugar. People with diabetes should ask how many are safe.</item>
+        <item>Olive oil (zaitoon)::Reported in Tirmidhi: "Eat olive oil and apply it, for it comes from a blessed tree." Olive and fig are also sworn by in Surah At-Tin.\nModern view: extra virgin olive oil is a heart-healthy fat that can replace some ghee and butter.\nHow: 1 tablespoon on salad or for light cooking.</item>
+        <item>Barley and talbina::Aisha reported the Prophet advising talbina (barley porridge) for the sick and grieving, saying it comforts the heart (Bukhari and Muslim).\nModern view: barley is rich in fibre (beta-glucan) that helps cholesterol and keeps blood sugar steadier. It is a good light meal when you are unwell.\nHow: see the Talbina recipe in Healthy recipes.\nCare: barley contains gluten.</item>
+        <item>Cucumber, melon and figs::The Prophet is reported to have eaten cucumber with fresh dates (Bukhari and Muslim).\nModern view: cucumber and melon are hydrating and low in calories. Figs help digestion. Pomegranate and grapes are mentioned in the Quran.\nCare: dried figs and melon have natural sugar, so diabetics should take small portions.</item>
+        <item>Vinegar and milk::Muslim reports that vinegar is an excellent condiment. The Prophet also drank milk and taught a dua for it.\nModern view: a little vinegar on salad is fine. Plain milk and yogurt give calcium and protein.\nCare: acidity patients should keep vinegar small. Avoid milk if you are allergic or lactose intolerant.</item>
+        <item>Eat in thirds::Tirmidhi and Ibn Majah report: the worst vessel to fill is the stomach. A few bites are enough to keep one strong, and if more is needed, one third for food, one third for drink and one third for air.\nModern view: this is the best rule against overeating, acidity and weight gain. Stop eating before you feel completely full.</item>
+        <item>Etiquette of eating::Say Bismillah, wash hands, eat with the right hand, eat from what is in front of you, sit and chew slowly, and say Alhamdulillah at the end.\nModern view: slow eating improves digestion and helps you notice fullness. Washing hands prevents stomach infections.</item>
+        <item>Miswak and clean teeth::Bukhari and Muslim: the Prophet said he would have commanded siwak before every prayer had it not been hard on his followers.\nModern view: miswak helps remove plaque. Also brush twice a day with fluoride toothpaste and see a dentist yearly.</item>
+        <item>Sleep and rest::The Prophet disliked sleeping before Isha and staying up talking after it (Bukhari and Muslim), and encouraged waking for Fajr.\nModern view: a regular early bedtime and 7 to 9 hours of sleep protect your heart, mood and blood sugar. Avoid screens in the last hour.</item>
+        <item>Fasting and walking::Fasting on Mondays and Thursdays, and on the white days (13, 14, 15 of each lunar month) is Sunnah. The Prophet was a brisk walker.\nModern view: occasional fasting and daily walking are healthy for most adults.\nCare: people with diabetes, heart, kidney or other illness must ask a doctor before fasting.</item>
+    </string-array>
+
+    <string-array name="info_detox">
+        <item>Lemon and mint water::Good for: refreshing, replaces soft drinks.\nIngredients: 1 litre water, juice of 1 lemon, 8 to 10 mint leaves, ice.\nSteps: crush the mint lightly, add lemon juice and water, chill 30 minutes.\nSugar free. People with acidity should keep it light.</item>
+        <item>Cucumber mint cooler::Good for: hot days, hydration.\nIngredients: 1 cucumber sliced, mint, 1 litre water, pinch of black salt.\nSteps: put everything in a jug and chill for 1 hour. Drink during the day.</item>
+        <item>Jeera (cumin) water::Good for: bloating and gas.\nIngredients: 1 teaspoon cumin seeds, 1 glass water.\nSteps: soak overnight or boil for 5 minutes, strain, sip warm after meals.</item>
+        <item>Saunf (fennel) water::Good for: heaviness after meals.\nIngredients: 1 teaspoon fennel seeds, 1 glass hot water.\nSteps: steep 10 minutes, strain and sip.</item>
+        <item>Ginger lemon tea::Good for: sore throat, nausea, colds.\nIngredients: 1 inch ginger sliced, 2 cups water, lemon juice, 1 teaspoon honey (optional).\nSteps: boil ginger 5 minutes, cool a little, add lemon and honey.\nHoney is not for babies under 1. Skip honey if diabetic.</item>
+        <item>Green tea with lemon::Good for: a sugar-free hot drink.\nIngredients: 1 green tea bag, hot (not boiling) water, lemon slice.\nSteps: steep 2 to 3 minutes. Not on an empty stomach if you get acidity, and not late at night because of caffeine.</item>
+        <item>Sabja (basil seed) nimbu pani::Good for: cooling in summer.\nIngredients: 1 teaspoon sabja seeds, 1 glass water, lemon, pinch of salt.\nSteps: soak seeds 10 minutes until they swell, then add lemon and salt. Sugar optional.</item>
+        <item>Dhaniya (coriander) water::Good for: a light daily drink.\nIngredients: 1 teaspoon coriander seeds, 1 glass water.\nSteps: soak overnight, boil for 3 minutes, strain and drink warm.</item>
+        <item>Jau (barley) water::Good for: a cooling drink that is gentle on the stomach.\nIngredients: half cup barley, 4 cups water, lemon.\nSteps: boil barley for 30 minutes, strain, add lemon. Drink the water chilled or warm. Contains gluten.</item>
+        <item>Salted lassi::Good for: summer cooling and protein.\nIngredients: 1 cup plain dahi, 1 cup cold water, pinch of salt and roasted cumin.\nSteps: blend or whisk well. People with high blood pressure should use very little salt. Contains milk.</item>
+        <item>Homemade ORS (for loose motions)::Good for: replacing fluids in diarrhoea or vomiting.\nIngredients: 1 litre clean boiled and cooled water, 6 level teaspoons sugar, half level teaspoon salt.\nSteps: stir until dissolved. Sip often. Make a fresh batch every 24 hours.\nPacket ORS is best when you can get it. Go to a doctor if the person cannot drink, is very sleepy, or has blood in the stool.</item>
+    </string-array>
+
+    <string-array name="info_remedies">
+        <item>Sore throat::Try: warm salted water gargles (half teaspoon salt in a glass) 3 to 4 times a day, warm fluids, honey in warm water (not for babies), rest your voice, steam.\nSee a doctor if: you cannot swallow or open your mouth, there is drooling, high fever, a rash, white patches, or it lasts more than a week.</item>
+        <item>Cough and cold::Try: rest, plenty of warm fluids, steam, honey with ginger or lemon, saline nose drops, sleeping with your head raised.\nAntibiotics do not work on colds.\nSee a doctor if: trouble breathing or wheezing, fever above 39 C or for more than 3 days, chest pain, coughing blood, a cough over 3 weeks, or a child under 3 months with any fever.</item>
+        <item>Mild fever (adults)::Try: rest, plenty of fluids and ORS, light clothes, a lukewarm sponge. Paracetamol may be used exactly as printed on the pack, never above the maximum.\nSee a doctor if: above 39.5 C, more than 3 days, stiff neck, severe headache, confusion, rash, trouble breathing, fits, or fever in dengue or malaria season with body pain.</item>
+        <item>Headache::Try: water, a short rest in a dark quiet room, a cold or warm cloth on the forehead or neck, a snack if you skipped a meal, less screen time. Tea or coffee may help some people.\nSee a doctor if: the worst headache of your life, sudden onset, after a head injury, with fever and stiff neck, weakness, vision change, confusion, or headaches that keep returning.</item>
+        <item>Diarrhoea (loose motions)::Try: ORS or homemade ORS after each loose stool, plain foods like khichdi, banana, rice and dahi, clean boiled water, wash hands well.\nAvoid: street food, milk-heavy sweets, and anti-diarrhoea tablets unless a doctor says so.\nSee a doctor if: blood or black stool, fever, severe belly pain, vomiting so you cannot drink, signs of dryness (very little urine, dry mouth, sunken eyes), a child or elderly person, or over 2 days.</item>
+        <item>Vomiting::Try: rest the stomach for an hour, then take tiny sips of ORS or water every few minutes, ginger tea, then plain foods.\nSee a doctor if: you cannot keep any fluids down for 6 hours, blood in the vomit, severe belly pain, head injury, signs of dryness, or yellow eyes.</item>
+        <item>Acidity and heartburn::Try: eat smaller meals, do not lie down for 2 to 3 hours after eating, raise the head of your bed, cut fried, spicy and very sour food, tea, coffee and fizzy drinks, plain dahi or cold milk may soothe, lose belly fat, stop smoking.\nSee a doctor if: trouble swallowing, vomiting, black stool, weight loss, chest pain (get urgent help), or acidity that comes most days.</item>
+        <item>Constipation::Try: 2 to 3 litres of water, fibre (daliya, bran roti, fruit, salad, prunes), isabgol husk in a glass of water at night, a daily walk, do not ignore the urge to go.\nSee a doctor if: blood in stool, severe pain, vomiting, sudden change in habit, or weight loss.</item>
+        <item>Gas and bloating::Try: eat slowly, avoid gulping air and fizzy drinks, walk after meals, jeera or saunf water, smaller portions of beans and cabbage.\nSee a doctor if: severe or one-sided belly pain, vomiting, black stool, or weight loss.</item>
+        <item>Muscle ache and back pain::Try: stay gently active (walking), avoid long bed rest, warm compress, light stretches, correct sitting posture, a firm mattress.\nSee a doctor if: numbness or weakness in a leg, trouble passing urine or stool, pain after a fall, fever, pain at night that does not ease, or no better in 2 weeks.</item>
+        <item>Minor cuts and scrapes::Try: wash with clean running water and soap, press with a clean cloth to stop bleeding, cover with a clean dressing, keep dry.\nSee a doctor if: deep or gaping wound, dirty or rusty object, animal bite, bleeding that will not stop, redness spreading, pus, or your tetanus shot is over 5 years old for a dirty wound.</item>
+        <item>Mouth ulcers and toothache::Try: warm salt water rinses, avoid spicy and sharp food, soft toothbrush, clove oil on a cotton bud for a toothache for a short time.\nSee a dentist or doctor if: swelling of the face, fever, an ulcer over 3 weeks, or pain that does not ease.</item>
+        <item>Heat rash and sunburn::Try: cool showers, loose cotton clothes, keep skin dry, calamine lotion, aloe vera gel, drink more water, avoid sun from 11 to 4.\nSee a doctor if: blisters over a large area, fever, confusion, or signs of infection.</item>
+        <item>Tired, strained eyes::Try: the 20-20-20 rule (every 20 minutes look at something 20 feet away for 20 seconds), blink fully, lower screen brightness, good room light, a screen at arm length, artificial tears if dry.\nSee an eye doctor if: sudden vision change, flashes, curtain over vision, eye pain, a red painful eye, or headaches with reading.</item>
+        <item>Trouble sleeping::Try: fixed sleep and wake times, no tea or coffee after 4 pm, no screens in the last hour, a short walk in the evening, a light dinner, warm water, quiet dark room, slow breathing (see Calm breathing).\nSee a doctor if: loud snoring with pauses in breathing, sleeplessness over 3 weeks, or low mood with it.</item>
+    </string-array>
+
+    <string-array name="info_eyeex">
+        <item>20-20-20 rule::Every 20 minutes of screen time, look at something about 6 metres (20 feet) away for 20 seconds. Set a timer on your phone.</item>
+        <item>Full blinking::Close your eyes gently, count to 2, then open. Repeat 10 times. Screens make us blink less, which dries the eyes.</item>
+        <item>Palming::Rub your palms together to warm them. Cup them over closed eyes without pressing. Relax and breathe slowly for 30 seconds.</item>
+        <item>Figure of eight::Imagine a large 8 on its side about 3 metres away. Trace it slowly with your eyes for 30 seconds, then reverse the direction.</item>
+        <item>Near and far focus::Hold your thumb at arm length and look at it. Slowly bring it close to your nose, then push it out again, keeping it clear. Repeat 10 times.</item>
+        <item>Warm compress::Soak a clean cloth in warm (not hot) water, wring it out and rest it over closed eyes for 5 minutes. Helps dry, tired eyes.</item>
+        <item>Look around::Without moving your head, look up, down, left and right slowly, 5 times each. Then close your eyes for 20 seconds.</item>
+    </string-array>
+
+    <string-array name="info_deskex">
+        <item>Neck stretch::Sit tall. Slowly tilt your right ear toward your right shoulder and hold 15 seconds. Switch sides. Do not pull with your hand.</item>
+        <item>Shoulder rolls::Roll both shoulders backwards in big circles, 10 times. Then forwards 10 times.</item>
+        <item>Chest opener::Clasp your hands behind your back, straighten your arms and lift gently while squeezing your shoulder blades. Hold 15 seconds.</item>
+        <item>Wrist and finger stretch::Extend one arm, palm up, and gently pull your fingers down with the other hand for 15 seconds. Then palm down. Switch arms.</item>
+        <item>Seated twist::Sit tall, place your right hand on the left knee and turn your upper body to the left. Hold 15 seconds and switch.</item>
+        <item>Stand and reach::Stand up, reach both arms overhead, and lean gently to each side for 10 seconds each.</item>
+        <item>Hamstring stretch::Sit near the edge of the chair, straighten one leg with the heel down, and lean forward with a straight back for 15 seconds. Switch legs.</item>
+        <item>Walk break::Every hour stand up, walk for 2 minutes and drink some water.</item>
+    </string-array>
+    <string name="life_title">Food and lifestyle</string>
+    <string name="life_sub">Daily diary, Sunnah, recipes and body tools</string>
+    <string name="life_body">Body and waist</string>
+    <string name="life_body_sub">Waist, ideal weight</string>
+    <string name="life_hr">Heart-rate zones</string>
+    <string name="life_hr_sub">Exercise safely</string>
+    <string name="life_fast">Fasting timer</string>
+    <string name="life_fast_sub">Roza and Sunnah fasts</string>
+    <string name="life_quit">Quit smoking</string>
+    <string name="life_quit_sub">Days, health, money saved</string>
+    <string name="life_blood">Blood groups</string>
+    <string name="life_blood_sub">Who can donate</string>
+    <string name="life_conv">Unit converter</string>
+    <string name="life_conv_sub">Sugar, cholesterol, kg</string>
+    <string name="med_time_btn">Time: %1$s (tap to change)</string>
+    <string name="med_mode_daily">Every day</string>
+    <string name="med_mode_every">Every few days (skip days in between)</string>
+    <string name="med_mode_once">One-time reminder after some days</string>
+    <string name="med_n_hint">Every how many days? (2 = every second day)</string>
+    <string name="med_after_hint">Remind me after how many days?</string>
+    <string name="med_course_hint">Course length in days (optional)</string>
+    <string name="med_mode_help">Example: a medicine to take every 3rd day for 30 days. Or a follow-up: remind me to see the doctor or repeat a test after 7 days.</string>
+    <string name="med_n_err">Please enter a valid number of days (1 to 60, course up to 365).</string>
+    <string name="med_desc_daily">Every day at %1$s</string>
+    <string name="med_desc_every">Every %1$d days at %2$s</string>
+    <string name="med_desc_course">Course: %1$d days</string>
+    <string name="med_desc_once">One time at %1$s on %2$s</string>
+    <string name="med_notif_title_once">Reminder</string>
+    <string name="med_notif_text_once">Follow-up reminder: %1$s</string>
+    <string name="logout_title">Log out?</string>
+    <string name="logout_msg">You will need to sign in again. Scans saved on this phone stay here and synced scans stay in your account.</string>
+    <string name="logout_yes">Yes, log out</string>
+    <string name="nav_care">Wellness</string>
+    <string name="care_title">Wellness</string>
+    <string name="care_sub">Food, recipes, Sunnah, guides and daily tools in one place</string>
+    <string name="care_sec_food">Food and drink</string>
+    <string name="care_sec_food_sub">Diary, your own foods, recipes, drinks</string>
+    <string name="care_sec_guides">Guides and explanations</string>
+    <string name="care_sec_guides_sub">Sunnah, myths, home care, first aid</string>
+    <string name="care_sec_body">Body and exercise</string>
+    <string name="care_sec_body_sub">Calculators, exercise and habits</string>
+    <string name="care_sec_tools">Safety tools</string>
+    <string name="care_sec_tools_sub">Labels, emergency numbers, vaccines</string>
+    <string name="home_history">My scan history</string>
+    <string name="home_history_sub">See and filter every scan you saved</string>
+    <string name="tool_foodcheck">Check my food</string>
+    <string name="tool_foodcheck_sub">Type anything you ate</string>
+    <string name="fc_title">Check my food</string>
+    <string name="fc_intro">Type anything you ate or drank, in English or Roman Urdu. You will get a clear verdict: should you have eaten it, why, what to eat instead, and what to do now. Your allergies and conditions from Diet and allergies are taken into account.</string>
+    <string name="fc_hint">For example: samosa, pepsi, chicken biryani</string>
+    <string name="fc_portion">PORTION</string>
+    <string name="fc_small">Small</string>
+    <string name="fc_normal">Normal</string>
+    <string name="fc_large">Large</string>
+    <string name="fc_check">Check this food</string>
+    <string name="fc_quick">QUICK PICKS</string>
+    <string name="fc_today">TODAY\'S LOG</string>
+    <string name="fc_need">Please type what you ate.</string>
+    <string name="fc_unknown">I do not know \"%1$s\" yet. What kind of food is it?</string>
+    <string name="fc_type">Type: %1$s</string>
+    <string name="fc_why">Why</string>
+    <string name="fc_instead">Better choices</string>
+    <string name="fc_after">If you already ate it</string>
+    <string name="fc_none">Nothing checked today. Add what you eat and the day summary will appear here.</string>
+    <string name="fc_summary">Day summary</string>
+    <string name="more_checks">More health checks</string>
+    <string name="more_checks_sub">Questionnaires, brain, eye and balance tests</string>
+    <string name="q_stress">Stress check</string>
+    <string name="q_stress_sub">4 quick questions</string>
+    <string name="q_sleep">Sleep check</string>
+    <string name="q_sleep_sub">How well do you sleep?</string>
+    <string name="q_diabetes">Diabetes risk</string>
+    <string name="q_diabetes_sub">Risk awareness</string>
+    <string name="q_heart">Heart habits</string>
+    <string name="q_heart_sub">How kind are you to your heart?</string>
+    <string name="q_water">Hydration check</string>
+    <string name="q_water_sub">Drinking enough?</string>
+    <string name="q_posture">Posture and screens</string>
+    <string name="q_posture_sub">Neck, back and eyes</string>
+    <string name="test_memory">Memory test</string>
+    <string name="test_memory_sub">Digit span game</string>
+    <string name="test_amsler">Amsler grid</string>
+    <string name="test_amsler_sub">Centre of vision</string>
+    <string name="test_balance">Balance test</string>
+    <string name="test_balance_sub">One-leg stand</string>
+    <string name="test_steps">Step counter</string>
+    <string name="test_steps_sub">Walk and count</string>
+    <string name="q_last">Last result</string>
+    <string name="q_see">See my result</string>
+    <string name="q_answer_all">Please answer question %1$d.</string>
+    <string name="q_next">What you can do</string>
+    <string name="q_note">This is a self-check for awareness, not a diagnosis. If you are worried about your health, please see a doctor.</string>
+    <string name="mem_title">Memory test</string>
+    <string name="mem_intro">A number appears for a moment. Remember it and type it back. It gets one digit longer every round. Most adults manage about 7.</string>
+    <string name="mem_best">Your best: %1$d digits</string>
+    <string name="mem_type">Type the number</string>
+    <string name="mem_start">Start</string>
+    <string name="mem_round">Round: %1$d digits. Remember it!</string>
+    <string name="mem_submit">Check</string>
+    <string name="mem_next">Next round</string>
+    <string name="mem_again">Play again</string>
+    <string name="mem_right">Correct! The next number is longer.</string>
+    <string name="mem_over">Game over. You remembered %1$d digits.</string>
+    <string name="mem_great">Excellent memory span. Sleep, exercise and learning keep it sharp.</string>
+    <string name="mem_good">A good result. Most adults remember 6 to 8 digits.</string>
+    <string name="mem_avg">Tiredness, stress and poor sleep lower memory. Try again when rested. Persistent memory trouble deserves a doctor visit.</string>
+    <string name="am_title">Amsler grid</string>
+    <string name="am_intro">A simple check of the centre of your vision (the macula). It helps notice early changes, one eye at a time. It is not a diagnosis.</string>
+    <string name="am_how">How to do it</string>
+    <string name="am_steps">1. Wear your reading glasses if you use them.\n2. Hold the phone about 30 to 40 cm away in good light, at full brightness.\n3. Cover one eye with your palm.\n4. Look only at the centre dot and do not move your eye.\n5. Notice: are all lines straight? Are any lines wavy, blurred, broken or missing? Are all the squares the same size?\n6. Repeat with the other eye.</string>
+    <string name="am_right">Right eye</string>
+    <string name="am_left">Left eye</string>
+    <string name="am_q">WHAT DO YOU SEE?</string>
+    <string name="am_ok">All lines look straight and clear</string>
+    <string name="am_bad">Some lines look wavy, blurred or missing</string>
+    <string name="am_ok_t">%1$s: looks normal</string>
+    <string name="am_ok_b">No distortion noticed. Test each eye separately and repeat monthly if you are over 50, have diabetes, or a family history of macular disease.</string>
+    <string name="am_bad_t">%1$s: see an eye doctor soon</string>
+    <string name="am_bad_b">Wavy, blurred or missing lines can be an early sign of a problem in the centre of the retina. Please book an eye exam in the next few days. Go sooner if it came suddenly. Do not wait.</string>
+    <string name="bal_title">Balance test</string>
+    <string name="bal_intro">Stand on one leg with your eyes open and see how long you can hold. Balance falls with age and is linked to the risk of falls.</string>
+    <string name="bal_safe">Stay safe</string>
+    <string name="bal_safe_b">Stand barefoot on a flat floor next to a wall or sturdy furniture you can grab. Do not do this test if you feel dizzy or have been told to avoid it. Ask someone to stand nearby.</string>
+    <string name="bal_age">YOUR AGE</string>
+    <string name="bal_start">Start (5 second countdown)</string>
+    <string name="bal_stop">Foot down: stop</string>
+    <string name="bal_ready">Get ready: %1$d</string>
+    <string name="bal_low">Balance needs attention</string>
+    <string name="bal_low_b">Under 5 seconds on one leg is linked to a higher risk of falling. Typical for your age is about %1$d seconds. Practise daily with support and mention it to your doctor.</string>
+    <string name="bal_mid">Fair balance</string>
+    <string name="bal_mid_b">A bit below the typical %1$d seconds for your age. Daily practice improves it quickly.</string>
+    <string name="bal_good">Good balance</string>
+    <string name="bal_good_b">Close to or better than the typical %1$d seconds for your age. Keep it up.</string>
+    <string name="bal_improve">How to improve</string>
+    <string name="bal_improve_b">\u2022 Practise standing on one leg while brushing your teeth, 30 seconds each side.\n\u2022 Walk heel to toe along a line.\n\u2022 Sit-to-stand from a chair 10 times.\n\u2022 Walking, tai chi style slow movements and yoga all help.\n\u2022 Check your eyesight, and remove loose rugs at home.</string>
+    <string name="st_title">Step counter</string>
+    <string name="st_intro">Counts your steps using the phone\'s own step sensor. Counting starts from when you first open this screen each day, then keeps going in the background.</string>
+    <string name="st_none">This phone has no step sensor.</string>
+    <string name="st_perm">Please allow Physical activity so steps can be counted.</string>
+    <string name="st_denied">Permission was denied. You can allow Physical activity for this app in phone settings.</string>
+    <string name="st_wait">Waiting for the sensor. Take a few steps.</string>
+    <string name="st_info">Goal: %1$d steps. You are at %2$d%%.</string>
+    <string name="st_est">Estimates</string>
+    <string name="st_est_b">About %1$.1f km and %2$.0f kcal. These are rough figures that depend on your stride and weight.</string>
+    <string name="st_why">Why 8,000 steps?</string>
+    <string name="st_why_b">Studies link about 7,000 to 8,000 steps a day with a lower risk of heart disease, diabetes and early death. If you do less now, add 1,000 steps every week.</string>
+    <string name="as_open">All user scans (newest first)</string>
+    <string name="as_title">All scans</string>
+    <string name="as_intro">The latest scans saved by registered users, newest first. Tap a scan to open that user. Guest scans are only counted on the dashboard, never stored.</string>
+    <string name="as_all">All</string>
+    <string name="as_heart">Heart</string>
+    <string name="as_cough">Cough</string>
+    <string name="as_eyelid">Eyelid</string>
+    <string name="as_voice">Voice</string>
+    <string name="as_deleted">Deleted by user</string>
+    <string name="as_deleted_flag">deleted by user</string>
+    <string name="as_counts">%1$d scans loaded: heart %2$d, cough %3$d, eyelid %4$d, voice %5$d, deleted by user %6$d</string>
+    <string name="as_none">No scans match.</string>
+    <string name="as_error">Could not read the scans. Publish the latest firebase/firestore.rules in the Firebase console (Firestore, Rules), make sure you are online, then try again.</string>
+    <string name="lang_title">App language</string>
+    <string name="lang_sub">English, Urdu or Roman Urdu</string>
+    <string name="sync_finished">Sync finished. Your scans are in your account.</string>
+    <string name="sync_problem">Sync problem: %1$s</string>
+    <string name="med_test">Test the alarm now</string>
+    <string name="med_test_text">This is how your reminder will ring.</string>
+    <string name="med_test_sent">Test alarm sent. If you did not hear it, check the alarm volume and that Do Not Disturb is off.</string>
+    <string name="med_ring_help">The reminder rings like an alarm, even when the app is closed. If your phone is by Xiaomi, Oppo, Vivo, Infinix or Tecno, also allow Autostart and set Battery to No restrictions for this app, or the phone may stop it.</string>
+</resources>
