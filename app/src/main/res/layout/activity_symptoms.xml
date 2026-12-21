@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground" android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <Button
+            android:id="@+id/btnBackSym" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/back" />
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/symptom_title" android:textColor="?attr/colorOnBackground"
+            android:textSize="24sp" android:textStyle="bold" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:lineSpacingExtra="3dp" android:text="@string/symptom_intro"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/symptom_red_title"
+            android:textColor="@color/status_red" android:textSize="15sp" android:textStyle="bold" />
+        <LinearLayout
+            android:id="@+id/symRed"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" />
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:text="@string/symptom_common_title"
+            android:textColor="?attr/colorOnSurface" android:textSize="15sp" android:textStyle="bold" />
+        <LinearLayout
+            android:id="@+id/symCommon"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" />
+        <Button
+            android:id="@+id/btnSymCheck"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="16dp" android:text="@string/symptom_check" />
+
+        <LinearLayout
+            android:id="@+id/symResult"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:orientation="vertical" android:visibility="gone">
+            <LinearLayout
+                android:id="@+id/symBanner"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp">
+                <ImageView
+                    android:id="@+id/symBannerIcon"
+                    android:layout_width="28dp" android:layout_height="28dp"
+                    android:importantForAccessibility="no" />
+                <TextView
+                    android:id="@+id/tvSymTitle"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="10dp" android:textSize="16sp" android:textStyle="bold" />
+            </LinearLayout>
+            <TextView
+                android:id="@+id/tvSymMsg"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:lineSpacingExtra="3dp" android:textColor="?attr/colorOnSurface" />
+            <TextView
+                android:id="@+id/symTipsTitle"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:text="@string/what_you_can_do"
+                android:textColor="?attr/colorOnSurface" android:textSize="15sp" android:textStyle="bold" />
+            <LinearLayout
+                android:id="@+id/symTips"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" />
+            <Button
+                android:id="@+id/btnSymCall"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:layout_marginTop="12dp" android:visibility="gone" />
+            <Button
+                android:id="@+id/btnSymHospital" style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/tool_hospital" android:visibility="gone" />
+        </LinearLayout>
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/disclaimer"
+            android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

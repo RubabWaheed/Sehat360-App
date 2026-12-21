@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground" android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <Button
+            android:id="@+id/btnBackTest" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/back" />
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/vision_title" android:textColor="?attr/colorOnBackground"
+            android:textSize="24sp" android:textStyle="bold" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:lineSpacingExtra="3dp" android:text="@string/vision_intro"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/eyeChips"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" app:selectionRequired="true" app:singleSelection="true">
+            <com.google.android.material.chip.Chip
+                android:id="@+id/eyeBoth" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:checked="true" android:text="@string/vision_both" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/eyeRight" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/vision_right" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/eyeLeft" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/vision_left" />
+        </com.google.android.material.chip.ChipGroup>
+        <TextView
+            android:id="@+id/tvVisionLevel"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:gravity="center"
+            android:textColor="?attr/colorPrimary" android:textStyle="bold" />
+        <com.sehatscan360.app.ui.common.TumblingEView
+            android:id="@+id/eView"
+            android:layout_width="match_parent" android:layout_height="190dp"
+            android:layout_marginTop="8dp" android:contentDescription="@string/vision_title" />
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_horizontal" android:orientation="horizontal">
+            <Button
+                android:id="@+id/btnUp" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="wrap_content" android:layout_height="56dp"
+                android:minWidth="140dp" android:text="@string/vision_up" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_horizontal" android:orientation="horizontal">
+            <Button
+                android:id="@+id/btnLeftDir" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1"
+                android:text="@string/vision_left_dir" />
+            <Button
+                android:id="@+id/btnDown" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1"
+                android:layout_marginStart="8dp" android:text="@string/vision_down" />
+            <Button
+                android:id="@+id/btnRightDir" style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp" android:layout_height="56dp" android:layout_weight="1"
+                android:layout_marginStart="8dp" android:text="@string/vision_right_dir" />
+        </LinearLayout>
+        <Button
+            android:id="@+id/btnCant" style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="@string/vision_cant" />
+    </LinearLayout>
+</ScrollView>
