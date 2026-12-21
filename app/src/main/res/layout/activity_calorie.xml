@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground" android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <Button android:id="@+id/btnBackK" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/back" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/cal_title" android:textColor="?attr/colorOnBackground"
+            android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:text="@string/cal_intro" android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <com.google.android.material.chip.ChipGroup android:id="@+id/chipSex"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" app:selectionRequired="true" app:singleSelection="true">
+            <com.google.android.material.chip.Chip android:id="@+id/sexMale" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/cal_male" />
+            <com.google.android.material.chip.Chip android:id="@+id/sexFemale" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cal_female" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Sehat.TextInput"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:hint="@string/cal_age">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etAge"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Sehat.TextInput"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="@string/cal_height">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etHeight"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Sehat.TextInput"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="@string/cal_weight">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etWeight"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:text="@string/cal_activity" android:textColor="?attr/colorPrimary"
+            android:textSize="12sp" android:textStyle="bold" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/chipAct"
+            android:layout_width="match_parent" android:layout_height="wrap_content" app:selectionRequired="true" app:singleSelection="true">
+            <com.google.android.material.chip.Chip android:id="@+id/act0" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/cal_act0" />
+            <com.google.android.material.chip.Chip android:id="@+id/act1" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cal_act1" />
+            <com.google.android.material.chip.Chip android:id="@+id/act2" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cal_act2" />
+            <com.google.android.material.chip.Chip android:id="@+id/act3" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cal_act3" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/cal_goal" android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+        <com.google.android.material.chip.ChipGroup android:id="@+id/chipGoal"
+            android:layout_width="match_parent" android:layout_height="wrap_content" app:selectionRequired="true" app:singleSelection="true">
+            <com.google.android.material.chip.Chip android:id="@+id/goalLose" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cal_goal_lose" />
+            <com.google.android.material.chip.Chip android:id="@+id/goalKeep" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/cal_goal_keep" />
+            <com.google.android.material.chip.Chip android:id="@+id/goalGain" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cal_goal_gain" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <Button android:id="@+id/btnCalc"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="12dp" android:text="@string/cal_calc" />
+        <LinearLayout android:id="@+id/calOut"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:gravity="center" android:text="@string/disclaimer"
+            android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
