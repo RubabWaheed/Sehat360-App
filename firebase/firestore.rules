@@ -1,0 +1,116 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+    function isAdmin() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+
+    // ---------------------------------------------------------------- users
+    // A user can never change their own role or status. The admin can read, create, edit and
+    // delete normal users, but never touches another admin and never changes a role.
+    match /users/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create: if (isOwner(uid)
+                        && request.resource.data.role == 'user'
+                        && request.resource.data.status == 'active')
+                    || (isAdmin() && request.resource.data.role == 'user');
+      allow update: if (isOwner(uid)
+                        && request.resource.data.role == resource.data.role
+                        && request.resource.data.status == resource.data.status)
+                    || (isAdmin() && resource.data.role != 'admin'
+                        && request.resource.data.role == resource.data.role);
+      allow delete: if isOwner(uid) || (isAdmin() && resource.data.role != 'admin');
+
+      // Scans. A user's "delete" only sets deletedByUser = true: the data stays for the admin.
+      // The user can undo within 5 minutes; after that only the admin can bring it back.
+      match /scans/{id} {
+        allow read: if isOwner(uid) || isAdmin();
+        allow create: if isOwner(uid) && request.resource.data.get('deletedByUser', false) == false;
+        allow update: if isOwner(uid) && (
+              resource.data.get('deletedByUser', false) == false
+              || (request.resource.data.get('deletedByUser', false) == false
+                  && resource.data.get('deletedAt', null) != null
+                  && request.time < resource.data.deletedAt + duration.value(5, 'm')));
+        // real deletion is only used by the "delete my account" flow
+        allow delete: if isOwner(uid);
+        allow create, update, delete: if isAdmin();
+      }
+
+      // familyProfiles, reminders, saved, reports, notifications, consents
+      match /{sub}/{doc} {
+        allow read, write: if isOwner(uid) && sub != 'scans';
+        allow read, delete: if isAdmin();
+      }
+    }
+
+    // Lets the admin count scans across all users (collection group query).
+    match /{path=**}/scans/{id} {
+      allow read: if isAdmin();
+    }
+
+    // ------------------------------------------------------------ usernames
+    // The document id IS the username, so it can exist once. Anyone may read ONE document
+    // (needed to log in with a username). Listing is blocked.
+    match /usernames/{name} {
+      allow get: if true;
+      allow list: if false;
+      allow create: if (signedIn()
+                        && request.resource.data.uid == request.auth.uid
+                        && !exists(/databases/$(database)/documents/usernames/$(name)))
+                    || (isAdmin()
+                        && !exists(/databases/$(database)/documents/usernames/$(name)));
+      allow delete: if (signedIn() && resource.data.uid == request.auth.uid) || isAdmin();
+      allow update: if false;
+    }
+
+    // Note that the admin removed this account (read once by the removed user).
+    match /deletedAccounts/{uid} {
+      allow read: if isOwner(uid) || isAdmin();
+      allow create: if isAdmin();
+      allow delete: if false;
+    }
+
+    // ------------------------------------------------ restore requests
+    // A user asks to get a deleted scan back; only the admin can approve or reject.
+    match /restoreRequests/{id} {
+      allow read: if isAdmin() || (signedIn() && resource.data.uid == request.auth.uid);
+      allow create: if signedIn()
+                    && request.resource.data.uid == request.auth.uid
+                    && request.resource.data.status == 'pending';
+      allow update, delete: if isAdmin();
+    }
+
+    // -------------------------------------------------- guest counters
+    // Anonymous totals only (how many guest sessions and scans per day). Each write can add at most 1.
+    match /guestStats/{day} {
+      allow read: if isAdmin();
+      allow create: if request.resource.data.keys().hasOnly(['date', 'sessions', 'heart', 'cough', 'eyelid', 'voice'])
+                    && request.resource.data.get('sessions', 0) <= 1
+                    && request.resource.data.get('heart', 0) <= 1
+                    && request.resource.data.get('cough', 0) <= 1
+                    && request.resource.data.get('eyelid', 0) <= 1
+                    && request.resource.data.get('voice', 0) <= 1;
+      allow update: if request.resource.data.keys().hasOnly(['date', 'sessions', 'heart', 'cough', 'eyelid', 'voice'])
+                    && request.resource.data.get('sessions', 0) - resource.data.get('sessions', 0) in [0, 1]
+                    && request.resource.data.get('heart', 0) - resource.data.get('heart', 0) in [0, 1]
+                    && request.resource.data.get('cough', 0) - resource.data.get('cough', 0) in [0, 1]
+                    && request.resource.data.get('eyelid', 0) - resource.data.get('eyelid', 0) in [0, 1]
+                    && request.resource.data.get('voice', 0) - resource.data.get('voice', 0) in [0, 1];
+    }
+
+    // ---------------------------------------------------------- audit log
+    // Admin actions: append only.
+    match /auditLogs/{id} {
+      allow read: if isAdmin();
+      allow create: if isAdmin() && request.resource.data.adminUid == request.auth.uid;
+      allow update, delete: if false;
+    }
+
+    match /{document=**} { allow read, write: if false; }
+  }
+}
