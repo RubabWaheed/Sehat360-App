@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/bg_hero_bottom" android:orientation="vertical"
+        android:paddingBottom="14dp" android:paddingStart="20dp" android:paddingEnd="12dp" android:paddingTop="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <ImageView
+                android:layout_width="36dp" android:layout_height="36dp"
+                android:importantForAccessibility="no" android:src="@drawable/ic_chat" android:tint="@color/onPrimary" />
+            <LinearLayout
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/ai_title" android:textColor="@color/onPrimary"
+                    android:textSize="20sp" android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/tvAiMode"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:alpha="0.85" android:textColor="@color/onPrimary" android:textSize="12sp" />
+            </LinearLayout>
+            <ImageButton
+                android:id="@+id/btnAiSettings"
+                android:layout_width="48dp" android:layout_height="48dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/ai_settings_title" android:src="@drawable/ic_settings" android:tint="@color/onPrimary" />
+        </LinearLayout>
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipLang"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" app:selectionRequired="true" app:singleSelection="true">
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipAuto" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:checked="true" android:text="@string/ai_lang_auto" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipEn" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/ai_lang_en" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipRu" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/ai_lang_ru" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipUr" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/ai_lang_ur" />
+        </com.google.android.material.chip.ChipGroup>
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvChat"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:paddingBottom="8dp" android:paddingTop="8dp"
+        android:paddingStart="12dp" android:paddingEnd="12dp" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:scrollbars="none">
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipSuggest"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:paddingStart="12dp" android:paddingEnd="12dp" app:singleLine="true" />
+    </HorizontalScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal"
+        android:paddingBottom="4dp" android:paddingStart="12dp" android:paddingEnd="12dp">
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/Widget.Sehat.TextInput"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:hint="@string/ai_hint">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etMsg"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:imeOptions="actionSend" android:inputType="textCapSentences|textMultiLine"
+                android:maxLines="4" android:textDirection="firstStrong" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <ImageButton
+            android:id="@+id/btnMic"
+            android:layout_width="48dp" android:layout_height="48dp" android:layout_marginStart="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="@string/ai_mic"
+            android:src="@drawable/ic_mic" android:tint="?attr/colorPrimary" />
+        <ImageButton
+            android:id="@+id/btnSend"
+            android:layout_width="52dp" android:layout_height="52dp" android:layout_marginStart="8dp"
+            android:background="@drawable/bg_send" android:contentDescription="@string/ai_send"
+            android:src="@drawable/ic_send" android:tint="@color/onPrimary" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:paddingBottom="6dp" android:paddingStart="16dp" android:paddingEnd="16dp"
+        android:text="@string/ai_disclaimer_short" android:textColor="?attr/colorOnSurfaceVariant"
+        android:textSize="11sp" />
+</LinearLayout>
