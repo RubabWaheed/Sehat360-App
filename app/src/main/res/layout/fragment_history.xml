@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="@string/nav_history"
+            android:textColor="?attr/colorOnBackground" android:textSize="26sp" android:textStyle="bold" />
+        <Button
+            android:id="@+id/btnExport" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/export_csv" />
+        <Button
+            android:id="@+id/btnDeleted" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/deleted_scans" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvTrendTitle"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:text="@string/hr_trend"
+        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="13sp" />
+
+    <com.sehatscan360.app.ui.common.TrendView
+        android:id="@+id/trend"
+        android:layout_width="match_parent" android:layout_height="150dp" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chips"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:selectionRequired="true" app:singleSelection="true">
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipAll" style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:checked="true" android:text="@string/filter_all" />
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipGreen" style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/status_green" />
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipAmber" style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/status_amber" />
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipRed" style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/status_red" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:scrollbars="none">
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/typeChips"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            app:selectionRequired="true" app:singleSelection="true" app:singleLine="true">
+            <com.google.android.material.chip.Chip
+                android:id="@+id/typeAll" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:checked="true" android:text="@string/type_all" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/typeHeart" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/type_heart" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/typeCough" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/type_cough" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/typeEyelid" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/type_eyelid" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/typeVoice" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/type_voice" />
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <TextView
+        android:id="@+id/tvHistSummary"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:gravity="center" android:text="@string/history_empty"
+        android:textColor="?attr/colorOnSurfaceVariant" android:visibility="gone" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvHistory"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:layout_marginTop="8dp" />
+</LinearLayout>
