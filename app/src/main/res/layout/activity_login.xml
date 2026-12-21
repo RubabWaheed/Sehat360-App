@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground" android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero_bottom" android:gravity="center_horizontal"
+            android:orientation="vertical" android:paddingBottom="64dp" android:paddingTop="24dp"
+            android:paddingStart="24dp" android:paddingEnd="24dp">
+            <FrameLayout android:layout_width="76dp" android:layout_height="76dp"
+                android:background="@drawable/bg_circle_mint">
+                <ImageView android:layout_width="44dp" android:layout_height="44dp" android:layout_gravity="center"
+                    android:importantForAccessibility="no" android:src="@drawable/ic_heart" />
+            </FrameLayout>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp" android:text="@string/app_name"
+                android:textColor="@color/onPrimary" android:textSize="26sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:alpha="0.85" android:gravity="center"
+                android:text="@string/auth_tagline" android:textColor="@color/onPrimary" android:textSize="14sp" />
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:layout_marginTop="-40dp"
+            app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="24dp"
+            app:cardElevation="4dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="20dp">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/welcome_back" android:textColor="?attr/colorOnSurface"
+                    android:textSize="22sp" android:textStyle="bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:text="@string/login_sub"
+                    android:textColor="?attr/colorOnSurfaceVariant" android:textSize="13sp" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilId" style="@style/Widget.Sehat.TextInput"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp" android:hint="@string/username_or_email">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etId" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textEmailAddress" android:maxLines="1" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/tilPass" style="@style/Widget.Sehat.TextInput"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp" android:hint="@string/password"
+                    app:endIconMode="password_toggle">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etPass" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textPassword" android:maxLines="1" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <Button android:id="@+id/btnForgot" style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="end" android:text="@string/forgot_password" />
+
+                <Button android:id="@+id/btnLogin"
+                    android:layout_width="match_parent" android:layout_height="56dp"
+                    android:layout_marginTop="4dp" android:text="@string/log_in" />
+
+                <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleSmall"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal" android:layout_marginTop="10dp"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <Button android:id="@+id/btnSignup" style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:text="@string/create_account" />
+
+            <Button android:id="@+id/btnGuest" style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal" android:layout_marginTop="4dp"
+                android:text="@string/continue_guest" />
+            <Button android:id="@+id/btnLang" style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/lang_title" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:gravity="center" android:text="@string/disclaimer"
+                android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
