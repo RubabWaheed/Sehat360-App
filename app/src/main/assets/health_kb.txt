@@ -1,0 +1,996 @@
+# Sehat Assistant knowledge base. One topic per block.
+# Format: "@topic id", "keys: a | b | c" (lowercase, any language), then en:/ru:/ur: sections (several lines each).
+# ru = Roman Urdu, ur = Urdu script. Keys starting with a short word (3 letters or fewer) are matched as whole words.
+
+@topic _emergency
+keys: chest pain | heart attack | cant breathe | can't breathe | cannot breathe | difficulty breathing | trouble breathing | unconscious | fainted | seizure | stroke | heavy bleeding | bleeding a lot | poison | overdose | snake bite | seene mein dard | seenay mein dard | seene me dard | saans nahi | saans nahin | saans phool | behosh | dil ka daura | khoon band nahi | zeher | dora pada | دل کا دورہ | سینے میں درد | سانس نہیں | سانس پھول | بے ہوش | زہر | دورہ پڑ | خون بند نہیں
+en: This can be an emergency. Please do not wait:
+• Call 1122 (Rescue) or go to the nearest hospital right now.
+• Do not drive yourself. Sit or lie down and stay calm.
+• Tell someone near you what is happening.
+I am not able to examine you, so please get urgent help first.
+ru: Ye emergency ho sakti hai. Intezar mat karein:
+• Foran 1122 (Rescue) par call karein ya qareebi hospital pohnchein.
+• Khud gaari mat chalayen. Baith jayen ya late jayen aur pur sukoon rahen.
+• Apne paas kisi ko bata dein ke kya ho raha hai.
+Main aap ka muaina nahi kar sakta, is liye pehle fori madad len.
+ur: یہ ایمرجنسی ہو سکتی ہے۔ انتظار نہ کریں:
+• فوراً 1122 (ریسکیو) پر کال کریں یا قریبی ہسپتال پہنچیں۔
+• خود گاڑی نہ چلائیں۔ بیٹھ جائیں یا لیٹ جائیں اور پرسکون رہیں۔
+• اپنے پاس کسی کو بتا دیں کہ کیا ہو رہا ہے۔
+میں آپ کا معائنہ نہیں کر سکتا، اس لیے پہلے فوری مدد لیں۔
+
+@topic _selfharm
+keys: suicide | kill myself | end my life | want to die | self harm | khudkushi | khud kushi | marna chahta | marna chahti | jeena nahi chahta | jeena nahi chahti | zindagi khatam | خودکشی | مرنا چاہتا | مرنا چاہتی | جینا نہیں
+en: I am really sorry you feel this way, and I am glad you said it. You do not have to carry this alone.
+• If you might act on these thoughts, call 1122 or go to the nearest hospital now.
+• Please tell someone you trust (family, a friend) how you feel and stay with them.
+• A doctor or counsellor can help, and these feelings can get better with support.
+ru: Mujhe afsos hai ke aap aisa mehsoos kar rahe hain, aur achha hai ke aap ne bataya. Aap ko ye akele nahi uthana.
+• Agar aap in khayalat par amal karne ka soch rahe hain to foran 1122 par call karein ya qareebi hospital jayen.
+• Kisi bharose ke insaan (ghar wale, dost) ko apni kaifiyat batayen aur un ke saath rahen.
+• Doctor ya counsellor madad kar sakte hain, aur sahara milne se ye kaifiyat behtar ho sakti hai.
+ur: مجھے افسوس ہے کہ آپ ایسا محسوس کر رہے ہیں، اور اچھا ہے کہ آپ نے بتایا۔ آپ کو یہ اکیلے نہیں اٹھانا۔
+• اگر آپ ان خیالات پر عمل کرنے کا سوچ رہے ہیں تو فوراً 1122 پر کال کریں یا قریبی ہسپتال جائیں۔
+• کسی بھروسے کے شخص (گھر والے، دوست) کو اپنی کیفیت بتائیں اور ان کے ساتھ رہیں۔
+• ڈاکٹر یا کاؤنسلر مدد کر سکتے ہیں، اور سہارا ملنے سے یہ کیفیت بہتر ہو سکتی ہے۔
+
+@topic _greeting
+keys: hello | hi | hey | salam | salaam | assalam | assalamualaikum | aoa | good morning | good evening | good afternoon | السلام | سلام | ہیلو
+en: Hello! I am the Sehat Assistant. Ask me about symptoms, healthy habits, food, sleep, stress or how to use the scans. You can write in English, Roman Urdu or Urdu.
+ru: Assalam o alaikum! Main Sehat Assistant hoon. Aap mujh se symptoms, sehatmand aadatein, khuraak, neend, stress ya scans ke bare mein pooch sakte hain. Aap English, Roman Urdu ya Urdu mein likh sakte hain.
+ur: السلام علیکم! میں صحت اسسٹنٹ ہوں۔ آپ مجھ سے علامات، صحت مند عادات، خوراک، نیند، ذہنی دباؤ یا اسکین استعمال کرنے کے بارے میں پوچھ سکتے ہیں۔ آپ انگلش، رومن اردو یا اردو میں لکھ سکتے ہیں۔
+
+@topic _thanks
+keys: thanks | thank you | thx | shukriya | shukria | jazakallah | jazak allah | شکریہ | جزاک اللہ
+en: You are welcome! Take care of yourself. Ask me anything else any time.
+ru: Khush rahein! Apna khayal rakhein. Koi aur sawal ho to bejhijhak poochein.
+ur: خوش رہیں! اپنا خیال رکھیں۔ کوئی اور سوال ہو تو بلا جھجھک پوچھیں۔
+
+@topic _who
+keys: who are you | what are you | your name | are you ai | are you a doctor | are you human | tum kaun | aap kaun | kon ho | kaun ho | tumhara naam | aap ka naam | تم کون | آپ کون | آپ کا نام
+en: I am the Sehat Assistant inside Sehat Scan 360. I give general health information and tips from a built-in knowledge base, and I can read your latest scan results. I am not a doctor and I cannot diagnose. For anything serious, please see a doctor.
+ru: Main Sehat Scan 360 ka Sehat Assistant hoon. Main apne andar maujood maloomat se aam sehat ki rehnumai deta hoon aur aap ke aakhri scan results bhi dekh sakta hoon. Main doctor nahi hoon aur tashkhees nahi kar sakta. Kisi bhi sanjeeda masle mein doctor se milein.
+ur: میں صحت اسکین 360 کا صحت اسسٹنٹ ہوں۔ میں اپنے اندر موجود معلومات سے عام صحت کی رہنمائی دیتا ہوں اور آپ کے آخری اسکین نتائج بھی دیکھ سکتا ہوں۔ میں ڈاکٹر نہیں ہوں اور تشخیص نہیں کر سکتا۔ کسی بھی سنجیدہ مسئلے میں ڈاکٹر سے ملیں۔
+
+@topic _help
+keys: help | what can you do | what can i ask | kya kar sakte | kya puch | madad | kya pooch | مدد | کیا کر سکتے | کیا پوچھ
+en: You can ask me things like:
+• "I have a fever, what should I do?"
+• "What is a normal heart rate?"
+• "How can I improve my sleep?"
+• "Meri last scan kaisi thi?" (about your results)
+• "How does the cough scan work?"
+I answer in English, Roman Urdu and Urdu.
+ru: Aap mujh se is tarah ke sawal pooch sakte hain:
+• "Mujhe bukhar hai, kya karun?"
+• "Normal heart rate kitna hota hai?"
+• "Neend behtar kaise karun?"
+• "Meri last scan kaisi thi?" (aap ke results ke bare mein)
+• "Cough scan kaise kaam karta hai?"
+Main English, Roman Urdu aur Urdu mein jawab deta hoon.
+ur: آپ مجھ سے اس طرح کے سوال پوچھ سکتے ہیں:
+• "مجھے بخار ہے، کیا کروں؟"
+• "نارمل ہارٹ ریٹ کتنا ہوتا ہے؟"
+• "نیند بہتر کیسے کروں؟"
+• "میری آخری اسکین کیسی تھی؟" (آپ کے نتائج کے بارے میں)
+• "کھانسی اسکین کیسے کام کرتا ہے؟"
+میں انگلش، رومن اردو اور اردو میں جواب دیتا ہوں۔
+
+@topic _app_scans
+keys: how to scan | how does heart scan | heart scan kaise | scan kaise | finger scan | how does the scan | how to use | ungli | انگلی | اسکین کیسے | کیسے استعمال | kaise istemal | kaise use
+en: How the scans work:
+• Heart rate: cover the back camera and flash fully with a fingertip, press lightly, stay still for about 25 seconds, and sit quietly first.
+• Cough: hold the phone about 15 cm from your mouth in a quiet room and cough 3 to 5 times.
+• Eyelid: gently pull down your lower eyelid in daylight, keep the pink inner part in the box.
+• Voice: say a steady "aaah" for 5 seconds.
+They are screening aids, not diagnoses.
+ru: Scans kaise kaam karte hain:
+• Heart rate: pichle camera aur flash ko ungli se poora dhaken, halka dabayen, takreeban 25 second hilein nahi, aur pehle sukoon se baith jayen.
+• Cough: phone ko mooh se takreeban 15 cm door rakhen, khamosh jagah par 3 se 5 dafa khansen.
+• Eyelid: din ki roshni mein neechay ki palak halki si neechay karen aur andar ka gulabi hissa box mein rakhen.
+• Voice: 5 second tak ek hamwar "aaah" kahen.
+Ye screening ke madadgar hain, tashkhees nahi.
+ur: اسکین کیسے کام کرتے ہیں:
+• ہارٹ ریٹ: پچھلے کیمرے اور فلیش کو انگلی سے پوری طرح ڈھانپیں، ہلکا دبائیں، تقریباً 25 سیکنڈ ہلیں نہیں، اور پہلے سکون سے بیٹھ جائیں۔
+• کھانسی: فون کو منہ سے تقریباً 15 سینٹی میٹر دور رکھیں، خاموش جگہ پر 3 سے 5 بار کھانسیں۔
+• پپوٹا: دن کی روشنی میں نچلی پلک ہلکی سی نیچے کریں اور اندر کا گلابی حصہ باکس میں رکھیں۔
+• آواز: 5 سیکنڈ تک ایک ہموار "آآآہ" کہیں۔
+یہ اسکریننگ کے مددگار ہیں، تشخیص نہیں۔
+
+@topic _app_accuracy
+keys: accurate | accuracy | how reliable | reliable | trust the scan | kitna sahi | sahi hai | kitni sahi | bharosa | درست ہے | کتنا صحیح | کتنی درست
+en: Honest answer:
+• Heart rate uses your camera. It is usually close to a smartwatch when you sit still, but movement or a loose finger can spoil it.
+• Eyelid colour uses a model trained on photos; it is a hint for anaemia, not a blood test.
+• Cough and voice use simple sound rules and can be fooled by noise.
+Always confirm worries with a doctor and a proper test.
+ru: Seedha jawab:
+• Heart rate aap ke camera se naapa jata hai. Sukoon se baithne par ye aam taur par smartwatch ke qareeb hota hai, magar hilne ya dheeli ungli se kharab ho sakta hai.
+• Eyelid ka rang ek model se dekha jata hai jo tasveeron par train hua; ye khoon ki kami ka ishara hai, blood test nahi.
+• Cough aur voice saadah awaaz ke usoolon par hain aur shor se dhoka kha sakte hain.
+Koi bhi fikar ho to doctor aur sahi test se tasdeeq karein.
+ur: سیدھا جواب:
+• ہارٹ ریٹ آپ کے کیمرے سے ناپا جاتا ہے۔ سکون سے بیٹھنے پر یہ عام طور پر اسمارٹ واچ کے قریب ہوتا ہے، مگر ہلنے یا ڈھیلی انگلی سے خراب ہو سکتا ہے۔
+• پپوٹے کا رنگ ایک ماڈل سے دیکھا جاتا ہے جو تصویروں پر تربیت یافتہ ہے؛ یہ خون کی کمی کا اشارہ ہے، بلڈ ٹیسٹ نہیں۔
+• کھانسی اور آواز سادہ آواز کے اصولوں پر ہیں اور شور سے دھوکا کھا سکتے ہیں۔
+کوئی بھی فکر ہو تو ڈاکٹر اور درست ٹیسٹ سے تصدیق کریں۔
+
+@topic fever
+keys: fever | temperature | high temp | bukhar | bukhaar | tez bukhar | jism garam | tap | بخار | تیز بخار | جسم گرم
+en: Fever is the body fighting an infection. What helps:
+• Rest and drink plenty of fluids (water, ORS, soup).
+• Wear light clothes and keep the room cool; a lukewarm sponge can help.
+• Paracetamol can reduce fever and aches, as directed on the pack.
+See a doctor if the fever is above 39.5°C (103°F), lasts more than 3 days, or comes with a stiff neck, rash, confusion, trouble breathing or repeated vomiting. For babies under 3 months, small children and older people, see a doctor early.
+ru: Bukhar jism ka infection se ladne ka tareeqa hai. Kya karein:
+• Aaram karein aur paani, ORS, soup khoob piyen.
+• Halke kapray pehnen aur kamra thanda rakhen; neem garam paani se jism pochna madadgar hai.
+• Paracetamol bukhar aur dard kam karti hai, pack par likhi hidayat ke mutabiq.
+Agar bukhar 103°F (39.5°C) se zyada ho, 3 din se zyada rahe, ya gardan akarna, daane, behoshi ya uljhan, saans mein dushwari ya baar baar ulti ho to doctor ko dikhayen. 3 maah se chhote bachon, chhote bachon aur buzurgon ko jaldi doctor ke paas le jayen.
+ur: بخار جسم کا انفیکشن سے لڑنے کا طریقہ ہے۔ کیا کریں:
+• آرام کریں اور پانی، او آر ایس اور سوپ خوب پئیں۔
+• ہلکے کپڑے پہنیں اور کمرہ ٹھنڈا رکھیں؛ نیم گرم پانی سے جسم پونچھنا مددگار ہے۔
+• پیراسیٹامول بخار اور درد کم کرتی ہے، پیکٹ پر لکھی ہدایت کے مطابق۔
+اگر بخار 103°F (39.5°C) سے زیادہ ہو، 3 دن سے زیادہ رہے، یا گردن اکڑنے، دانے، بے ہوشی یا الجھن، سانس میں دشواری یا بار بار الٹی ہو تو ڈاکٹر کو دکھائیں۔ 3 ماہ سے کم عمر بچوں، چھوٹے بچوں اور بزرگوں کو جلد ڈاکٹر کے پاس لے جائیں۔
+
+@topic cough
+keys: cough | cold | flu | runny nose | khansi | khaansi | khasi | nazla | zukam | zukaam | sardi | khansna | کھانسی | نزلہ | زکام | سردی لگ
+en: Most coughs and colds are viral and settle in 1 to 2 weeks. What helps:
+• Warm fluids, honey with warm water (not for children under 1 year), steam and rest.
+• Avoid smoke, dust and cold drinks if they bother your throat.
+• Cover your mouth when you cough and wash your hands.
+See a doctor if the cough lasts more than 3 weeks, you cough blood, have high fever, chest pain, wheezing or shortness of breath, or lose weight without trying.
+ru: Zyadatar khansi nazla viral hote hain aur 1 se 2 hafton mein theek ho jate hain. Kya madad karta hai:
+• Garam mashroobat, garam paani mein shahad (1 saal se chhote bachon ko nahi), bhaap aur aaram.
+• Dhuan, dhool aur thande mashroobat se bachen agar gale ko tang karein.
+• Khansi ke waqt mooh dhaken aur haath dhoyen.
+Agar khansi 3 hafton se zyada rahe, khoon aaye, tez bukhar, seene mein dard, seeti ki awaaz ya saans phoolna ho, ya bila wajah wazan kam ho to doctor ko dikhayen.
+ur: زیادہ تر کھانسی اور نزلہ وائرل ہوتے ہیں اور 1 سے 2 ہفتوں میں ٹھیک ہو جاتے ہیں۔ کیا مدد کرتا ہے:
+• گرم مشروبات، گرم پانی میں شہد (1 سال سے چھوٹے بچوں کو نہیں)، بھاپ اور آرام۔
+• دھواں، دھول اور ٹھنڈے مشروبات سے بچیں اگر گلے کو تنگ کریں۔
+• کھانستے وقت منہ ڈھانپیں اور ہاتھ دھوئیں۔
+اگر کھانسی 3 ہفتوں سے زیادہ رہے، خون آئے، تیز بخار، سینے میں درد، سیٹی کی آواز یا سانس پھولنا ہو، یا بلا وجہ وزن کم ہو تو ڈاکٹر کو دکھائیں۔
+
+@topic sorethroat
+keys: sore throat | throat pain | throat infection | gala kharab | gale mein dard | gala dard | gala kharaash | tonsil | گلا خراب | گلے میں درد | گلے کی سوزش
+en: A sore throat is usually viral and improves in 3 to 7 days.
+• Gargle with warm salt water, drink warm fluids and rest your voice.
+• Avoid cold drinks, smoking and spicy food for now.
+See a doctor if you cannot swallow or breathe comfortably, have a high fever, white patches on the tonsils, or it lasts more than a week.
+ru: Gale ki kharabi aksar viral hoti hai aur 3 se 7 din mein behtar ho jati hai.
+• Namak mile garam paani ke ghargare karein, garam cheezein piyen aur awaaz ko aaram den.
+• Filhal thande mashroobat, cigarette aur mirch masale se bachen.
+Agar nigalna ya saans lena mushkil ho, tez bukhar ho, tonsils par safaid dhabbe hon, ya ek hafte se zyada rahe to doctor ko dikhayen.
+ur: گلے کی خرابی عموماً وائرل ہوتی ہے اور 3 سے 7 دن میں بہتر ہو جاتی ہے۔
+• نمک ملے گرم پانی سے غرارے کریں، گرم چیزیں پئیں اور آواز کو آرام دیں۔
+• فی الحال ٹھنڈے مشروبات، سگریٹ اور مرچ مصالحے سے بچیں۔
+اگر نگلنا یا سانس لینا مشکل ہو، تیز بخار ہو، ٹانسلز پر سفید دھبے ہوں، یا ایک ہفتے سے زیادہ رہے تو ڈاکٹر کو دکھائیں۔
+
+@topic headache
+keys: headache | migraine | head pain | sar dard | sar mein dard | sardard | aadha sar dard | سر درد | سر میں درد | آدھے سر
+en: Most headaches come from tiredness, too little water or food, stress, screens or poor sleep.
+• Drink water, eat something, rest in a quiet dim room and relax your neck and shoulders.
+• Limit screens and caffeine; sleep regularly.
+See a doctor urgently if it is sudden and the worst ever, follows a head injury, or comes with fever and stiff neck, confusion, weakness, trouble speaking or vision loss. See a doctor soon if headaches are frequent or getting worse.
+ru: Zyadatar sar dard thakan, paani ya khane ki kami, stress, screen ya kam neend se hota hai.
+• Paani piyen, kuch khayen, khamosh aur halki roshni wale kamre mein aaram karein aur gardan kandhe dheele rakhen.
+• Screen aur caffeine kam karein; waqt par soyen.
+Agar dard achanak aur zindagi ka sab se shadeed ho, sar ki chot ke baad ho, ya bukhar aur gardan akarna, uljhan, kamzori, bolne mein mushkil ya nazar jaane ke saath ho to foran doctor ko dikhayen. Agar sar dard aksar ho ya barhta jaye to jaldi doctor se milein.
+ur: زیادہ تر سر درد تھکن، پانی یا کھانے کی کمی، ذہنی دباؤ، اسکرین یا کم نیند سے ہوتا ہے۔
+• پانی پئیں، کچھ کھائیں، خاموش اور مدھم روشنی والے کمرے میں آرام کریں اور گردن کندھے ڈھیلے رکھیں۔
+• اسکرین اور کیفین کم کریں؛ وقت پر سوئیں۔
+اگر درد اچانک اور زندگی کا شدید ترین ہو، سر کی چوٹ کے بعد ہو، یا بخار اور گردن اکڑنے، الجھن، کمزوری، بولنے میں مشکل یا نظر جانے کے ساتھ ہو تو فوراً ڈاکٹر کو دکھائیں۔ اگر سر درد اکثر ہو یا بڑھتا جائے تو جلد ڈاکٹر سے ملیں۔
+
+@topic stomach
+keys: stomach pain | stomach ache | diarrhea | diarrhoea | loose motion | loose motions | vomiting | vomit | nausea | food poisoning | pait dard | pait mein dard | dast | ulti | matli | ji machlana | loose motions | پیٹ درد | پیٹ میں درد | دست | الٹی | متلی | جی متلانا
+en: For an upset stomach, vomiting or loose motions:
+• Sip ORS (oral rehydration solution) or clean water often. Dehydration is the main danger.
+• Eat light food like rice, banana, toast or khichdi once you can; avoid oily and spicy food.
+• Wash hands well and drink boiled or bottled water.
+See a doctor if you cannot keep fluids down, see blood or black stool, have severe or constant pain, high fever, signs of dehydration (very dry mouth, little urine, dizziness), or it lasts more than 2 days. Children and older people need care earlier.
+ru: Pait kharab, ulti ya dast ke liye:
+• ORS ya saaf paani ke ghoont baar baar piyen. Paani ki kami sab se bara khatra hai.
+• Jab khane lagen to halka khana jaise chawal, kela, toast ya khichri lein; tel aur mirch wali cheezon se bachen.
+• Haath achhi tarah dhoyen aur ubla ya bottle ka paani piyen.
+Agar paani bhi na ruke, khoon ya kala past aaye, tez ya musalsal dard ho, tez bukhar ho, ya paani ki kami ki alamaat (bohat khushk mooh, kam peshab, chakkar) hon, ya 2 din se zyada rahe to doctor ko dikhayen. Bachon aur buzurgon ko jaldi dikhayen.
+ur: پیٹ خراب، الٹی یا دست کے لیے:
+• او آر ایس یا صاف پانی کے گھونٹ بار بار پئیں۔ پانی کی کمی سب سے بڑا خطرہ ہے۔
+• جب کھا سکیں تو ہلکا کھانا جیسے چاول، کیلا، ٹوسٹ یا کھچڑی لیں؛ تیل اور مرچ والی چیزوں سے بچیں۔
+• ہاتھ اچھی طرح دھوئیں اور ابلا ہوا یا بوتل کا پانی پئیں۔
+اگر پانی بھی نہ رکے، خون یا کالا پاخانہ آئے، شدید یا مسلسل درد ہو، تیز بخار ہو، یا پانی کی کمی کی علامات (بہت خشک منہ، کم پیشاب، چکر) ہوں، یا 2 دن سے زیادہ رہے تو ڈاکٹر کو دکھائیں۔ بچوں اور بزرگوں کو جلد دکھائیں۔
+
+@topic constipation
+keys: constipation | hard stool | qabz | qabiz | kabz | pakhana nahi | قبض | پاخانہ نہیں
+en: For constipation:
+• Eat more fibre: vegetables, fruit, daliya, whole wheat roti and lentils.
+• Drink 8 or more glasses of water and walk daily.
+• Do not ignore the urge to go.
+See a doctor if it lasts more than 2 weeks, there is blood, severe pain, or sudden change in your bowel habit.
+ru: Qabz ke liye:
+• Fibre zyada lein: sabziyan, phal, daliya, chokar wali roti aur daalein.
+• 8 ya zyada glass paani piyen aur rozana chalen.
+• Hajat ko na rokein.
+Agar 2 hafton se zyada rahe, khoon aaye, shadeed dard ho, ya aadat achanak badal jaye to doctor ko dikhayen.
+ur: قبض کے لیے:
+• ریشہ (فائبر) زیادہ لیں: سبزیاں، پھل، دلیہ، چوکر والی روٹی اور دالیں۔
+• 8 یا زیادہ گلاس پانی پئیں اور روزانہ چلیں۔
+• حاجت کو نہ روکیں۔
+اگر 2 ہفتوں سے زیادہ رہے، خون آئے، شدید درد ہو، یا عادت اچانک بدل جائے تو ڈاکٹر کو دکھائیں۔
+
+@topic acidity
+keys: acidity | acid reflux | heartburn | gas | bloating | indigestion | tezabiyat | tezabiyyat | seene mein jalan | pait mein gas | badhazmi | تیزابیت | سینے میں جلن | گیس | بدہضمی
+en: For acidity, gas or heartburn:
+• Eat smaller meals, chew slowly and do not lie down for 2 to 3 hours after eating.
+• Cut down on spicy, fried and very oily food, tea on an empty stomach, fizzy drinks and smoking.
+• Raise the head of your bed slightly if it is worse at night.
+See a doctor if it happens often, you have trouble swallowing, vomiting, black stool, weight loss, or chest pain (chest pain can also be the heart, so get checked).
+ru: Tezabiyat, gas ya seene ki jalan ke liye:
+• Chhote nivale lein, aahista chabayen aur khane ke baad 2 se 3 ghante na letein.
+• Mirch masale, tali cheezein, bohat tel wali cheezein, khali pait chai, fizzy drinks aur cigarette kam karein.
+• Agar raat ko zyada ho to sir ki taraf se bistar thora uncha karein.
+Agar aksar ho, nigalne mein mushkil, ulti, kala past, wazan mein kami ya seene mein dard ho to doctor ko dikhayen (seene ka dard dil ka bhi ho sakta hai, is liye check zaroor karwayen).
+ur: تیزابیت، گیس یا سینے کی جلن کے لیے:
+• چھوٹے نوالے لیں، آہستہ چبائیں اور کھانے کے بعد 2 سے 3 گھنٹے نہ لیٹیں۔
+• مرچ مصالحے، تلی چیزیں، بہت تیل والی چیزیں، خالی پیٹ چائے، فِزی ڈرنکس اور سگریٹ کم کریں۔
+• اگر رات کو زیادہ ہو تو سر کی طرف سے بستر تھوڑا اونچا کریں۔
+اگر اکثر ہو، نگلنے میں مشکل، الٹی، کالا پاخانہ، وزن میں کمی یا سینے میں درد ہو تو ڈاکٹر کو دکھائیں (سینے کا درد دل کا بھی ہو سکتا ہے، اس لیے چیک ضرور کروائیں)۔
+
+@topic anemia
+keys: anemia | anaemia | low hemoglobin | low haemoglobin | iron deficiency | low iron | khoon ki kami | khoon kam | khoon ki kamee | hemoglobin kam | iron ki kami | خون کی کمی | ہیموگلوبن | آئرن کی کمی
+en: Anaemia means too little haemoglobin, so the body gets less oxygen. Signs: tiredness, pale skin or eyelids, dizziness, breathlessness on effort, fast heartbeat.
+• Eat iron-rich food: lentils, chickpeas, spinach, dates, jaggery, liver, red meat, eggs.
+• Add vitamin C (lemon, oranges, guava) to absorb more iron; tea right after meals reduces it.
+• A simple blood test (CBC) confirms it. Do not start iron tablets for a long time without a doctor, as the cause matters.
+People who lose a lot of blood, children and vegetarians are at higher risk. The eyelid scan is only a hint, not a test.
+ru: Anemia ka matlab hai haemoglobin kam, jis se jism ko oxygen kam milti hai. Alamaat: thakan, jild ya palkon ka peela pan, chakkar, mehnat par saans phoolna, dil ki tez dhadkan.
+• Iron wali ghiza khayen: daalein, chane, palak, khajoor, gur, kaleji, gosht, anday.
+• Vitamin C (nimbu, malta, amrood) saath lein taake iron zyada jazb ho; khane ke foran baad chai iron kam karti hai.
+• Sada blood test (CBC) tasdeeq karta hai. Doctor ke baghair lambay arse tak iron ki goliyan na lein, kyunke wajah janna zaroori hai.
+Jin ka khoon zyada behta ho, bachay aur sabzi khor zyada khatre mein hain. Eyelid scan sirf ishara hai, test nahi.
+ur: انیمیا کا مطلب ہے ہیموگلوبن کم، جس سے جسم کو آکسیجن کم ملتی ہے۔ علامات: تھکن، جلد یا پلکوں کا پیلاپن، چکر، محنت پر سانس پھولنا، دل کی تیز دھڑکن۔
+• آئرن والی غذا کھائیں: دالیں، چنے، پالک، کھجور، گڑ، کلیجی، گوشت، انڈے۔
+• وٹامن سی (لیموں، مالٹا، امرود) ساتھ لیں تاکہ آئرن زیادہ جذب ہو؛ کھانے کے فوراً بعد چائے آئرن کم کرتی ہے۔
+• سادہ بلڈ ٹیسٹ (سی بی سی) تصدیق کرتا ہے۔ ڈاکٹر کے بغیر لمبے عرصے تک آئرن کی گولیاں نہ لیں، کیونکہ وجہ جاننا ضروری ہے۔
+جن کا خون زیادہ بہتا ہو، بچے اور سبزی خور زیادہ خطرے میں ہیں۔ پپوٹے کا اسکین صرف اشارہ ہے، ٹیسٹ نہیں۔
+
+@topic hypertension
+keys: high blood pressure | hypertension | high bp | bp high | bp zyada | blood pressure high | high pressure | ucha bp | bp ziada | بلڈ پریشر ہائی | ہائی بلڈ پریشر | بلڈ پریشر زیادہ | بی پی ہائی
+en: High blood pressure often has no symptoms but strains the heart, brain and kidneys. A healthy reading is usually below 120/80; 140/90 or more on repeated checks needs a doctor.
+• Cut salt, pickles and processed food; eat fruit, vegetables and lentils.
+• Walk 30 minutes most days, keep a healthy weight, do not smoke and limit stress.
+• Take prescribed medicine regularly and never stop it on your own.
+Seek urgent help for a very high reading with severe headache, chest pain, vision change, weakness or trouble speaking.
+ru: Ucha blood pressure aksar kisi alamat ke baghair hota hai magar dil, dimagh aur gurdon par bojh dalta hai. Sehatmand reading aam taur par 120/80 se kam hoti hai; baar baar 140/90 ya zyada aaye to doctor se milein.
+• Namak, achaar aur packet wali cheezein kam karein; phal, sabzi aur daalein khayen.
+• Rozana 30 minute chalen, wazan theek rakhen, cigarette na piyen aur stress kam karein.
+• Doctor ki di hui dawai baqaidagi se lein aur khud band na karein.
+Agar bohat ucha BP ho aur saath shadeed sar dard, seene mein dard, nazar mein tabdeeli, kamzori ya bolne mein mushkil ho to foran madad len.
+ur: ہائی بلڈ پریشر میں اکثر کوئی علامت نہیں ہوتی مگر دل، دماغ اور گردوں پر بوجھ پڑتا ہے۔ صحت مند ریڈنگ عموماً 120/80 سے کم ہوتی ہے؛ بار بار 140/90 یا زیادہ آئے تو ڈاکٹر سے ملیں۔
+• نمک، اچار اور پیکٹ والی چیزیں کم کریں؛ پھل، سبزی اور دالیں کھائیں۔
+• روزانہ 30 منٹ چلیں، وزن ٹھیک رکھیں، سگریٹ نہ پئیں اور ذہنی دباؤ کم کریں۔
+• ڈاکٹر کی دی ہوئی دوا باقاعدگی سے لیں اور خود بند نہ کریں۔
+اگر بہت اونچا بی پی ہو اور ساتھ شدید سر درد، سینے میں درد، نظر میں تبدیلی، کمزوری یا بولنے میں مشکل ہو تو فوراً مدد لیں۔
+
+@topic lowbp
+keys: low blood pressure | low bp | bp low | bp kam | chakkar | dizzy | dizziness | lightheaded | nizami | کم بلڈ پریشر | لو بی پی | چکر
+en: Low blood pressure or dizziness often comes from dehydration, standing up too fast, skipping meals, heat or illness.
+• Sit or lie down, drink water or ORS with a pinch of salt, and eat something.
+• Stand up slowly and avoid long hot exposure.
+See a doctor if you faint, have chest pain, a very fast or slow pulse, or dizziness keeps coming back.
+ru: Kam BP ya chakkar aksar paani ki kami, achanak uthne, khana chhorne, garmi ya bimari se hote hain.
+• Baith ya let jayen, paani ya chutki bhar namak wala ORS piyen aur kuch khayen.
+• Aahista uthein aur der tak garmi mein na rahen.
+Agar behoshi aaye, seene mein dard ho, nabz bohat tez ya sust ho, ya chakkar baar baar aayen to doctor ko dikhayen.
+ur: کم بلڈ پریشر یا چکر اکثر پانی کی کمی، اچانک اٹھنے، کھانا چھوڑنے، گرمی یا بیماری سے ہوتے ہیں۔
+• بیٹھ یا لیٹ جائیں، پانی یا چٹکی بھر نمک والا او آر ایس پئیں اور کچھ کھائیں۔
+• آہستہ اٹھیں اور دیر تک گرمی میں نہ رہیں۔
+اگر بے ہوشی آئے، سینے میں درد ہو، نبض بہت تیز یا سست ہو، یا چکر بار بار آئیں تو ڈاکٹر کو دکھائیں۔
+
+@topic diabetes
+keys: diabetes | sugar | blood sugar | high sugar | low sugar | sugar ki bimari | shugar | sugar high | sugar kam | ذیابیطس | شوگر | بلڈ شوگر | شکر کی بیماری
+en: Diabetes means blood sugar stays too high. Common signs: a lot of thirst and urine, tiredness, blurred vision, slow-healing wounds.
+• Reduce sugar, sweet drinks, white bread and rice portions; choose whole grains, vegetables and lentils.
+• Walk daily, keep a healthy weight and check sugar as your doctor advises.
+• Take medicine or insulin exactly as prescribed.
+If you have these signs, get a simple blood sugar test. Very high sugar with vomiting, confusion or deep fast breathing is an emergency. Low sugar (shaking, sweating, hunger) needs a sugary drink at once.
+ru: Diabetes ka matlab hai khoon mein sugar musalsal zyada rehna. Aam alamaat: bohat pyaas aur peshab, thakan, dhundli nazar, zakhmon ka der se bharna.
+• Meethi cheezein, meethe mashroobat, safaid double roti aur chawal ki miqdar kam karein; poore anaaj, sabziyan aur daalein chunen.
+• Rozana chalen, wazan theek rakhen aur doctor ke mashware se sugar check karein.
+• Dawai ya insulin bilkul likhe ke mutabiq lein.
+Ye alamaat hon to sada blood sugar test karwayen. Bohat ucha sugar saath ulti, uljhan ya gehri tez saans ho to emergency hai. Sugar kam hone (kampkampi, paseena, bhook) par foran meetha mashroob piyen.
+ur: ذیابیطس کا مطلب ہے خون میں شوگر مسلسل زیادہ رہنا۔ عام علامات: بہت پیاس اور پیشاب، تھکن، دھندلی نظر، زخموں کا دیر سے بھرنا۔
+• میٹھی چیزیں، میٹھے مشروبات، سفید ڈبل روٹی اور چاول کی مقدار کم کریں؛ پورے اناج، سبزیاں اور دالیں چنیں۔
+• روزانہ چلیں، وزن ٹھیک رکھیں اور ڈاکٹر کے مشورے سے شوگر چیک کریں۔
+• دوا یا انسولین بالکل لکھے کے مطابق لیں۔
+یہ علامات ہوں تو سادہ بلڈ شوگر ٹیسٹ کروائیں۔ بہت اونچی شوگر کے ساتھ الٹی، الجھن یا گہری تیز سانس ہو تو ایمرجنسی ہے۔ شوگر کم ہونے (کپکپاہٹ، پسینہ، بھوک) پر فوراً میٹھا مشروب پئیں۔
+
+@topic heartrate
+keys: normal heart rate | heart rate | pulse | resting heart rate | bpm | pulse rate | dhadkan | dil ki dhadkan | nabz | normal pulse | دھڑکن | دل کی دھڑکن | نبض | ہارٹ ریٹ
+en: A normal resting heart rate for adults is 60 to 100 beats per minute. Fit people may be 50 to 60. It rises with activity, caffeine, stress, fever, dehydration and poor sleep.
+• To measure well: sit quietly for 5 minutes, then scan.
+• A resting pulse that is always above 100 or below 50 with symptoms (dizziness, fainting, breathlessness, chest pain) should be checked by a doctor.
+• Regular exercise, sleep, water and less caffeine help lower a high resting pulse.
+ru: Baligh afraad ka aaram ki halat mein normal heart rate 60 se 100 beats per minute hota hai. Fit logon ka 50 se 60 bhi ho sakta hai. Ye harkat, caffeine, stress, bukhar, paani ki kami aur kam neend se barhta hai.
+• Sahi naapne ke liye 5 minute sukoon se baithen, phir scan karein.
+• Agar aaram mein nabz hamesha 100 se upar ya 50 se neeche ho aur saath chakkar, behoshi, saans phoolna ya seene mein dard ho to doctor se check karwayen.
+• Warzish, neend, paani aur kam caffeine ucha resting pulse kam karne mein madad dete hain.
+ur: بالغ افراد کا آرام کی حالت میں نارمل ہارٹ ریٹ 60 سے 100 دھڑکن فی منٹ ہوتا ہے۔ فٹ لوگوں کا 50 سے 60 بھی ہو سکتا ہے۔ یہ حرکت، کیفین، ذہنی دباؤ، بخار، پانی کی کمی اور کم نیند سے بڑھتا ہے۔
+• درست ناپنے کے لیے 5 منٹ سکون سے بیٹھیں، پھر اسکین کریں۔
+• اگر آرام میں نبض ہمیشہ 100 سے اوپر یا 50 سے نیچے ہو اور ساتھ چکر، بے ہوشی، سانس پھولنا یا سینے میں درد ہو تو ڈاکٹر سے چیک کروائیں۔
+• ورزش، نیند، پانی اور کم کیفین اونچی ریسٹنگ نبض کم کرنے میں مدد دیتے ہیں۔
+
+@topic hearthealth
+keys: heart health | healthy heart | heart disease | cholesterol | heart problem | dil ki bimari | dil ka masla | dil mazboot | dil kamzor | کولیسٹرول | دل کی بیماری | دل کا مسئلہ | دل مضبوط
+en: To protect your heart:
+• Eat more vegetables, fruit, lentils, whole grains and fish; use less ghee, fried food, salt and sugar.
+• Walk or exercise 150 minutes a week; do not smoke.
+• Keep blood pressure, sugar and cholesterol checked, especially after age 40 or with family history.
+• Sleep well and manage stress.
+Chest pressure, pain spreading to the arm or jaw, cold sweat or breathlessness need emergency help (1122).
+ru: Dil ki hifazat ke liye:
+• Sabziyan, phal, daalein, poore anaaj aur machhli zyada khayen; ghee, tali cheezein, namak aur cheeni kam karein.
+• Hafte mein 150 minute chalen ya warzish karein; cigarette na piyen.
+• Blood pressure, sugar aur cholesterol check karwate rahen, khaas taur par 40 saal ke baad ya khandani history ho to.
+• Achhi neend lein aur stress sambhalen.
+Seene par dabao, bazu ya jabray tak phailta dard, thanda paseena ya saans phoolna ho to emergency madad (1122) len.
+ur: دل کی حفاظت کے لیے:
+• سبزیاں، پھل، دالیں، پورے اناج اور مچھلی زیادہ کھائیں؛ گھی، تلی چیزیں، نمک اور چینی کم کریں۔
+• ہفتے میں 150 منٹ چلیں یا ورزش کریں؛ سگریٹ نہ پئیں۔
+• بلڈ پریشر، شوگر اور کولیسٹرول چیک کرواتے رہیں، خاص طور پر 40 سال کے بعد یا خاندانی تاریخ ہو تو۔
+• اچھی نیند لیں اور ذہنی دباؤ سنبھالیں۔
+سینے پر دباؤ، بازو یا جبڑے تک پھیلتا درد، ٹھنڈا پسینہ یا سانس پھولنا ہو تو ایمرجنسی مدد (1122) لیں۔
+
+@topic sleep
+keys: sleep | insomnia | cant sleep | can't sleep | neend | neend nahi | neend nahi aati | raat ko neend | so nahi pa | نیند | نیند نہیں آتی | بے خوابی
+en: Good sleep for adults is about 7 to 9 hours. To sleep better:
+• Keep a fixed sleep and wake time, even on holidays.
+• No tea, coffee or heavy food in the evening; stop screens 1 hour before bed.
+• Keep the room dark, quiet and cool; try the Calm breathing tool before bed.
+• Get daylight and some exercise during the day.
+See a doctor if you cannot sleep for more than 3 weeks, snore loudly with pauses in breathing, or feel very sleepy in the day.
+ru: Baligh afraad ke liye achhi neend takreeban 7 se 9 ghante hai. Behtar neend ke liye:
+• Sone aur uthne ka waqt muqarrar rakhen, chhutti mein bhi.
+• Shaam ko chai, coffee aur bhaari khana na lein; sone se 1 ghanta pehle screen band karein.
+• Kamra andhera, khamosh aur thanda rakhen; sone se pehle Calm breathing tool try karein.
+• Din mein roshni aur thori warzish lein.
+Agar 3 hafton se zyada neend na aaye, zor se kharrate aur saans rukti ho, ya din mein bohat neend aaye to doctor ko dikhayen.
+ur: بالغ افراد کے لیے اچھی نیند تقریباً 7 سے 9 گھنٹے ہے۔ بہتر نیند کے لیے:
+• سونے اور اٹھنے کا وقت مقرر رکھیں، چھٹی میں بھی۔
+• شام کو چائے، کافی اور بھاری کھانا نہ لیں؛ سونے سے 1 گھنٹہ پہلے اسکرین بند کریں۔
+• کمرہ اندھیرا، خاموش اور ٹھنڈا رکھیں؛ سونے سے پہلے پرسکون سانس کا ٹول آزمائیں۔
+• دن میں روشنی اور تھوڑی ورزش لیں۔
+اگر 3 ہفتوں سے زیادہ نیند نہ آئے، زور سے خراٹے اور سانس رکتی ہو، یا دن میں بہت نیند آئے تو ڈاکٹر کو دکھائیں۔
+
+@topic stress
+keys: stress | anxiety | anxious | tension | depression | depressed | panic | worried | sad | low mood | mental health | ghabrahat | ghabrahat hoti | pareshan | pareshani | udaas | udasi | tanao | zehni dabao | dimagi sukoon | ٹینشن | ذہنی دباؤ | گھبراہٹ | پریشانی | اداس | ڈپریشن
+en: Feeling stressed, anxious or low is common, and it can be helped.
+• Slow breathing: in for 4, hold 4, out for 6 for a few minutes (use the Calm breathing tool).
+• Walk outside, talk to someone you trust, keep a routine, sleep enough and cut down caffeine.
+• Write down worries and take one small step at a time.
+See a doctor or counsellor if the feeling lasts more than 2 weeks, affects work, sleep or appetite, or you have panic attacks. If you ever think of harming yourself, call 1122 or go to a hospital.
+ru: Stress, ghabrahat ya udasi mehsoos karna aam baat hai, aur is mein madad ho sakti hai.
+• Aahista saans: 4 second andar, 4 roken, 6 second bahar, kuch minute tak (Calm breathing tool istemal karein).
+• Bahar chalen, kisi bharose ke insaan se baat karein, routine rakhen, poori neend lein aur caffeine kam karein.
+• Fikren likh len aur ek waqt mein ek chhota qadam uthayen.
+Agar ye kaifiyat 2 hafton se zyada rahe, kaam, neend ya bhook par asar dale, ya panic attacks hon to doctor ya counsellor se milein. Agar kabhi khud ko nuqsan pohnchane ka khayal aaye to 1122 par call karein ya hospital jayen.
+ur: ذہنی دباؤ، گھبراہٹ یا اداسی محسوس کرنا عام بات ہے، اور اس میں مدد ہو سکتی ہے۔
+• آہستہ سانس: 4 سیکنڈ اندر، 4 روکیں، 6 سیکنڈ باہر، کچھ منٹ تک (پرسکون سانس کا ٹول استعمال کریں)۔
+• باہر چلیں، کسی بھروسے کے شخص سے بات کریں، معمول رکھیں، پوری نیند لیں اور کیفین کم کریں۔
+• فکریں لکھ لیں اور ایک وقت میں ایک چھوٹا قدم اٹھائیں۔
+اگر یہ کیفیت 2 ہفتوں سے زیادہ رہے، کام، نیند یا بھوک پر اثر ڈالے، یا پینک اٹیک ہوں تو ڈاکٹر یا کاؤنسلر سے ملیں۔ اگر کبھی خود کو نقصان پہنچانے کا خیال آئے تو 1122 پر کال کریں یا ہسپتال جائیں۔
+
+@topic diet
+keys: diet | healthy food | what to eat | nutrition | balanced diet | healthy eating | khuraak | khoraak | ghiza | kya khana chahiye | sehatmand khana | خوراک | غذا | صحت مند کھانا | کیا کھانا چاہیے
+en: A simple healthy plate:
+• Half vegetables and fruit, a quarter whole grains (roti, brown rice, daliya), a quarter protein (lentils, chickpeas, eggs, fish, chicken, yoghurt).
+• Use less ghee, oil, salt and sugar; avoid fizzy drinks and packaged snacks.
+• Eat regular meals, do not skip breakfast, and drink enough water.
+• Add a handful of nuts or seeds and a fruit as snacks.
+ru: Saada sehatmand plate:
+• Aadhi sabziyan aur phal, chauthai poore anaaj (roti, brown chawal, daliya), chauthai protein (daalein, chane, anday, machhli, murghi, dahi).
+• Ghee, tel, namak aur cheeni kam karein; fizzy drinks aur packet wale snacks se bachen.
+• Waqt par khana khayen, nashta na chhoden aur kaafi paani piyen.
+• Snacks mein mutthi bhar mewa ya beej aur ek phal lein.
+ur: سادہ صحت مند پلیٹ:
+• آدھی سبزیاں اور پھل، چوتھائی پورے اناج (روٹی، براؤن چاول، دلیہ)، چوتھائی پروٹین (دالیں، چنے، انڈے، مچھلی، مرغی، دہی)۔
+• گھی، تیل، نمک اور چینی کم کریں؛ فِزی ڈرنکس اور پیکٹ والے اسنیکس سے بچیں۔
+• وقت پر کھانا کھائیں، ناشتہ نہ چھوڑیں اور کافی پانی پئیں۔
+• اسنیکس میں مٹھی بھر میوہ یا بیج اور ایک پھل لیں۔
+
+@topic weight
+keys: lose weight | weight loss | overweight | obesity | obese | fat | wazan kam | wazan kaise kam | motapa | mota | wazan zyada | وزن کم | موٹاپا | وزن زیادہ | وزن کیسے
+en: Healthy weight loss is slow, about 0.5 kg a week.
+• Eat smaller portions, more vegetables and protein, and less sugar, fried food and white bread.
+• Walk 30 to 45 minutes daily; take stairs; sleep well.
+• Avoid crash diets and "miracle" pills.
+Use the BMI tool for a rough check. If your BMI is 30 or more, or you have diabetes or high blood pressure, ask a doctor or dietitian for a plan.
+ru: Sehatmand wazan ghatana aahista hota hai, takreeban 0.5 kg hafta.
+• Chhote hisse, zyada sabziyan aur protein lein, cheeni, tali cheezein aur safaid roti kam karein.
+• Rozana 30 se 45 minute chalen; seedhiyan istemal karein; achhi neend lein.
+• Crash diet aur "mojza" goliyon se bachen.
+Rough andaaza ke liye BMI tool dekhein. Agar BMI 30 ya zyada ho, ya diabetes ya ucha BP ho to doctor ya dietitian se plan lein.
+ur: صحت مند وزن کم کرنا آہستہ ہوتا ہے، تقریباً 0.5 کلو ہفتہ۔
+• چھوٹے حصے، زیادہ سبزیاں اور پروٹین لیں، چینی، تلی چیزیں اور سفید روٹی کم کریں۔
+• روزانہ 30 سے 45 منٹ چلیں؛ سیڑھیاں استعمال کریں؛ اچھی نیند لیں۔
+• کریش ڈائٹ اور "معجزاتی" گولیوں سے بچیں۔
+موٹا اندازہ لگانے کے لیے بی ایم آئی ٹول دیکھیں۔ اگر بی ایم آئی 30 یا زیادہ ہو، یا ذیابیطس یا اونچا بی پی ہو تو ڈاکٹر یا ڈائٹیشن سے پلان لیں۔
+
+@topic exercise
+keys: exercise | workout | physical activity | walking | gym | yoga | warzish | warzish kaise | chalna | sair | ورزش | چہل قدمی | سیر
+en: Adults should aim for 150 minutes of moderate activity a week (for example 30 minutes of brisk walking, 5 days).
+• Start slowly and build up; choose something you enjoy.
+• Add 2 days of strength work (squats, push-ups, light weights) and some stretching.
+• Warm up first, drink water, and stop if you feel chest pain, dizziness or severe breathlessness.
+If you have a heart condition, diabetes or have not exercised for years, check with a doctor first.
+ru: Baligh afraad ko hafte mein 150 minute darmiyani sargarmi ka hadaf rakhna chahiye (misaal ke taur par 30 minute tez raftari se chalna, hafte mein 5 din).
+• Aahista shuru karein aur barhayen; wohi chunen jo aap ko pasand ho.
+• Hafte mein 2 din taqat ki warzish (squats, push-ups, halke wazan) aur thori stretching shamil karein.
+• Pehle warm up karein, paani piyen, aur seene mein dard, chakkar ya shadeed saans phoolne par ruk jayen.
+Dil ka maslah, diabetes ho ya barson se warzish na ki ho to pehle doctor se poochein.
+ur: بالغ افراد کو ہفتے میں 150 منٹ درمیانی سرگرمی کا ہدف رکھنا چاہیے (مثلاً 30 منٹ تیز چلنا، ہفتے میں 5 دن)۔
+• آہستہ شروع کریں اور بڑھائیں؛ وہی چنیں جو آپ کو پسند ہو۔
+• ہفتے میں 2 دن طاقت کی ورزش (اسکواٹس، پش اپس، ہلکے وزن) اور تھوڑی اسٹریچنگ شامل کریں۔
+• پہلے وارم اپ کریں، پانی پئیں، اور سینے میں درد، چکر یا شدید سانس پھولنے پر رک جائیں۔
+دل کا مسئلہ، ذیابیطس ہو یا برسوں سے ورزش نہ کی ہو تو پہلے ڈاکٹر سے پوچھیں۔
+
+@topic water
+keys: water | hydration | dehydration | how much water | paani | pani | paani kitna | pyaas | پانی | پیاس | پانی کی کمی
+en: Most adults need about 8 glasses (2 litres) of fluids a day; more in hot weather, with fever, vomiting or exercise.
+• Pale yellow urine means you are well hydrated; dark yellow means drink more.
+• Water, lassi, lemon water, coconut water and ORS all count; limit sugary drinks.
+Dehydration signs: dry mouth, little dark urine, headache, dizziness, tiredness. Use the Water tracker on the Home screen.
+ru: Zyadatar baligh afraad ko din mein takreeban 8 glass (2 litre) mashroobat chahiye; garmi, bukhar, ulti ya warzish mein zyada.
+• Peshab ka halka peela rang achhi hydration batata hai; gehra peela rang zyada paani ki zaroorat batata hai.
+• Paani, lassi, nimbu paani, nariyal paani aur ORS sab ginay jate hain; meethe mashroobat kam karein.
+Paani ki kami ki alamaat: khushk mooh, kam gehra peshab, sar dard, chakkar, thakan. Home screen par Water tracker istemal karein.
+ur: زیادہ تر بالغ افراد کو دن میں تقریباً 8 گلاس (2 لیٹر) مشروبات چاہئیں؛ گرمی، بخار، الٹی یا ورزش میں زیادہ۔
+• پیشاب کا ہلکا پیلا رنگ اچھی ہائیڈریشن بتاتا ہے؛ گہرا پیلا رنگ زیادہ پانی کی ضرورت بتاتا ہے۔
+• پانی، لسی، لیموں پانی، ناریل پانی اور او آر ایس سب گنے جاتے ہیں؛ میٹھے مشروبات کم کریں۔
+پانی کی کمی کی علامات: خشک منہ، کم گہرا پیشاب، سر درد، چکر، تھکن۔ ہوم اسکرین پر واٹر ٹریکر استعمال کریں۔
+
+@topic dengue
+keys: dengue | malaria | mosquito | typhoid | platelets | machar | machhar | dengue bukhar | miyadi bukhar | ڈینگی | ملیریا | مچھر | ٹائیفائیڈ | میعادی بخار | پلیٹلیٹس
+en: Dengue and malaria come from mosquito bites; typhoid from unsafe food and water. Suspect them with high fever, severe body and joint pain, headache, pain behind the eyes, rash, chills or vomiting.
+• Get a blood test (CBC, dengue NS1 or malaria test as your doctor advises) early; do not self-treat with antibiotics.
+• Drink plenty of fluids and rest. For dengue avoid aspirin and ibuprofen; use paracetamol only as directed.
+• Go to hospital at once for bleeding gums or nose, black stool, severe belly pain, repeated vomiting, drowsiness or cold, clammy skin.
+Prevent: remove standing water, use mosquito nets and repellent, wear long sleeves, drink only safe water.
+ru: Dengue aur malaria machhar ke katne se, aur typhoid ghair mehfooz khane aur paani se hota hai. Shak karein jab tez bukhar, jism aur jodon mein shadeed dard, sar dard, aankhon ke peeche dard, daane, kapkapi ya ulti ho.
+• Jaldi blood test (CBC, dengue NS1 ya malaria test, doctor ke mashware se) karwayen; khud se antibiotic na lein.
+• Khoob paani piyen aur aaram karein. Dengue mein aspirin aur ibuprofen se bachen; sirf paracetamol hidayat ke mutabiq lein.
+• Masoron ya naak se khoon, kala past, pait mein shadeed dard, baar baar ulti, ghunooda pan ya thandi chipchipi jild ho to foran hospital jayen.
+Bachao: ruka hua paani khatam karein, machhar daani aur repellent istemal karein, lambi aasteen pehnen, sirf mehfooz paani piyen.
+ur: ڈینگی اور ملیریا مچھر کے کاٹنے سے، اور ٹائیفائیڈ غیر محفوظ کھانے اور پانی سے ہوتا ہے۔ تیز بخار، جسم اور جوڑوں میں شدید درد، سر درد، آنکھوں کے پیچھے درد، دانے، کپکپی یا الٹی ہو تو شک کریں۔
+• جلد بلڈ ٹیسٹ (سی بی سی، ڈینگی این ایس 1 یا ملیریا ٹیسٹ، ڈاکٹر کے مشورے سے) کروائیں؛ خود سے اینٹی بائیوٹک نہ لیں۔
+• خوب پانی پئیں اور آرام کریں۔ ڈینگی میں اسپرین اور آئبوپروفین سے بچیں؛ صرف پیراسیٹامول ہدایت کے مطابق لیں۔
+• مسوڑھوں یا ناک سے خون، کالا پاخانہ، پیٹ میں شدید درد، بار بار الٹی، غنودگی یا ٹھنڈی چپچپی جلد ہو تو فوراً ہسپتال جائیں۔
+بچاؤ: کھڑا پانی ختم کریں، مچھر دانی اور ریپیلنٹ استعمال کریں، لمبی آستین پہنیں، صرف محفوظ پانی پئیں۔
+
+@topic skin
+keys: rash | itching | itch | allergy | allergic | skin | eczema | hives | khujli | khaarish | daane | jild | alerji | کھجلی | خارش | دانے | جلد | الرجی
+en: Skin rashes and itching are usually from allergies, heat, dry skin, infection or irritants.
+• Do not scratch; keep the skin clean, cool and moisturised; wear loose cotton.
+• Avoid the suspected trigger (soap, food, medicine, dust).
+• Antihistamines may ease allergy itching if suitable for you; ask a pharmacist or doctor.
+Get urgent help if there is swelling of the lips, face or tongue, trouble breathing, or a rash with high fever. See a doctor if it spreads, blisters, oozes or lasts more than a week.
+ru: Jild ke daane aur khujli aam taur par alerji, garmi, khushk jild, infection ya tang karne wali cheezon se hoti hai.
+• Khujayen nahi; jild saaf, thandi aur moisturised rakhen; dheele sooti kapray pehnen.
+• Shak wali cheez (sabun, khana, dawai, dhool) se bachen.
+• Agar aap ke liye munasib ho to antihistamine khujli kam kar sakti hai; chemist ya doctor se poochein.
+Honton, chehre ya zubaan par soojan, saans mein mushkil, ya tez bukhar ke saath daane hon to foran madad len. Agar phailein, chhale pad jayen, paani rise ya ek hafte se zyada rahein to doctor ko dikhayen.
+ur: جلد کے دانے اور کھجلی عموماً الرجی، گرمی، خشک جلد، انفیکشن یا تنگ کرنے والی چیزوں سے ہوتی ہے۔
+• کھجائیں نہیں؛ جلد صاف، ٹھنڈی اور موئسچرائزڈ رکھیں؛ ڈھیلے سوتی کپڑے پہنیں۔
+• شک والی چیز (صابن، کھانا، دوا، دھول) سے بچیں۔
+• اگر آپ کے لیے مناسب ہو تو اینٹی ہسٹامین کھجلی کم کر سکتی ہے؛ کیمسٹ یا ڈاکٹر سے پوچھیں۔
+ہونٹوں، چہرے یا زبان پر سوجن، سانس میں مشکل، یا تیز بخار کے ساتھ دانے ہوں تو فوراً مدد لیں۔ اگر پھیلیں، چھالے پڑ جائیں، پانی رسے یا ایک ہفتے سے زیادہ رہیں تو ڈاکٹر کو دکھائیں۔
+
+@topic pain
+keys: back pain | joint pain | knee pain | neck pain | muscle pain | body pain | body ache | arthritis | kamar dard | kamar mein dard | jodon ka dard | ghutne ka dard | jism mein dard | badan dard | gardan dard | کمر درد | کمر میں درد | جوڑوں کا درد | گھٹنے کا درد | جسم درد | بدن درد | گردن درد
+en: Most back, neck and joint pain comes from posture, strain, weight or lack of movement.
+• Keep moving gently; long bed rest makes it worse. Walk and stretch.
+• A warm compress or warm shower helps stiffness; a cold pack helps a fresh injury.
+• Fix your posture, support your lower back when sitting and keep a healthy weight.
+See a doctor if pain is severe, follows a fall, comes with numbness or weakness in the legs, loss of bladder or bowel control, fever, or lasts more than 2 weeks.
+ru: Zyadatar kamar, gardan aur jodon ka dard posture, zor, wazan ya harkat ki kami se hota hai.
+• Aahista harkat jari rakhen; lambay arse tak bistar par rehna dard barhata hai. Chalen aur stretching karein.
+• Akraahat mein garam sek ya garam paani se nahana madad karta hai; taza chot par thanda sek.
+• Posture theek karein, baithte waqt kamar ko sahara den aur wazan theek rakhen.
+Agar dard shadeed ho, girne ke baad ho, taangon mein sunn pan ya kamzori ho, peshab ya pakhane par control na rahe, bukhar ho, ya 2 hafton se zyada rahe to doctor ko dikhayen.
+ur: زیادہ تر کمر، گردن اور جوڑوں کا درد پوسچر، زور، وزن یا حرکت کی کمی سے ہوتا ہے۔
+• آہستہ حرکت جاری رکھیں؛ لمبے عرصے تک بستر پر رہنا درد بڑھاتا ہے۔ چلیں اور اسٹریچنگ کریں۔
+• اکڑاہٹ میں گرم سینک یا گرم پانی سے نہانا مدد دیتا ہے؛ تازہ چوٹ پر ٹھنڈا سینک۔
+• پوسچر ٹھیک کریں، بیٹھتے وقت کمر کو سہارا دیں اور وزن ٹھیک رکھیں۔
+اگر درد شدید ہو، گرنے کے بعد ہو، ٹانگوں میں سن پن یا کمزوری ہو، پیشاب یا پاخانے پر کنٹرول نہ رہے، بخار ہو، یا 2 ہفتوں سے زیادہ رہے تو ڈاکٹر کو دکھائیں۔
+
+@topic fatigue
+keys: tired | tiredness | fatigue | weakness | weak | no energy | kamzori | thakan | thakawat | susti | sust | تھکن | کمزوری | سستی | تھکاوٹ
+en: Feeling tired all the time has many possible causes: poor sleep, stress, low iron (anaemia), low vitamin D or B12, thyroid problems, diabetes, infection or low mood.
+• Sleep 7 to 9 hours, eat regular balanced meals, drink water, get daylight and walk.
+• Cut caffeine late in the day.
+See a doctor if it lasts more than 2 weeks, or comes with weight change, pale skin, breathlessness, fever or low mood. A simple blood test (CBC, sugar, thyroid, vitamin D and B12) can find common causes.
+ru: Hamesha thakan mehsoos karne ki kai wajohaat ho sakti hain: kam neend, stress, iron ki kami (anemia), vitamin D ya B12 ki kami, thyroid ka masla, diabetes, infection ya udasi.
+• 7 se 9 ghante soyen, waqt par mutawazin khana khayen, paani piyen, roshni lein aur chalen.
+• Din ke akhir mein caffeine kam karein.
+Agar 2 hafton se zyada rahe, ya wazan ki tabdeeli, peeli jild, saans phoolna, bukhar ya udasi saath ho to doctor ko dikhayen. Sada blood test (CBC, sugar, thyroid, vitamin D aur B12) aam wajohaat dhoondh sakta hai.
+ur: ہر وقت تھکن محسوس ہونے کی کئی وجوہات ہو سکتی ہیں: کم نیند، ذہنی دباؤ، آئرن کی کمی (انیمیا)، وٹامن ڈی یا بی 12 کی کمی، تھائیرائیڈ کا مسئلہ، ذیابیطس، انفیکشن یا اداسی۔
+• 7 سے 9 گھنٹے سوئیں، وقت پر متوازن کھانا کھائیں، پانی پئیں، روشنی لیں اور چلیں۔
+• دن کے آخر میں کیفین کم کریں۔
+اگر 2 ہفتوں سے زیادہ رہے، یا وزن کی تبدیلی، پیلی جلد، سانس پھولنا، بخار یا اداسی ساتھ ہو تو ڈاکٹر کو دکھائیں۔ سادہ بلڈ ٹیسٹ (سی بی سی، شوگر، تھائیرائیڈ، وٹامن ڈی اور بی 12) عام وجوہات ڈھونڈ سکتا ہے۔
+
+@topic asthma
+keys: asthma | wheezing | wheeze | inhaler | dama | seeti ki awaz | saans ki bimari | دمہ | سیٹی کی آواز | سانس کی بیماری
+en: Asthma causes wheezing, cough, chest tightness and breathlessness, often triggered by dust, smoke, cold air, pollen, infections or exercise.
+• Avoid triggers; keep your reliever inhaler with you and use it as your doctor prescribed.
+• Do not smoke and avoid smoky kitchens.
+• Take your preventer medicine regularly if prescribed.
+Call 1122 or go to hospital if you cannot speak a full sentence, lips turn blue, or the inhaler is not helping.
+ru: Dama mein seeti ki awaz, khansi, seene mein jakrahat aur saans phoolna hota hai, jo aksar dhool, dhuan, thandi hawa, pollen, infection ya warzish se barhta hai.
+• Wajoohat se bachen; reliever inhaler apne paas rakhen aur doctor ke mutabiq istemal karein.
+• Cigarette na piyen aur dhuen wale chulhe se bachen.
+• Agar likhi gayi ho to preventer dawai baqaidagi se lein.
+Agar poora jumla na bol sakein, honth neelay hon, ya inhaler se faida na ho to 1122 par call karein ya hospital jayen.
+ur: دمے میں سیٹی کی آواز، کھانسی، سینے میں جکڑن اور سانس پھولنا ہوتا ہے، جو اکثر دھول، دھوئیں، ٹھنڈی ہوا، پولن، انفیکشن یا ورزش سے بڑھتا ہے۔
+• وجوہات سے بچیں؛ ریلیور انہیلر اپنے پاس رکھیں اور ڈاکٹر کے مطابق استعمال کریں۔
+• سگریٹ نہ پئیں اور دھوئیں والے چولہے سے بچیں۔
+• اگر لکھی گئی ہو تو پریونٹر دوا باقاعدگی سے لیں۔
+اگر پورا جملہ نہ بول سکیں، ہونٹ نیلے ہوں، یا انہیلر سے فائدہ نہ ہو تو 1122 پر کال کریں یا ہسپتال جائیں۔
+
+@topic jaundice
+keys: jaundice | hepatitis | liver | yellow eyes | peeliya | yarqan | peela pan | hepatitis b | hepatitis c | پیلیا | یرقان | ہیپاٹائٹس | جگر | آنکھیں پیلی
+en: Yellow eyes or skin (jaundice) can come from hepatitis (liver infection), gallstones or other liver problems.
+• See a doctor soon for a liver test; do not rely on home or herbal remedies alone.
+• Rest, eat light low-fat food, drink clean water and avoid alcohol and unnecessary medicines.
+• Hepatitis A and E spread through dirty food and water; B and C through blood (needles, razors, unsafe injections). Vaccines exist for A and B.
+Go to hospital if there is confusion, severe vomiting, belly swelling or bleeding.
+ru: Aankhon ya jild ka peela pan (peeliya) hepatitis (jigar ka infection), pathri ya jigar ke dusre masail se ho sakta hai.
+• Jald doctor se milein aur jigar ka test karwayen; sirf gharelu ya jari booti ilaj par bharosa na karein.
+• Aaram karein, halka kam chikna khana khayen, saaf paani piyen aur alcohol aur ghair zaroori dawaon se bachen.
+• Hepatitis A aur E ganday khane aur paani se, B aur C khoon se (suiyan, ustray, ghair mehfooz injection) phailte hain. A aur B ki vaccine maujood hai.
+Uljhan, shadeed ulti, pait mein soojan ya khoon aaye to hospital jayen.
+ur: آنکھوں یا جلد کا پیلا پن (یرقان) ہیپاٹائٹس (جگر کا انفیکشن)، پتھری یا جگر کے دوسرے مسائل سے ہو سکتا ہے۔
+• جلد ڈاکٹر سے ملیں اور جگر کا ٹیسٹ کروائیں؛ صرف گھریلو یا جڑی بوٹی کے علاج پر بھروسہ نہ کریں۔
+• آرام کریں، ہلکا کم چکنا کھانا کھائیں، صاف پانی پئیں اور الکحل اور غیر ضروری دواؤں سے بچیں۔
+• ہیپاٹائٹس اے اور ای گندے کھانے اور پانی سے، بی اور سی خون سے (سوئیاں، استرے، غیر محفوظ انجکشن) پھیلتے ہیں۔ اے اور بی کی ویکسین موجود ہے۔
+الجھن، شدید الٹی، پیٹ میں سوجن یا خون آئے تو ہسپتال جائیں۔
+
+@topic children
+keys: child fever | baby fever | my child | my baby | kids | infant | newborn | toddler | bacha | bachay | bachey | bachche | bacha bimar | bache ko bukhar | chhota bacha | بچہ | بچے | بچوں | بچے کو بخار | نومولود
+en: Children can get sick quickly, so be careful:
+• Never give a child medicine without the right dose for their weight; ask a doctor or pharmacist. Do not give aspirin to children.
+• Keep them drinking: breast milk, ORS and fluids. Give light food when they want it.
+• Go to a doctor the same day for fever in a baby under 3 months, fever above 39°C, fast or hard breathing, very sleepy or floppy child, repeated vomiting, no wet nappy for 8 hours, blood in stool, or a rash that does not fade when pressed.
+Keep vaccinations up to date.
+ru: Bachay jaldi bimar ho sakte hain, is liye ehtiyat karein:
+• Bachay ko kabhi bhi wazan ke hisaab se sahi miqdar ke baghair dawai na den; doctor ya chemist se poochein. Bachon ko aspirin na den.
+• Unhe piyate rahen: maa ka doodh, ORS aur mashroobat. Jab chahen halka khana den.
+• 3 maah se chhote bachay ko bukhar, 39°C se zyada bukhar, tez ya mushkil saans, bohat sust ya dheela bacha, baar baar ulti, 8 ghante se peshab na aana, past mein khoon, ya dabane se na jaane wale daane ho to usi din doctor ko dikhayen.
+Hifazati teeke mukammal rakhen.
+ur: بچے جلدی بیمار ہو سکتے ہیں، اس لیے احتیاط کریں:
+• بچے کو کبھی بھی وزن کے حساب سے صحیح مقدار کے بغیر دوا نہ دیں؛ ڈاکٹر یا کیمسٹ سے پوچھیں۔ بچوں کو اسپرین نہ دیں۔
+• انہیں پلاتے رہیں: ماں کا دودھ، او آر ایس اور مشروبات۔ جب چاہیں ہلکا کھانا دیں۔
+• 3 ماہ سے کم عمر بچے کو بخار، 39°C سے زیادہ بخار، تیز یا مشکل سانس، بہت سست یا ڈھیلا بچہ، بار بار الٹی، 8 گھنٹے سے پیشاب نہ آنا، پاخانے میں خون، یا دبانے سے نہ جانے والے دانے ہوں تو اسی دن ڈاکٹر کو دکھائیں۔
+حفاظتی ٹیکے مکمل رکھیں۔
+
+@topic urine
+keys: urine infection | uti | burning urine | painful urination | peshab mein jalan | peshab jalan | peshab ka infection | bar bar peshab | پیشاب میں جلن | پیشاب کا انفیکشن | بار بار پیشاب
+en: Burning or frequent urine is often a urinary infection.
+• Drink plenty of water and do not hold urine for long.
+• Maintain hygiene; wipe front to back.
+• Antibiotics are needed for a proven infection, so get a urine test and see a doctor; do not self-medicate.
+Go to a doctor soon for fever, back or side pain, blood in the urine, or symptoms in children or men.
+ru: Peshab mein jalan ya bar bar peshab aksar peshab ke infection ki wajah se hota hai.
+• Khoob paani piyen aur peshab ko der tak na rokein.
+• Safai ka khayal rakhen.
+• Tasdeeq shuda infection mein antibiotic ki zaroorat hoti hai, is liye peshab ka test aur doctor se mulaqat karein; khud se dawai na lein.
+Bukhar, kamar ya pehlu mein dard, peshab mein khoon, ya bachon ya mardon mein alamaat hon to jaldi doctor ko dikhayen.
+ur: پیشاب میں جلن یا بار بار پیشاب اکثر پیشاب کے انفیکشن کی وجہ سے ہوتا ہے۔
+• خوب پانی پئیں اور پیشاب کو دیر تک نہ روکیں۔
+• صفائی کا خیال رکھیں۔
+• تصدیق شدہ انفیکشن میں اینٹی بائیوٹک کی ضرورت ہوتی ہے، اس لیے پیشاب کا ٹیسٹ اور ڈاکٹر سے ملاقات کریں؛ خود سے دوا نہ لیں۔
+بخار، کمر یا پہلو میں درد، پیشاب میں خون، یا بچوں میں علامات ہوں تو جلد ڈاکٹر کو دکھائیں۔
+
+@topic firstaid
+keys: first aid | burn | burned | scald | cut | wound | bleeding | sprain | nosebleed | jal gaya | jalna | kat gaya | zakhm | chot | moch | naak se khoon | جل گیا | جلنا | کٹ گیا | زخم | چوٹ | موچ | ناک سے خون
+en: Basic first aid:
+• Burn: cool it under running tap water for 10 to 20 minutes, do not use ice, toothpaste or butter, and cover loosely with a clean cloth.
+• Cut: press firmly with a clean cloth for 10 minutes, then wash with clean water and cover.
+• Sprain: rest, ice for 15 minutes at a time, a firm bandage and raise the limb.
+• Nosebleed: sit up, lean forward and pinch the soft part of the nose for 10 minutes.
+Go to hospital for deep or large wounds, bleeding that will not stop, burns on the face or larger than your palm, or any head injury with vomiting or drowsiness.
+ru: Buniyadi first aid:
+• Jalna: 10 se 20 minute behte nal ke paani se thanda karein, barf, toothpaste ya makkhan na lagayen, aur saaf kapre se dheela dhaken.
+• Kat jana: saaf kapre se 10 minute zor se dabayen, phir saaf paani se dhoyen aur dhak den.
+• Moch: aaram, 15 minute barf, kas kar patti aur angh ko uncha rakhen.
+• Naak se khoon: baith kar aage jhukein aur naak ka naram hissa 10 minute dabayen.
+Gehre ya bare zakhm, na rukne wala khoon, chehre par ya hatheli se bare jalne, ya sar ki chot ke saath ulti ya ghunoodgi ho to hospital jayen.
+ur: بنیادی ابتدائی طبی امداد:
+• جلنا: 10 سے 20 منٹ بہتے نل کے پانی سے ٹھنڈا کریں، برف، ٹوتھ پیسٹ یا مکھن نہ لگائیں، اور صاف کپڑے سے ڈھیلا ڈھانپیں۔
+• کٹ جانا: صاف کپڑے سے 10 منٹ زور سے دبائیں، پھر صاف پانی سے دھوئیں اور ڈھانپ دیں۔
+• موچ: آرام، 15 منٹ برف، کس کر پٹی اور عضو کو اونچا رکھیں۔
+• ناک سے خون: بیٹھ کر آگے جھکیں اور ناک کا نرم حصہ 10 منٹ دبائیں۔
+گہرے یا بڑے زخم، نہ رکنے والا خون، چہرے پر یا ہتھیلی سے بڑے جلنے، یا سر کی چوٹ کے ساتھ الٹی یا غنودگی ہو تو ہسپتال جائیں۔
+
+@topic eyes
+keys: eye pain | red eye | eye infection | blurry vision | blurred vision | eyesight | eye strain | aankh dard | aankh mein dard | aankh lal | aankhon mein jalan | nazar kamzor | dhundli nazar | آنکھ میں درد | آنکھیں لال | آنکھوں میں جلن | نظر کمزور | دھندلی نظر
+en: For tired, dry or itchy eyes:
+• Follow the 20-20-20 rule: every 20 minutes look at something 20 feet away for 20 seconds; blink often.
+• Reduce screen brightness, keep a good distance and sleep enough.
+• Wash hands before touching your eyes; do not rub them.
+See an eye doctor if your eye is red and painful, vision suddenly drops or blurs, you see flashes or floaters, or there is a chemical splash or injury (rinse with clean water first).
+ru: Thaki, khushk ya khujli wali aankhon ke liye:
+• 20-20-20 usool: har 20 minute baad 20 feet door kisi cheez ko 20 second dekhen; palken jhapkayen.
+• Screen ki roshni kam karein, munasib faasla rakhen aur poori neend lein.
+• Aankhon ko chhune se pehle haath dhoyen; ragden nahi.
+Aankh lal aur dard wali ho, nazar achanak kam ya dhundli ho, chamak ya kale dhabbe nazar aayen, ya kemikal ya chot lagi ho (pehle saaf paani se dhoyen) to aankhon ke doctor ko dikhayen.
+ur: تھکی، خشک یا کھجلی والی آنکھوں کے لیے:
+• 20-20-20 اصول: ہر 20 منٹ بعد 20 فٹ دور کسی چیز کو 20 سیکنڈ دیکھیں؛ پلکیں جھپکائیں۔
+• اسکرین کی روشنی کم کریں، مناسب فاصلہ رکھیں اور پوری نیند لیں۔
+• آنکھوں کو چھونے سے پہلے ہاتھ دھوئیں؛ رگڑیں نہیں۔
+آنکھ لال اور درد والی ہو، نظر اچانک کم یا دھندلی ہو، چمک یا کالے دھبے نظر آئیں، یا کیمیکل یا چوٹ لگی ہو (پہلے صاف پانی سے دھوئیں) تو آنکھوں کے ڈاکٹر کو دکھائیں۔
+
+@topic tooth
+keys: tooth pain | toothache | dental | gums | bad breath | daant dard | daant mein dard | masoore | masooray | mooh ki badboo | دانت درد | دانت میں درد | مسوڑھے | منہ کی بدبو
+en: For a toothache or gum problems:
+• Rinse with warm salt water; a cold pack on the cheek can ease pain.
+• Brush twice a day with fluoride toothpaste, floss or clean between teeth, and cut down on sweets.
+• A pain reliever can help for a short time, but the cause needs a dentist.
+See a dentist soon. Go urgently if there is facial swelling, fever or trouble swallowing or breathing.
+ru: Daant dard ya masoorhon ke masail ke liye:
+• Namak mile garam paani se kulli karein; gaal par thanda sek dard kam kar sakta hai.
+• Din mein 2 baar fluoride toothpaste se brush karein, daanton ke beech safai karein aur meethi cheezein kam karein.
+• Dard ki dawai thori der madad karti hai, magar wajah ke liye dentist zaroori hai.
+Jald dentist se milein. Chehre par soojan, bukhar ya nigalne ya saans mein mushkil ho to foran jayen.
+ur: دانت درد یا مسوڑھوں کے مسائل کے لیے:
+• نمک ملے گرم پانی سے کلی کریں؛ گال پر ٹھنڈا سینک درد کم کر سکتا ہے۔
+• دن میں 2 بار فلورائیڈ ٹوتھ پیسٹ سے برش کریں، دانتوں کے بیچ صفائی کریں اور میٹھی چیزیں کم کریں۔
+• درد کی دوا تھوڑی دیر مدد کرتی ہے، مگر وجہ کے لیے ڈینٹسٹ ضروری ہے۔
+جلد ڈینٹسٹ سے ملیں۔ چہرے پر سوجن، بخار یا نگلنے یا سانس میں مشکل ہو تو فوراً جائیں۔
+
+@topic smoking
+keys: smoking | quit smoking | cigarette | tobacco | vape | hookah | shisha | sigrate | cigarette chhorna | naswar | gutka | paan | سگریٹ | تمباکو | حقہ | شیشہ | نسوار | گٹکا | سگریٹ چھوڑنا
+en: Quitting tobacco is the best thing you can do for your heart and lungs, at any age. Benefits start within days.
+• Pick a quit day, tell family and friends, and throw away cigarettes, naswar or vapes.
+• Expect cravings for a few minutes: drink water, chew gum, walk or do slow breathing.
+• Ask a doctor about nicotine replacement or quit-smoking medicines.
+Hookah, shisha, naswar and gutka are harmful too.
+ru: Tambaku chhorna dil aur phephron ke liye sab se behtareen kaam hai, kisi bhi umar mein. Faide chand dinon mein shuru ho jate hain.
+• Chhorne ka din muqarrar karein, ghar walon aur doston ko batayen, aur cigarette, naswar ya vape phenk den.
+• Chand minute ki talab aayegi: paani piyen, chewing gum chabayen, chalen ya aahista saans lein.
+• Doctor se nicotine replacement ya sigrate chhorne ki dawaon ke bare mein poochein.
+Hookah, shisha, naswar aur gutka bhi nuqsandeh hain.
+ur: تمباکو چھوڑنا دل اور پھیپھڑوں کے لیے سب سے بہترین کام ہے، کسی بھی عمر میں۔ فائدے چند دنوں میں شروع ہو جاتے ہیں۔
+• چھوڑنے کا دن مقرر کریں، گھر والوں اور دوستوں کو بتائیں، اور سگریٹ، نسوار یا ویپ پھینک دیں۔
+• چند منٹ کی طلب آئے گی: پانی پئیں، چیونگم چبائیں، چلیں یا آہستہ سانس لیں۔
+• ڈاکٹر سے نیکوٹین ریپلیسمنٹ یا سگریٹ چھوڑنے کی دواؤں کے بارے میں پوچھیں۔
+حقہ، شیشہ، نسوار اور گٹکا بھی نقصان دہ ہیں۔
+
+@topic ramadan
+keys: ramadan | roza | rozay | fasting | sehri | iftar | رمضان | روزہ | روزے | سحری | افطار
+en: Healthy fasting tips:
+• At sehri eat slow-energy food (oats, eggs, yoghurt, whole wheat roti) and drink plenty of water.
+• Break the fast with dates and water, then a balanced meal; avoid too much fried and sugary food.
+• Between iftar and sehri drink 8 glasses of water and sleep enough.
+People with diabetes, heart or kidney disease and the sick should ask a doctor first. Break the fast if you feel faint, very weak or unwell.
+ru: Sehatmand rozay ke mashwaray:
+• Sehri mein der se taqat dene wala khana (oats, anday, dahi, chokar wali roti) khayen aur khoob paani piyen.
+• Iftar khajoor aur paani se karein, phir mutawazin khana; tali aur meethi cheezein zyada na lein.
+• Iftar aur sehri ke darmiyan 8 glass paani piyen aur poori neend lein.
+Diabetes, dil ya gurde ke mareez aur bimar log pehle doctor se poochein. Chakkar, shadeed kamzori ya tabiyat kharab ho to roza khol den.
+ur: صحت مند روزے کے مشورے:
+• سحری میں دیر سے توانائی دینے والا کھانا (جئی، انڈے، دہی، چوکر والی روٹی) کھائیں اور خوب پانی پئیں۔
+• افطار کھجور اور پانی سے کریں، پھر متوازن کھانا؛ تلی اور میٹھی چیزیں زیادہ نہ لیں۔
+• افطار اور سحری کے درمیان 8 گلاس پانی پئیں اور پوری نیند لیں۔
+ذیابیطس، دل یا گردے کے مریض اور بیمار لوگ پہلے ڈاکٹر سے پوچھیں۔ چکر، شدید کمزوری یا طبیعت خراب ہو تو روزہ کھول دیں۔
+
+@topic coldflu
+keys: cold | flu | runny nose | sneezing | zukam | zukaam | nazla | nazlah | khansi zukam | block nose | زکام | نزلہ | چھینکیں
+en: For a cold or flu:
+• Rest, drink warm fluids, and take steam.
+• Honey with ginger or lemon in warm water soothes the throat (not for babies under 1 year).
+• Saline nose drops help a blocked nose. Antibiotics do not work on colds.
+See a doctor for trouble breathing, fever above 39 C or over 3 days, chest pain, or if a baby under 3 months has fever.
+ru: Zukam ya flu ke liye:
+• Aaram karein, garam cheezein piyen aur bhaap lein.
+• Garam paani mein shahad aur adrak ya lemon gale ko sukoon deta hai (1 saal se chhote bachon ko shahad nahi).
+• Saline nose drops band naak mein madad karte hain. Antibiotic zukam par kaam nahi karti.
+Saans mein dikkat, 39 C se zyada ya 3 din se zyada bukhar, seene mein dard ho, ya 3 mahine se chhote bachay ko bukhar ho to doctor ko dikhayen.
+ur: نزلہ زکام کے لیے:
+• آرام کریں، گرم چیزیں پئیں اور بھاپ لیں۔
+• گرم پانی میں شہد اور ادرک یا لیموں گلے کو سکون دیتا ہے (ایک سال سے چھوٹے بچوں کو شہد نہیں)۔
+• نمکین نیزل ڈراپس بند ناک میں مدد کرتے ہیں۔ اینٹی بایوٹک زکام پر کام نہیں کرتی۔
+سانس میں دشواری، 39 ڈگری سے زیادہ یا 3 دن سے زیادہ بخار، سینے میں درد ہو، یا 3 ماہ سے چھوٹے بچے کو بخار ہو تو ڈاکٹر کو دکھائیں۔
+
+@topic diarrhea
+keys: diarrhea | diarrhoea | loose motion | loose motions | dast | patla pakhana | pait kharab | ors | دست | پتلا پاخانہ
+en: For loose motions:
+• Drink ORS after every loose stool. Homemade: 1 litre clean boiled water, 6 level teaspoons sugar, half level teaspoon salt.
+• Eat plain food like khichdi, banana, rice and dahi. Avoid street food.
+• Wash hands well.
+See a doctor if there is blood or black stool, fever, severe belly pain, you cannot drink, there is very little urine, it lasts over 2 days, or the patient is a child or elderly.
+ru: Dast (loose motions) mein:
+• Har dast ke baad ORS piyen. Ghar par: 1 litre saaf ubla hua thanda paani, 6 chamach cheeni aur aadha chamach namak.
+• Saada khana lein: khichdi, kela, chawal, dahi. Bahar ka khana na khayen.
+• Haath achi tarah dhoyen.
+Khoon ya kala pakhana, bukhar, shadeed pait dard, paani na pi sakna, bohat kam peshab, 2 din se zyada, ya bachay/buzurg mein doctor ko foran dikhayen.
+ur: دست کی صورت میں:
+• ہر دست کے بعد او آر ایس پئیں۔ گھر پر: ایک لیٹر صاف ابلا ہوا ٹھنڈا پانی، 6 چمچ چینی اور آدھا چمچ نمک۔
+• سادہ کھانا لیں: کھچڑی، کیلا، چاول، دہی۔ باہر کا کھانا نہ کھائیں۔
+• ہاتھ اچھی طرح دھوئیں۔
+خون یا کالا پاخانہ، بخار، شدید پیٹ درد، پانی نہ پی سکنا، بہت کم پیشاب، 2 دن سے زیادہ، یا بچے/بزرگ میں فوراً ڈاکٹر کو دکھائیں۔
+
+@topic vomiting
+keys: vomiting | vomit | nausea | ulti | ulteeyan | matli | jee machalna | قے | الٹی | متلی
+en: For vomiting or nausea:
+• Rest your stomach for an hour, then take tiny sips of ORS or water every few minutes.
+• Try ginger tea, then plain food like toast, rice or khichdi.
+See a doctor if you cannot keep fluids down for 6 hours, there is blood, severe belly pain, a head injury, yellow eyes, or signs of dryness.
+ru: Ulti ya matli mein:
+• Ek ghanta pait ko aaram dein, phir har chand minute baad ORS ya paani ke chhote ghoont lein.
+• Adrak ki chai lein, phir saada khana jaise toast, chawal ya khichdi.
+6 ghante tak kuch na ruke, khoon aaye, shadeed dard ho, sar par chot lagi ho, aankhein peeli hon, ya jism mein paani ki kami lage to doctor ko dikhayen.
+ur: قے یا متلی میں:
+• ایک گھنٹہ پیٹ کو آرام دیں، پھر ہر چند منٹ بعد او آر ایس یا پانی کے چھوٹے گھونٹ لیں۔
+• ادرک کی چائے لیں، پھر سادہ کھانا جیسے ٹوسٹ، چاول یا کھچڑی۔
+6 گھنٹے تک کچھ نہ رکے، خون آئے، شدید درد ہو، سر پر چوٹ لگی ہو، آنکھیں پیلی ہوں، یا جسم میں پانی کی کمی لگے تو ڈاکٹر کو دکھائیں۔
+
+@topic backpain
+keys: back pain | backpain | kamar dard | kamar ka dard | lower back | neck pain | gardan dard | کمر درد | کمر کا درد | گردن درد
+en: For back or neck pain:
+• Stay gently active. Long bed rest makes it worse.
+• Use a warm compress, light stretches and good posture. Take breaks from sitting every hour.
+• A firm mattress and strong core muscles help prevent it.
+See a doctor urgently if you have leg weakness or numbness, trouble passing urine or stool, pain after a fall, fever, or it is not better in 2 weeks.
+ru: Kamar ya gardan dard mein:
+• Halka phirte rahein. Zyada bed rest se dard barhta hai.
+• Garam sekai, halki stretching aur sahi posture. Har ghante baithne se break lein.
+• Sakht gadda aur mazboot pait ke muscles bachao karte hain.
+Taangon mein kamzori ya sunn hona, peshab ya pakhana mein dikkat, girne ke baad dard, bukhar ho ya 2 hafte mein behtar na ho to foran doctor ko dikhayen.
+ur: کمر یا گردن کے درد میں:
+• ہلکا پھرتے رہیں۔ زیادہ بیڈ ریسٹ سے درد بڑھتا ہے۔
+• گرم سکائی، ہلکی سٹریچنگ اور درست بیٹھنے کا انداز۔ ہر گھنٹے بیٹھنے سے وقفہ لیں۔
+• سخت گدا اور مضبوط پیٹ کے پٹھے بچاؤ کرتے ہیں۔
+ٹانگوں میں کمزوری یا سن ہونا، پیشاب یا پاخانے میں مسئلہ، گرنے کے بعد درد، بخار ہو یا 2 ہفتے میں بہتر نہ ہو تو فوراً ڈاکٹر کو دکھائیں۔
+
+@topic vitamind
+keys: vitamin d | vitamind | vitamin | sunlight | dhoop | calcium | weak bones | haddiyan kamzor | وٹامن ڈی | دھوپ | ہڈیاں کمزور
+en: About vitamin D and bones:
+• 15 to 20 minutes of morning sunlight on arms and face a few times a week helps most people.
+• Food sources: eggs, fish like salmon and sardines, fortified milk. Calcium: milk, dahi, saag, almonds.
+• Weight-bearing exercise like walking strengthens bones.
+Get a blood test before taking high-dose vitamin D supplements and follow your doctor's dose.
+ru: Vitamin D aur haddiyon ke liye:
+• Hafte mein kai baar 15 se 20 minute subah ki dhoop chehre aur baazuon par lein.
+• Ghiza: anday, machli (salmon, sardine), fortified doodh. Calcium: doodh, dahi, saag, badam.
+• Chalna jaisi warzish haddiyan mazboot karti hai.
+Zyada dose ka vitamin D lene se pehle blood test karwayen aur doctor ki batayi dose lein.
+ur: وٹامن ڈی اور ہڈیوں کے لیے:
+• ہفتے میں کئی بار 15 سے 20 منٹ صبح کی دھوپ چہرے اور بازوؤں پر لیں۔
+• غذا: انڈے، مچھلی (سیلمن، سارڈین)، فورٹیفائیڈ دودھ۔ کیلشیم: دودھ، دہی، ساگ، بادام۔
+• چلنے جیسی ورزش ہڈیاں مضبوط کرتی ہے۔
+زیادہ مقدار کا وٹامن ڈی لینے سے پہلے خون ٹیسٹ کروائیں اور ڈاکٹر کی بتائی مقدار لیں۔
+
+@topic kidneystone
+keys: kidney stone | kidney stones | pathri | pathri ka dard | gurde ki pathri | stone | گردے کی پتھری | پتھری
+en: About kidney stones:
+• Drink 2.5 to 3 litres of water daily so urine stays pale. This is the best prevention.
+• Use less salt, and limit very salty snacks. Add lemon water.
+• Severe pain in the side or back, pain with vomiting, fever, or blood in the urine needs a doctor the same day.
+ru: Gurde ki pathri ke liye:
+• Rozana 2.5 se 3 litre paani piyen taake peshab halka rahe. Ye sab se behtar bachao hai.
+• Namak kam karein, bohat namkeen snacks kam khayen. Lemon paani shamil karein.
+• Kamar ya pehlu mein shadeed dard, ulti ke saath dard, bukhar, ya peshab mein khoon ho to usi din doctor ko dikhayen.
+ur: گردے کی پتھری کے بارے میں:
+• روزانہ 2.5 سے 3 لیٹر پانی پئیں تاکہ پیشاب ہلکا رہے۔ یہ سب سے بہتر بچاؤ ہے۔
+• نمک کم کریں، بہت نمکین سنیکس کم کھائیں۔ لیموں پانی شامل کریں۔
+کمر یا پہلو میں شدید درد، قے کے ساتھ درد، بخار، یا پیشاب میں خون ہو تو اسی دن ڈاکٹر کو دکھائیں۔
+
+@topic gas
+keys: gas | bloating | bloated | pait phulna | pait mein gas | apara | ufara | گیس | پیٹ پھولنا | اپھارہ
+en: For gas and bloating:
+• Eat slowly and avoid fizzy drinks.
+• Walk for 10 to 15 minutes after meals.
+• Try jeera or saunf (fennel) water after meals. Take smaller portions of beans and cabbage.
+See a doctor if you have severe or one-sided pain, vomiting, black stool, or weight loss.
+ru: Gas aur pait phulne mein:
+• Aahista khayen aur cold drinks se bachein.
+• Khane ke baad 10 se 15 minute chalen.
+• Khane ke baad jeera ya saunf ka paani lein. Lobia, chane aur band gobhi kam miqdar mein khayen.
+Shadeed ya ek taraf dard, ulti, kala pakhana ya wazan kam hone par doctor ko dikhayen.
+ur: گیس اور پیٹ پھولنے میں:
+• آہستہ کھائیں اور کولڈ ڈرنکس سے بچیں۔
+• کھانے کے بعد 10 سے 15 منٹ چلیں۔
+• کھانے کے بعد زیرہ یا سونف کا پانی لیں۔ لوبیا، چنے اور بند گوبھی کم مقدار میں کھائیں۔
+شدید یا ایک طرف درد، قے، کالا پاخانہ یا وزن کم ہونے پر ڈاکٹر کو دکھائیں۔
+
+@topic hairfall
+keys: hair fall | hairfall | hair loss | baal jhadna | baal girna | balon ka girna | gunjapan | بال جھڑنا | بال گرنا
+en: For hair fall:
+• Losing 50 to 100 hairs a day is normal.
+• Eat enough protein, iron (daal, spinach, meat) and vitamin D. Manage stress and sleep well.
+• Avoid tight hairstyles, very hot water and harsh chemicals.
+See a doctor if you lose hair in patches, hair is thinning quickly, or you also feel very tired or have weight changes. Thyroid and iron levels may need testing.
+ru: Baal jhadne mein:
+• Rozana 50 se 100 baal girna normal hai.
+• Protein, iron (daal, palak, gosht) aur vitamin D kafi lein. Stress sambhalein aur achi neend lein.
+• Kase hue hairstyle, bohat garam paani aur tez chemicals se bachein.
+Patches mein baal girein, tezi se patle hon, ya bohat thakan ya wazan mein tabdeeli ho to doctor ko dikhayen. Thyroid aur iron ka test ho sakta hai.
+ur: بال جھڑنے میں:
+• روزانہ 50 سے 100 بال گرنا نارمل ہے۔
+• پروٹین، آئرن (دال، پالک، گوشت) اور وٹامن ڈی کافی لیں۔ ذہنی دباؤ سنبھالیں اور اچھی نیند لیں۔
+• کسے ہوئے ہیئر سٹائل، بہت گرم پانی اور سخت کیمیکلز سے بچیں۔
+اگر بال ٹکڑوں میں گریں، تیزی سے پتلے ہوں، یا بہت تھکن یا وزن میں تبدیلی ہو تو ڈاکٹر کو دکھائیں۔ تھائرائیڈ اور آئرن کا ٹیسٹ ہو سکتا ہے۔
+
+@topic anxiety
+keys: anxiety | anxious | panic | worry | worried | tension | ghabrahat | ghabrahat hoti | bechaini | dar lagta | گھبراہٹ | بے چینی | ٹینشن
+en: For anxiety or panic:
+• Slow your breathing: breathe in for 4, out for 6, for 2 minutes. The Calm breathing tool in this app can guide you.
+• Walk, pray, drink water, and talk to someone you trust. Cut down on tea, coffee and late nights.
+• Remembering Allah calms the heart (Quran 13:28).
+If worry is constant, affects sleep or work, or you have chest pain or fainting with it, please see a doctor. Help is a sign of strength.
+ru: Ghabrahat ya anxiety mein:
+• Saans dheemi karein: 4 gin kar andar, 6 gin kar bahar, 2 minute. Is app ka Calm breathing tool madad karega.
+• Chalen, namaz/dua karein, paani piyen aur kisi apne se baat karein. Chai, coffee aur raat jaagna kam karein.
+• Allah ka zikr dil ko sukoon deta hai (Quran 13:28).
+Agar fikar musalsal ho, neend ya kaam par asar ho, ya seene mein dard ya behoshi saath ho to doctor ko dikhayen. Madad lena himmat ki nishani hai.
+ur: گھبراہٹ یا بے چینی میں:
+• سانس آہستہ کریں: 4 گن کر اندر، 6 گن کر باہر، 2 منٹ۔ اس ایپ کا Calm breathing ٹول مدد کرے گا۔
+• چلیں، نماز/دعا کریں، پانی پئیں اور کسی اپنے سے بات کریں۔ چائے، کافی اور رات جاگنا کم کریں۔
+• اللہ کا ذکر دل کو سکون دیتا ہے (قرآن 13:28)۔
+اگر فکر مسلسل ہو، نیند یا کام پر اثر ہو، یا سینے میں درد یا بے ہوشی ساتھ ہو تو ڈاکٹر کو دکھائیں۔ مدد لینا ہمت کی نشانی ہے۔
+
+@topic earache
+keys: earache | ear pain | ear infection | kaan dard | kaan ka dard | kaan bahna | کان درد | کان کا درد
+en: For earache:
+• A warm cloth on the ear and rest can ease mild pain.
+• Do not put oil, drops or sharp objects in the ear unless a doctor advises.
+• Keep water out of the ear.
+See a doctor if there is fever, discharge, hearing loss, dizziness, or pain over 2 days. Children with earache should be seen sooner.
+ru: Kaan dard mein:
+• Kaan par garam kapra aur aaram halke dard mein sukoon deta hai.
+• Doctor ke mashware ke baghair kaan mein tel, drops ya nukeeli cheez na daalein.
+• Kaan mein paani jaane se bachayen.
+Bukhar, kaan se paani ya peep, sunai kam dena, chakkar ya 2 din se zyada dard ho to doctor ko dikhayen. Bachon ko jaldi dikhayen.
+ur: کان درد میں:
+• کان پر گرم کپڑا اور آرام ہلکے درد میں سکون دیتا ہے۔
+• ڈاکٹر کے مشورے کے بغیر کان میں تیل، ڈراپس یا نوکیلی چیز نہ ڈالیں۔
+• کان میں پانی جانے سے بچائیں۔
+بخار، کان سے پانی یا پیپ، سنائی کم دینا، چکر یا 2 دن سے زیادہ درد ہو تو ڈاکٹر کو دکھائیں۔ بچوں کو جلدی دکھائیں۔
+
+@topic allergy
+keys: anaphylaxis | allergic reaction | food allergy | allergy swelling | hives | alergy | الرجی | خارش | دانے
+en: About allergies:
+• Find and avoid the trigger (food, dust, pollen, medicine). Set your allergies in the Diet and allergies tool and the diary will warn you.
+• For mild itching, a cool compress and keeping skin moist helps. A pharmacist can suggest an antihistamine.
+• Always read food labels, and tell restaurants about your allergy.
+Call 1122 or go to emergency for swelling of lips or face, trouble breathing, wheeze, or fainting after eating or a sting.
+ru: Allergy ke bare mein:
+• Wajah (khana, dhool, pollen, dawai) pehchan kar us se bachein. Diet and allergies tool mein apni allergy chunein, diary aap ko khabardar karegi.
+• Halki khujli mein thanda kapra aur khaal ko nam rakhna madadgar hai. Pharmacist antihistamine bata sakta hai.
+• Khane ke label hamesha parhein aur restaurant ko apni allergy batayen.
+Khane ya dank ke baad hont ya chehre par soojan, saans mein dikkat, seeti jaisi awaaz ya behoshi ho to 1122 par call karein ya emergency jayen.
+ur: الرجی کے بارے میں:
+• وجہ (کھانا، گرد، پولن، دوا) پہچان کر اس سے بچیں۔ Diet and allergies ٹول میں اپنی الرجی چنیں، ڈائری آپ کو خبردار کرے گی۔
+• ہلکی خارش میں ٹھنڈا کپڑا اور جلد کو نم رکھنا مددگار ہے۔ فارماسسٹ اینٹی ہسٹامین بتا سکتا ہے۔
+• کھانے کے لیبل ہمیشہ پڑھیں اور ریستوران کو اپنی الرجی بتائیں۔
+کھانے یا ڈنک کے بعد ہونٹ یا چہرے پر سوجن، سانس میں دشواری، سیٹی جیسی آواز یا بے ہوشی ہو تو 1122 پر کال کریں یا ایمرجنسی جائیں۔
+
+@topic sunnahfood
+keys: sunnah | sunnat | sunnah food | prophetic | nabawi | tibb e nabawi | tib e nabvi | honey | shahad | kalonji | black seed | khajoor | dates | talbina | miswak | سنت | طب نبوی | شہد | کلونجی | کھجور | تلبینہ
+en: Sunnah foods and habits (see Food and lifestyle, Sunnah foods):
+• Honey: soothes the throat. 1 teaspoon in warm water. Not for babies under 1 year; count it as sugar if diabetic.
+• Black seed (kalonji): half a teaspoon in food. Supportive, not a cure.
+• Dates to break the fast, olive oil, barley talbina, cucumber and melon.
+• Eat in thirds: one third food, one third drink, one third air. Stop before you are full.
+• Miswak, early sleep, Monday and Thursday fasts, and walking.
+These support health and do not replace treatment. Ask your doctor if you have diabetes or take regular medicines.
+ru: Sunnat khane aur aadatein (Food and lifestyle mein Sunnah foods dekhein):
+• Shahad: gale ko sukoon deta hai. Garam paani mein 1 chamach. 1 saal se chhote bachay ko nahi; diabetic isay cheeni gino.
+• Kalonji: khane mein aadha chamach. Madadgar hai, ilaaj nahi.
+• Roze mein khajoor, zaitoon ka tel, jau ki talbina, kheera aur kharbooza.
+• Teen hisson mein khayen: ek tihai khana, ek tihai paani, ek tihai khaali. Pait bharne se pehle ruk jayen.
+• Miswak, jaldi sona, peer jumeraat ke roze aur chalna.
+Ye sehat mein madad dete hain, ilaaj ka badal nahi. Diabetes ya rozana dawai ho to doctor se poochein.
+ur: سنت کھانے اور عادات (Food and lifestyle میں Sunnah foods دیکھیں):
+• شہد: گلے کو سکون دیتا ہے۔ گرم پانی میں ایک چمچ۔ ایک سال سے چھوٹے بچے کو نہیں؛ ذیابیطس میں اسے چینی گنیں۔
+• کلونجی: کھانے میں آدھا چمچ۔ مددگار ہے، علاج نہیں۔
+• روزے میں کھجور، زیتون کا تیل، جو کی تلبینہ، کھیرا اور خربوزہ۔
+• تین حصوں میں کھائیں: ایک تہائی کھانا، ایک تہائی پانی، ایک تہائی خالی۔ پیٹ بھرنے سے پہلے رک جائیں۔
+• مسواک، جلدی سونا، پیر جمعرات کے روزے اور چلنا۔
+یہ صحت میں مدد دیتے ہیں، علاج کا بدل نہیں۔ ذیابیطس یا روزانہ دوا ہو تو ڈاکٹر سے پوچھیں۔
+
+@topic detox
+keys: detox | detox drink | detox water | cleanse | body cleanse | healthy drink | jeera water | saunf water | lemon water | nimbu pani | green tea | safai | ڈیٹاکس | لیموں پانی
+en: About detox drinks:
+• Your liver and kidneys already clean your body. No drink can "flush toxins" by itself.
+• Good low-sugar choices: lemon and mint water, cucumber water, jeera or saunf water, ginger tea, green tea, salted lassi.
+• Avoid drinks sold as "cleanses" or crash diets. They can cause dehydration or harm.
+See Food and lifestyle, Healthy drinks for recipes.
+ru: Detox drinks ke bare mein:
+• Aap ka jigar aur gurde pehle hi jism saaf karte hain. Koi drink akeli "zahar nikal" nahi sakti.
+• Kam cheeni wale acche intekhab: lemon pudina paani, kheera paani, jeera ya saunf ka paani, adrak ki chai, green tea, namkeen lassi.
+• "Cleanse" ya crash diet ke naam par bikne wali drinks se bachein; inse paani ki kami ya nuqsaan ho sakta hai.
+Recipes ke liye Food and lifestyle, Healthy drinks dekhein.
+ur: ڈیٹاکس مشروبات کے بارے میں:
+• آپ کا جگر اور گردے پہلے ہی جسم صاف کرتے ہیں۔ کوئی مشروب اکیلا "زہر نکال" نہیں سکتا۔
+• کم چینی والے اچھے انتخاب: لیموں پودینہ پانی، کھیرے کا پانی، زیرہ یا سونف کا پانی، ادرک کی چائے، گرین ٹی، نمکین لسی۔
+• "کلینز" یا کریش ڈائٹ کے نام پر بکنے والے مشروبات سے بچیں؛ ان سے پانی کی کمی یا نقصان ہو سکتا ہے۔
+ترکیبوں کے لیے Food and lifestyle، Healthy drinks دیکھیں۔
+
+@topic recipes
+keys: recipe | recipes | healthy recipe | khichdi | yakhni | daliya | chilla | raita | talbina recipe | recipe batao | banane ka tareeqa | healthy khana | ترکیب | کھچڑی | یخنی
+en: Healthy recipes are in Food and lifestyle, Healthy recipes. They include:
+• Sick-day: moong daal khichdi, chicken yakhni, moong soup, talbina.
+• Diabetic or weight-friendly: besan chilla, chana chaat, lauki chana daal, tikka on tawa.
+• Iron-rich: palak daal. Breakfast: vegetable daliya, egg bhurji.
+Each recipe notes allergens such as milk, egg, gluten or nuts.
+ru: Healthy recipes Food and lifestyle, Healthy recipes mein hain. Un mein shamil hain:
+• Bimari ke din: moong daal khichdi, chicken yakhni, moong soup, talbina.
+• Diabetic ya wazan ke liye: besan chilla, chana chaat, lauki chana daal, tawa tikka.
+• Iron wali: palak daal. Nashta: sabzi daliya, egg bhurji.
+Har recipe mein doodh, anda, gluten ya mewe jaisi allergy ka zikr hai.
+ur: صحت مند ترکیبیں Food and lifestyle، Healthy recipes میں ہیں۔ ان میں شامل ہیں:
+• بیماری کے دن: مونگ دال کھچڑی، چکن یخنی، مونگ سوپ، تلبینہ۔
+• ذیابیطس یا وزن کے لیے: بیسن چلہ، چنا چاٹ، لوکی چنے کی دال، توا تکہ۔
+• آئرن والی: پالک دال۔ ناشتہ: سبزی دلیہ، انڈا بھرجی۔
+ہر ترکیب میں دودھ، انڈا، گلوٹن یا میوے جیسی الرجی کا ذکر ہے۔
+
+@topic remedies
+keys: home remedy | home remedies | gharelu | gharelu ilaj | desi ilaj | totka | totkay | nuskha | nuskhe | home care | گھریلو علاج | نسخہ | ٹوٹکے
+en: Home care tips for common problems are in Food and lifestyle, Home care guide. It covers sore throat, cough and cold, fever, headache, loose motions, vomiting, acidity, constipation, gas, back pain, cuts, mouth ulcers, heat rash, tired eyes and sleep. Each topic lists what to try and the warning signs for seeing a doctor. Tell me your problem and I will give the short version.
+ru: Aam masail ke gharelu tips Food and lifestyle, Home care guide mein hain. Ye gala kharash, khansi zukam, bukhar, sar dard, dast, ulti, acidity, qabz, gas, kamar dard, zakhm, mooh ke chhale, garmi daane, thaki aankhein aur neend cover karta hai. Har topic mein kya karna hai aur doctor ke liye khatre ki alamat likhi hain. Apna masla batayen, main mukhtasar jawab dunga.
+ur: عام مسائل کے گھریلو مشورے Food and lifestyle، Home care guide میں ہیں۔ اس میں گلا خراش، کھانسی زکام، بخار، سر درد، دست، قے، تیزابیت، قبض، گیس، کمر درد، زخم، منہ کے چھالے، گرمی دانے، تھکی آنکھیں اور نیند شامل ہیں۔ ہر موضوع میں کیا کرنا ہے اور ڈاکٹر کے لیے خطرے کی علامات لکھی ہیں۔ اپنا مسئلہ بتائیں، میں مختصر جواب دوں گا۔
+
+@topic _app_diary
+keys: food diary | diary | khana diary | aaj kya khaya | what did i eat | meal log | mera khana | ڈائری | کھانے کی ڈائری
+en: The Food diary (Food and lifestyle on the Scan tab) lets you tick what you ate for breakfast, lunch, snack and dinner. It gives a score out of 100, warns about your allergies and conditions, suggests what to add tomorrow, and shows your 7-day average. Set your allergies and conditions first in Diet and allergies.
+ru: Food diary (Scan tab par Food and lifestyle) mein aap nashta, lunch, snack aur dinner ka khana tick karte hain. Ye 100 mein se score deta hai, aap ki allergy aur bimariyon ke hisab se khabardar karta hai, kal ke liye mashwara deta hai aur 7 din ka average dikhata hai. Pehle Diet and allergies mein apni allergy aur bimari chunein.
+ur: Food diary (Scan ٹیب پر Food and lifestyle) میں آپ ناشتہ، لنچ، سنیک اور ڈنر کا کھانا ٹک کرتے ہیں۔ یہ 100 میں سے سکور دیتی ہے، آپ کی الرجی اور بیماریوں کے مطابق خبردار کرتی ہے، کل کے لیے مشورہ دیتی ہے اور 7 دن کی اوسط دکھاتی ہے۔ پہلے Diet and allergies میں اپنی الرجی اور بیماری چنیں۔
+
+@topic _app_wellness
+keys: wellness | wellness tab | kahan hai | where is | features | app mein kya hai | kya kya hai | tools | ویلنس
+en: The Wellness tab (bottom bar) has: Food diary, Check my food (type anything you ate for a verdict), Healthy recipes and drinks, Diet and allergies, Sunnah foods, Truth or myth, Home care guide, Conditions explained, Vitamins, First aid, Body and waist, Heart-rate zones, Fasting timer, Quit smoking, Eye exercises and Desk stretches. The Scan tab has the scans plus Stress, Sleep, Diabetes-risk, Heart-habit, Hydration and Posture checks, Memory test, Amsler grid, Balance test and Step counter. Your scan history is on Home.
+ru: Wellness tab (neechay bar) mein hain: Food diary, Check my food (jo khaya likhein, verdict milega), Healthy recipes aur drinks, Diet and allergies, Sunnat ghizayein, Sach ya jhoot, Ghareloo dekh bhal, Bimariyon ki wazahat, Vitamins, First aid, Body and waist, Heart-rate zones, Roza timer, Quit smoking, Aankhon ki warzish aur Desk stretches. Scan tab mein scans ke saath Stress, Sleep, Diabetes-risk, Heart-habit, Hydration aur Posture checks, Memory test, Amsler grid, Balance test aur Step counter hain. Scan history Home par hai.
+ur: Wellness ٹیب (نیچے والی بار) میں ہیں: کھانے کی ڈائری، میرا کھانا چیک کریں (جو کھایا لکھیں، فیصلہ ملے گا)، صحت مند ترکیبیں اور مشروبات، خوراک اور الرجی، سنت غذائیں، سچ یا جھوٹ، گھریلو دیکھ بھال، بیماریوں کی وضاحت، وٹامنز، فرسٹ ایڈ، جسم اور کمر، دھڑکن کے زون، روزہ ٹائمر، سگریٹ چھوڑیں، آنکھوں کی ورزش اور ڈیسک سٹریچ۔ Scan ٹیب میں سکین کے ساتھ سٹریس، نیند، ذیابیطس خطرہ، دل کی عادات، پانی اور نشست کی جانچ، یادداشت ٹیسٹ، ایمسلر گرڈ، توازن ٹیسٹ اور قدم گنتی ہیں۔ سکین ہسٹری Home پر ہے۔
+
+@topic _app_medicine
+keys: medicine reminder | dawai reminder | dawai yaad | medicine yaad | reminder | har din | kuch din chor | alternate day | دوا یاد دہانی | دوا کی یاد
+en: Medicine reminders (Wellness, Safety tools): add the medicine name and time, then choose Every day, Every few days (for example every 2nd or 3rd day, skipping days in between), or a One-time reminder after some days (for a follow-up visit or a repeat test). You can also set a course length in days. Follow the dose your doctor prescribed.
+ru: Dawai reminder (Wellness, Safety tools): dawai ka naam aur waqt likhein, phir chunein Har din, Kuch din chhor kar (jaise har 2nd ya 3rd din), ya Kuch din baad ek baar reminder (doctor follow-up ya test ke liye). Course ke din bhi set kar sakte hain. Dose wohi lein jo doctor ne batayi.
+ur: دوا کی یاد دہانی (Wellness، Safety tools): دوا کا نام اور وقت لکھیں، پھر چنیں ہر دن، کچھ دن چھوڑ کر (جیسے ہر 2 یا 3 دن بعد)، یا کچھ دن بعد ایک بار یاد دہانی (ڈاکٹر فالو اپ یا ٹیسٹ کے لیے)۔ کورس کے دن بھی طے کر سکتے ہیں۔ خوراک وہی لیں جو ڈاکٹر نے بتائی۔
+
+@topic overthinking
+keys: overthinking | over thinking | overthink | zyada sochna | zyada sochta | zyada sochti | bohat sochna | soch soch | sochta rehta | negative thoughts | ruminating | rumination | waswase | waswasay | dimagh band nahi | mind wont stop | زیادہ سوچنا | وسوسے | منفی خیالات
+en: Overthinking is common and it can be trained down:
+• Name it: "I am overthinking right now". A thought is not a fact.
+• Ask: can I do something about it? If yes, take one small step today. If no, do your part and leave the result to Allah (tie your camel, then trust).
+• Set a 15 minute worry time each day and write other worries down for later.
+• Ground yourself: 5 things you see, 4 you touch, 3 you hear, 2 you smell, 1 you taste. Then breathe in for 4 and out for 6.
+• Walk 10 to 20 minutes, cut late-night phone use, and make dhikr and dua (Quran 13:28).
+Try the Worry journal and Overthinking help in the Wellness tab. If it lasts over 2 weeks, hurts your sleep or work, or you feel hopeless, please talk to a doctor or counsellor. If you ever think of harming yourself, tell someone and get help immediately.
+ru: Overthinking aam hai aur is par qaboo paya ja sakta hai:
+• Naam dein: "Main abhi overthink kar raha hoon". Khayal haqeeqat nahi hota.
+• Poochein: kya main is par kuch kar sakta hoon? Haan to aaj ek chhota qadam uthayen. Nahi to apna hissa karein aur nateeja Allah par chhor dein (oont baandho phir tawakkul).
+• Rozana 15 minute "worry time" rakhein, baaki fikrein likh kar baad ke liye rakh dein.
+• Grounding: 5 cheezein dekhein, 4 chhooein, 3 sunein, 2 soonghein, 1 chakhein. Phir 4 gin kar saans andar, 6 gin kar bahar.
+• 10 se 20 minute chalein, raat ko phone kam karein, zikr aur dua karein (Quran 13:28).
+Wellness tab mein Worry journal aur Overthinking help azmayen. 2 hafte se zyada rahe, neend ya kaam kharab ho, ya na-umeedi lage to doctor ya counsellor se baat karein. Agar kabhi khud ko nuqsan pohanchane ka khayal aaye to kisi ko batayen aur foran madad lein.
+ur: زیادہ سوچنا عام ہے اور اسے کم کیا جا سکتا ہے:
+• نام دیں: "میں ابھی زیادہ سوچ رہا ہوں"۔ خیال حقیقت نہیں ہوتا۔
+• پوچھیں: کیا میں اس پر کچھ کر سکتا ہوں؟ ہاں تو آج ایک چھوٹا قدم اٹھائیں۔ نہیں تو اپنا حصہ کریں اور نتیجہ اللہ پر چھوڑ دیں (اونٹ باندھو پھر توکل)۔
+• روزانہ 15 منٹ "فکر کا وقت" رکھیں، باقی فکریں لکھ کر بعد کے لیے رکھ دیں۔
+• گراؤنڈنگ: 5 چیزیں دیکھیں، 4 چھوئیں، 3 سنیں، 2 سونگھیں، 1 چکھیں۔ پھر 4 گن کر سانس اندر، 6 گن کر باہر۔
+• 10 سے 20 منٹ چلیں، رات کو فون کم کریں، ذکر اور دعا کریں (قرآن 13:28)۔
+Wellness ٹیب میں Worry journal اور Overthinking help آزمائیں۔ 2 ہفتے سے زیادہ رہے، نیند یا کام خراب ہو، یا ناامیدی لگے تو ڈاکٹر یا کونسلر سے بات کریں۔ اگر کبھی خود کو نقصان پہنچانے کا خیال آئے تو کسی کو بتائیں اور فوراً مدد لیں۔
+
+@topic _fallback
+keys: 
+en: I could not find a clear answer for that. Try asking in a simple way, for example about fever, cough, headache, stomach pain, blood pressure, sugar, anaemia, sleep, stress, diet or exercise. If it feels serious or is getting worse, please see a doctor.
+ru: Mujhe is ka saaf jawab nahi mila. Sadah alfaaz mein poochein, masalan bukhar, khansi, sar dard, pait dard, blood pressure, sugar, khoon ki kami, neend, stress, khuraak ya warzish ke bare mein. Agar masla sanjeeda lage ya barhta jaye to doctor se milein.
+ur: مجھے اس کا واضح جواب نہیں ملا۔ سادہ الفاظ میں پوچھیں، مثلاً بخار، کھانسی، سر درد، پیٹ درد، بلڈ پریشر، شوگر، خون کی کمی، نیند، ذہنی دباؤ، خوراک یا ورزش کے بارے میں۔ اگر مسئلہ سنجیدہ لگے یا بڑھتا جائے تو ڈاکٹر سے ملیں۔
+
+@topic _disclaimer
+keys: 
+en: This is general information, not a diagnosis. If you are worried, please see a doctor.
+ru: Ye aam maloomat hai, tashkhees nahi. Agar fikar ho to doctor se milein.
+ur: یہ عام معلومات ہے، تشخیص نہیں۔ اگر فکر ہو تو ڈاکٹر سے ملیں۔
