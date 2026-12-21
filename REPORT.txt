@@ -1,6 +1,6 @@
 Sehat Scan 360: Project Report
 
-Submitted to: Mr Uzair Hassan Submitted by: Rubab Waheed Roll No: 242201041 Class: BSCS-5-A Course: ______________________ (fill in) Date: December 2026 Repository: https://github.com/RubabWaheed/Sehat360-App
+Submitted to: Mr Uzair Hassan Submitted by: Rubab Waheed Roll No: 242201041 Class: BSCS-5-A Course: Mobile Application Date: December 2026 Repository: https://github.com/RubabWaheed/Sehat360-App
 
 ------------------------------------------------------------------------
 
