@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clipToPadding="false">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/scan_hub" android:textColor="?attr/colorOnBackground"
+            android:textSize="28sp" android:textStyle="bold" />
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:text="@string/choose_scan"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <GridLayout
+            android:id="@+id/tileGrid"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginStart="-6dp" android:layout_marginEnd="-6dp"
+            android:layout_marginTop="12dp" android:columnCount="2" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="@string/quick_tests"
+            android:textColor="?attr/colorOnBackground" android:textSize="20sp" android:textStyle="bold" />
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:text="@string/quick_tests_sub"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <GridLayout
+            android:id="@+id/testGrid"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginStart="-6dp" android:layout_marginEnd="-6dp"
+            android:layout_marginTop="12dp" android:columnCount="2" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="@string/more_checks"
+            android:textColor="?attr/colorOnBackground" android:textSize="20sp" android:textStyle="bold" />
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:text="@string/more_checks_sub"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <GridLayout
+            android:id="@+id/moreGrid"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginStart="-6dp" android:layout_marginEnd="-6dp"
+            android:layout_marginTop="12dp" android:columnCount="2" />
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/privacy_note"
+            android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="@string/disclaimer"
+            android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
