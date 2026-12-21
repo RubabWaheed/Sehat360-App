@@ -1,0 +1,12 @@
+{
+  "hrGreenMin": 60,
+  "hrGreenMax": 100,
+  "hrAmberMin": 50,
+  "hrAmberMax": 120,
+  "minQuality": 60,
+  "fingerRedMin": 150,
+  "fingerGreenMax": 110,
+  "fingerRatioMin": 2.0,
+  "warmupSeconds": 3,
+  "scanSeconds": 25
+}
