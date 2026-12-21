@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground" android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <Button android:id="@+id/btnBackV" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/back" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/vit_title" android:textColor="?attr/colorOnBackground"
+            android:textSize="24sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:text="@string/vit_intro"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipVType"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" app:selectionRequired="true" app:singleSelection="true">
+            <com.google.android.material.chip.Chip android:id="@+id/vtBp" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:checked="true" android:text="@string/vit_bp" />
+            <com.google.android.material.chip.Chip android:id="@+id/vtSugar" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vit_sugar" />
+            <com.google.android.material.chip.Chip android:id="@+id/vtWeight" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vit_weight" />
+            <com.google.android.material.chip.Chip android:id="@+id/vtSleep" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vit_sleep" />
+            <com.google.android.material.chip.Chip android:id="@+id/vtMood" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vit_mood" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipCtx"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:visibility="gone" app:selectionRequired="true" app:singleSelection="true">
+            <com.google.android.material.chip.Chip android:id="@+id/ctxFasting" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:checked="true" android:text="@string/vit_fasting" />
+            <com.google.android.material.chip.Chip android:id="@+id/ctxRandom" style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vit_random" />
+        </com.google.android.material.chip.ChipGroup>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilV1" style="@style/Widget.Sehat.TextInput"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etV1" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="numberDecimal" android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilV2" style="@style/Widget.Sehat.TextInput"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etV2" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="number" android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button android:id="@+id/btnVSave"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="12dp" android:text="@string/vit_save" />
+
+        <TextView android:id="@+id/tvVResult"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:background="@drawable/bg_card_row"
+            android:lineSpacingExtra="3dp" android:padding="16dp" android:textColor="?attr/colorOnSurface"
+            android:textSize="15sp" android:visibility="gone" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:text="@string/vit_recent"
+            android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+        <LinearLayout android:id="@+id/vList"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@drawable/bg_card_row" android:orientation="vertical" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:gravity="center" android:text="@string/disclaimer"
+            android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
