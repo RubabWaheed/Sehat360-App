@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <LinearLayout
+            android:id="@+id/heroBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:background="@drawable/bg_hero"
+            android:orientation="vertical" android:padding="22dp">
+            <TextView
+                android:id="@+id/tvGreeting"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textColor="@color/onPrimary" android:textSize="26sp" android:textStyle="bold" />
+            <TextView
+                android:id="@+id/tvSync"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:minHeight="48dp" android:gravity="center_vertical"
+                android:textColor="@color/onPrimary" android:alpha="0.85" android:textSize="12sp" />
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="20dp"
+            app:cardElevation="0dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:orientation="horizontal" android:padding="16dp">
+                <com.sehatscan360.app.ui.common.ScoreRingView
+                    android:id="@+id/scoreRing"
+                    android:layout_width="92dp" android:layout_height="92dp" />
+                <LinearLayout
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="16dp" android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/score_title" android:textColor="?attr/colorOnSurface"
+                        android:textSize="16sp" android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/tvScoreHint"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp" android:textColor="?attr/colorOnSurfaceVariant"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:id="@+id/statRow"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginStart="-4dp" android:layout_marginEnd="-4dp"
+            android:layout_marginTop="12dp" android:orientation="horizontal">
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_margin="4dp"
+                app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="18dp"
+                app:cardElevation="0dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:orientation="vertical" android:padding="12dp">
+                    <TextView
+                        android:id="@+id/tvStatTotal"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="?attr/colorPrimary" android:textSize="20sp" android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/stat_total"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_margin="4dp"
+                app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="18dp"
+                app:cardElevation="0dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:orientation="vertical" android:padding="12dp">
+                    <TextView
+                        android:id="@+id/tvStatWeek"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="?attr/colorPrimary" android:textSize="20sp" android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/stat_week"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_margin="4dp"
+                app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="18dp"
+                app:cardElevation="0dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="center" android:orientation="vertical" android:padding="12dp">
+                    <TextView
+                        android:id="@+id/tvStatHr"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="?attr/colorPrimary" android:textSize="20sp" android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/stat_last_hr"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardHistory"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:clickable="true" android:focusable="true"
+            app:cardBackgroundColor="?attr/colorSurfaceContainer" app:cardCornerRadius="20dp"
+            app:cardElevation="0dp" app:strokeWidth="0dp">
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/home_history" android:textColor="?attr/colorOnSurface"
+                    android:textSize="16sp" android:textStyle="bold" />
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:text="@string/home_history_sub"
+                    android:textColor="?attr/colorOnSurfaceVariant" android:textSize="13sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardSnapshot"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:clickable="true" android:focusable="true"
+            app:cardBackgroundColor="?attr/colorPrimaryContainer" app:cardCornerRadius="24dp"
+            app:cardElevation="0dp" app:strokeWidth="0dp">
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:orientation="horizontal" android:padding="20dp">
+                <ImageView
+                    android:id="@+id/ivSnap"
+                    android:layout_width="48dp" android:layout_height="48dp"
+                    android:importantForAccessibility="no" android:src="@drawable/ic_heart" />
+                <LinearLayout
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/health_snapshot"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                    <TextView
+                        android:id="@+id/tvSnapStatus"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="?attr/colorOnSurface" android:textSize="22sp" android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/tvSnapText"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="?attr/colorOnSurface" android:textSize="14sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="@string/screening_only"
+            android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="@string/quick_scans"
+            android:textColor="?attr/colorOnBackground" android:textSize="18sp" android:textStyle="bold" />
+
+        <GridLayout
+            android:id="@+id/tileGrid"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:columnCount="2" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardTip"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:cardBackgroundColor="@color/warningContainer" app:cardCornerRadius="20dp"
+            app:cardElevation="0dp" app:strokeWidth="0dp">
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/tip_title"
+                    android:textColor="@color/onWarning" android:textSize="12sp" android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/tvTip"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:lineSpacingExtra="2dp"
+                    android:textColor="@color/onWarning" android:textSize="14sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="@string/wellness_tools"
+            android:textColor="?attr/colorOnBackground" android:textSize="18sp" android:textStyle="bold" />
+
+        <GridLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginStart="-4dp" android:layout_marginEnd="-4dp"
+            android:layout_marginTop="4dp" android:columnCount="2">
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/toolBreath"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="18dp"
+                app:cardElevation="0dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="48dp" android:orientation="vertical" android:padding="14dp">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_breathing"
+                        android:textColor="?attr/colorOnSurface" android:textSize="16sp" android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_breathing_sub"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/toolBmi"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="18dp"
+                app:cardElevation="0dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="48dp" android:orientation="vertical" android:padding="14dp">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_bmi"
+                        android:textColor="?attr/colorOnSurface" android:textSize="16sp" android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_bmi_sub"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/toolWater"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="18dp"
+                app:cardElevation="0dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="48dp" android:orientation="vertical" android:padding="14dp">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_water"
+                        android:textColor="?attr/colorOnSurface" android:textSize="16sp" android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_water_sub"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/toolSymptom"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="18dp"
+                app:cardElevation="0dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="48dp" android:orientation="vertical" android:padding="14dp">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_symptom"
+                        android:textColor="?attr/colorOnSurface" android:textSize="16sp" android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_symptom_sub"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/toolMedId"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="18dp"
+                app:cardElevation="0dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="48dp" android:orientation="vertical" android:padding="14dp">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_medid"
+                        android:textColor="?attr/colorOnSurface" android:textSize="16sp" android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_medid_sub"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/toolHospital"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_columnWeight="1" android:layout_margin="4dp"
+                android:clickable="true" android:focusable="true"
+                app:cardBackgroundColor="?attr/colorSurface" app:cardCornerRadius="18dp"
+                app:cardElevation="0dp" app:strokeColor="?attr/colorOutline" app:strokeWidth="1dp">
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="48dp" android:orientation="vertical" android:padding="14dp">
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_hospital"
+                        android:textColor="?attr/colorOnSurface" android:textSize="16sp" android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tool_hospital_sub"
+                        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </GridLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardAwards"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:clickable="true" android:focusable="true"
+            app:cardBackgroundColor="?attr/colorPrimaryContainer" app:cardCornerRadius="18dp"
+            app:cardElevation="0dp" app:strokeWidth="0dp">
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:minHeight="56dp" android:gravity="center_vertical" android:orientation="vertical" android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/tool_awards"
+                    android:textColor="?attr/colorOnSurface" android:textSize="16sp" android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/tvAwardsHome"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/tool_awards_sub"
+                    android:textColor="?attr/colorOnSurface" android:textSize="12sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/tvStreak"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textColor="?attr/colorPrimary"
+            android:textSize="14sp" android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/recent_scans"
+            android:textColor="?attr/colorOnBackground" android:textSize="18sp" android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvNoRecent"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="@string/no_scans_yet"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvRecent"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

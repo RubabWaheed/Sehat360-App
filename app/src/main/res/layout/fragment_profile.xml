@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero_bottom" android:gravity="center_horizontal"
+            android:orientation="vertical" android:paddingBottom="24dp" android:paddingTop="20dp"
+            android:paddingStart="20dp" android:paddingEnd="20dp">
+
+            <TextView android:id="@+id/tvInitial"
+                android:layout_width="84dp" android:layout_height="84dp"
+                android:background="@drawable/bg_circle_mint" android:gravity="center"
+                android:textColor="?attr/colorPrimary" android:textSize="36sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvName"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:gravity="center"
+                android:textColor="@color/onPrimary" android:textSize="22sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvUser"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:alpha="0.9" android:gravity="center" android:textColor="@color/onPrimary" />
+            <TextView android:id="@+id/tvEmail"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:alpha="0.85" android:gravity="center" android:textColor="@color/onPrimary" android:textSize="13sp" />
+            <TextView android:id="@+id/tvSince"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:alpha="0.75" android:gravity="center" android:textColor="@color/onPrimary" android:textSize="12sp" />
+            <TextView android:id="@+id/tvCount"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:background="@drawable/bg_circle_mint_pill"
+                android:paddingBottom="5dp" android:paddingTop="5dp" android:paddingStart="14dp" android:paddingEnd="14dp"
+                android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingBottom="24dp" android:paddingStart="16dp" android:paddingEnd="16dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:paddingStart="8dp" android:text="@string/pf_account"
+            android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+        <LinearLayout android:id="@+id/rowAccountOnly" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@drawable/bg_card_row" android:orientation="vertical">
+            <LinearLayout android:id="@+id/btnEditName" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_person" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/edit_profile" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pfs_edit" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="52dp"
+                android:background="?attr/colorOutline" android:alpha="0.5" />
+            <LinearLayout android:id="@+id/btnPassword" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_check" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/change_password" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pfs_password" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="52dp"
+                android:background="?attr/colorOutline" android:alpha="0.5" />
+            <LinearLayout android:id="@+id/btnSyncNow" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_cloud_off" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/sync_now" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pfs_sync" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="52dp"
+                android:background="?attr/colorOutline" android:alpha="0.5" />
+            <LinearLayout android:id="@+id/btnDeletedScans" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_history" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/deleted_scans" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pfs_deleted" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:paddingStart="8dp" android:text="@string/pf_health"
+            android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@drawable/bg_card_row" android:orientation="vertical">
+            <LinearLayout android:id="@+id/btnMedicalId" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_alert" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pf_medical_id" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                <TextView android:id="@+id/btnMedicalIdSub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/pf_medical_id_sub" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="52dp"
+                android:background="?attr/colorOutline" android:alpha="0.5" />
+            <LinearLayout android:id="@+id/btnAchievements" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_check" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pf_achievements" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                <TextView android:id="@+id/btnAchievementsSub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/pf_achievements_sub" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:paddingStart="8dp" android:text="@string/pf_settings"
+            android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@drawable/bg_card_row" android:orientation="vertical">
+            <LinearLayout android:id="@+id/rowReminder" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_notif" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/daily_reminder" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pf_reminder_sub" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+                <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swReminder"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="52dp"
+                android:background="?attr/colorOutline" android:alpha="0.5" />
+            <LinearLayout android:id="@+id/rowExpCough" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_cough" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/exp_cough_switch" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pf_exp_sub" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+                <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swExpCough"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="52dp"
+                android:background="?attr/colorOutline" android:alpha="0.5" />
+            <LinearLayout android:id="@+id/btnTheme" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_settings" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/theme" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pfs_theme" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="52dp"
+                android:background="?attr/colorOutline" android:alpha="0.5" />
+            <LinearLayout android:id="@+id/btnLang" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_settings" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/lang_title" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/lang_sub" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="52dp"
+                android:background="?attr/colorOutline" android:alpha="0.5" />
+            <LinearLayout android:id="@+id/btnAiLang" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_chat" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pf_ai_lang" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pfs_ailang" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="52dp"
+                android:background="?attr/colorOutline" android:alpha="0.5" />
+            <LinearLayout android:id="@+id/btnSmartMode" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_chat" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pf_smart" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                <TextView android:id="@+id/btnSmartModeSub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/pf_smart_sub" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:paddingStart="8dp" android:text="@string/pf_about"
+            android:textColor="?attr/colorPrimary" android:textSize="12sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:background="@drawable/bg_card_row" android:orientation="vertical">
+            <LinearLayout android:id="@+id/btnAboutAi" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_heart" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/about_ai" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pfs_about" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginStart="52dp"
+                android:background="?attr/colorOutline" android:alpha="0.5" />
+            <LinearLayout android:id="@+id/btnPrivacy" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true"
+                android:gravity="center_vertical" android:minHeight="56dp" android:orientation="horizontal"
+                android:paddingStart="16dp" android:paddingEnd="14dp">
+                <ImageView android:layout_width="22dp" android:layout_height="22dp" android:importantForAccessibility="no"
+                    android:src="@drawable/ic_warning" android:tint="?attr/colorPrimary" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="14dp" android:orientation="vertical" android:paddingBottom="8dp" android:paddingTop="8dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pf_privacy" android:textColor="?attr/colorOnSurface" android:textSize="15sp" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pfs_privacy" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+                </LinearLayout>
+            <ImageView android:layout_width="20dp" android:layout_height="20dp" android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron" android:tint="?attr/colorOnSurfaceVariant" />
+            </LinearLayout>
+        </LinearLayout>
+
+            <Button android:id="@+id/btnLoginGuest"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:layout_marginTop="20dp" android:text="@string/log_in_or_sign_up" />
+            <Button android:id="@+id/btnLogout" style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:layout_marginTop="20dp" android:text="@string/log_out" />
+            <Button android:id="@+id/btnDelete" style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:text="@string/delete_account"
+                android:textColor="@color/status_red" />
+
+            <TextView android:id="@+id/tvVersion"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:gravity="center"
+                android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" android:gravity="center" android:text="@string/disclaimer"
+                android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
