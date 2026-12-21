@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/scan_bg" android:keepScreenOn="true">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:gravity="center_horizontal" android:orientation="vertical" android:padding="20dp">
+
+        <FrameLayout
+            android:layout_width="match_parent" android:layout_height="56dp">
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="48dp" android:layout_height="48dp"
+                android:layout_gravity="start|center_vertical" android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/back" android:src="@drawable/ic_back" />
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="center" android:text="@string/heart_rate_scan"
+                android:textColor="@android:color/white" android:textSize="18sp" android:textStyle="bold" />
+            <ImageButton
+                android:id="@+id/btnTorch"
+                android:layout_width="48dp" android:layout_height="48dp"
+                android:layout_gravity="end|center_vertical" android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/torch" android:src="@drawable/ic_torch" />
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:gravity="center" android:text="@string/place_finger_help"
+            android:textColor="@android:color/white" android:textSize="16sp" />
+
+        <FrameLayout
+            android:layout_width="220dp" android:layout_height="220dp" android:layout_marginTop="28dp">
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/progress"
+                android:layout_width="220dp" android:layout_height="220dp"
+                android:max="100" android:progress="0"
+                app:indicatorColor="@color/glow" app:indicatorSize="220dp"
+                app:trackColor="#22FFFFFF" app:trackThickness="6dp" />
+            <View
+                android:id="@+id/ring"
+                android:layout_width="170dp" android:layout_height="170dp"
+                android:layout_gravity="center" android:background="@drawable/bg_ring" />
+        </FrameLayout>
+
+        <com.sehatscan360.app.ui.common.WaveformView
+            android:id="@+id/wave"
+            android:layout_width="match_parent" android:layout_height="90dp"
+            android:layout_marginTop="24dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:gravity="bottom" android:orientation="horizontal">
+            <TextView
+                android:id="@+id/tvBpm"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/bpm_placeholder" android:textColor="@android:color/white"
+                android:textSize="64sp" android:textStyle="bold" />
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginStart="8dp" android:layout_marginBottom="14dp"
+                android:text="@string/bpm" android:textColor="@android:color/white" android:textSize="18sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="@string/status_place_finger"
+            android:textColor="@android:color/white" android:textSize="16sp" />
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/btnCancel" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/cancel" android:textColor="@android:color/white" />
+    </LinearLayout>
+</FrameLayout>
