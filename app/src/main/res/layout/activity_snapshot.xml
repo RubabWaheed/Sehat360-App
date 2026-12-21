@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <Button
+            android:id="@+id/btnBackSnap" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/back" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/health_snapshot" android:textColor="?attr/colorOnBackground"
+            android:textSize="26sp" android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardVerdict"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" app:cardBackgroundColor="?attr/colorSurface"
+            app:cardCornerRadius="28dp" app:cardElevation="0dp" app:strokeWidth="3dp">
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_horizontal" android:orientation="vertical" android:padding="24dp">
+                <ImageView
+                    android:id="@+id/ivVerdict"
+                    android:layout_width="64dp" android:layout_height="64dp"
+                    android:importantForAccessibility="no" />
+                <TextView
+                    android:id="@+id/tvVerdict"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:textSize="30sp" android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/tvVerdictSub"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:gravity="center"
+                    android:textColor="?attr/colorOnSurfaceVariant" android:textSize="13sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="@string/why_we_say"
+            android:textColor="?attr/colorOnBackground" android:textSize="18sp" android:textStyle="bold" />
+        <LinearLayout
+            android:id="@+id/boxReasons"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="@string/what_next"
+            android:textColor="?attr/colorOnBackground" android:textSize="18sp" android:textStyle="bold" />
+        <LinearLayout
+            android:id="@+id/boxSteps"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/btnCall"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="12dp" android:backgroundTint="@color/status_red"
+            android:text="@string/call_emergency" android:textColor="@android:color/white"
+            android:visibility="gone" />
+
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:text="@string/todays_scans"
+            android:textColor="?attr/colorOnBackground" android:textSize="18sp" android:textStyle="bold" />
+        <GridLayout
+            android:id="@+id/gridMetrics"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:columnCount="2" />
+        <TextView
+            android:id="@+id/tvMissing"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="13sp" />
+
+        <Button
+            android:id="@+id/btnReport"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="20dp" android:text="@string/download_report" />
+        <Button
+            android:id="@+id/btnMoreScans" style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="8dp" android:text="@string/take_scan" />
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:background="@color/warningContainer"
+            android:padding="12dp" android:text="@string/disclaimer"
+            android:textColor="@color/onWarning" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
