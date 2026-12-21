@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground" android:keepScreenOn="true"
+    android:orientation="vertical" android:padding="20dp">
+
+    <Button
+        android:id="@+id/btnBack" style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/back" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:textColor="?attr/colorOnBackground" android:textSize="26sp" android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvHelp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="16sp" />
+
+    <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+    <ImageView
+        android:layout_width="96dp" android:layout_height="96dp"
+        android:layout_gravity="center_horizontal" android:importantForAccessibility="no"
+        android:src="@drawable/ic_mic" />
+
+    <TextView
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="24dp"
+        android:text="@string/sound_level" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/meter"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:max="100" />
+
+    <TextView
+        android:id="@+id/tvTime"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="20dp"
+        android:textColor="?attr/colorOnSurface" android:textSize="28sp" android:textStyle="bold" />
+    <TextView
+        android:id="@+id/tvLive"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="12dp"
+        android:textColor="?attr/colorPrimary" android:textSize="18sp" android:textStyle="bold" />
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/progress"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:max="100" />
+
+    <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:text="@string/start" />
+    <TextView
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:gravity="center" android:text="@string/disclaimer"
+        android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+</LinearLayout>
