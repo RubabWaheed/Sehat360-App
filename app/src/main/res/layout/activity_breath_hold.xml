@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground" android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <Button
+            android:id="@+id/btnBackTest" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/back" />
+        <TextView
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/breath_title" android:textColor="?attr/colorOnBackground"
+            android:textSize="24sp" android:textStyle="bold" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:lineSpacingExtra="3dp" android:text="@string/breath_intro"
+            android:textColor="?attr/colorOnSurfaceVariant" />
+
+        <TextView
+            android:id="@+id/tvBreathTimer"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="40dp" android:gravity="center"
+            android:textColor="?attr/colorPrimary" android:textSize="64sp" android:textStyle="bold" />
+        <Button
+            android:id="@+id/btnTestStart"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:layout_marginTop="32dp" android:text="@string/breath_start" />
+    </LinearLayout>
+</ScrollView>
