@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="info_myths">
+        <item>Cracking your knuckles gives you arthritis::MYTH
+
+The truth: Studies comparing people who crack their knuckles with people who do not found no increase in arthritis. The popping sound is gas bubbles moving in the joint fluid.
+
+Why people believe it: The sound seems violent, so people assume it must be damaging.
+
+What to do: It is harmless for most people. See a doctor only if the joint is painful, swollen or gets stuck.</item>
+        <item>Antibiotics cure colds and flu::MYTH
+
+The truth: Colds and flu are caused by viruses. Antibiotics kill bacteria only, so they do nothing for a cold, and they do not make you recover faster.
+
+Why people believe it: Many people were given antibiotics in the past for a cough and felt better a few days later, which was simply the cold passing.
+
+What to do: Rest, warm fluids and steam. Take antibiotics only when a doctor prescribes them. Wrongly used antibiotics create resistant germs that are much harder to treat.</item>
+        <item>Cold weather or a cold drink gives you a cold::MOSTLY MYTH
+
+The truth: Colds are caused by viruses. Cold weather does not create the virus. Colds are more common in winter because people crowd indoors and the viruses spread more easily. A cold drink can irritate an already sore throat, but it does not cause the infection.
+
+Why people believe it: Colds and cold weather arrive together, so they seem connected.
+
+What to do: Wash your hands, avoid sharing cups and towels, and sleep well. If cold drinks make your throat sore, simply choose room-temperature water.</item>
+        <item>Reading in dim light ruins your eyes::MYTH
+
+The truth: Dim light can make your eyes tired, dry and give you a headache, but it does not cause lasting damage or make eyesight worse.
+
+Why people believe it: Tired eyes feel like damaged eyes.
+
+What to do: Use good lighting for comfort, blink fully and use the 20-20-20 rule. See an eye doctor if you often have headaches or blurred vision.</item>
+        <item>You must drink exactly 8 glasses of water a day::MYTH
+
+The truth: There is no magic number. Your needs depend on weather, body size, activity and what you eat. Tea, milk, soup, fruit and vegetables all count towards your fluids. Pale yellow urine is the best simple sign that you are drinking enough.
+
+Why people believe it: The 8 glasses rule is easy to remember, so it spread.
+
+What to do: Drink when thirsty, a glass with every meal, and more in summer or when exercising. People with kidney or heart conditions should follow their doctor\'s fluid advice.</item>
+        <item>Sugar alone causes diabetes::PARTLY TRUE
+
+The truth: Type 2 diabetes is linked to excess body weight (especially belly fat), inactivity, family history, age and a diet high in sugary and refined foods. Sugar contributes mainly by adding calories and weight, and sugary drinks are the biggest culprit.
+
+Why people believe it: Diabetes means high blood sugar, so people blame eating sugar directly.
+
+What to do: Cut sugary drinks first, walk daily, keep your waist under control, and get a sugar test yearly if you are over 35 or have a family history.</item>
+        <item>You lose more fat if you sweat more::MYTH
+
+The truth: Sweat is the way your body cools down. It is water and salt, not fat. Sweating in a sauna or plastic suit only loses water, which comes back as soon as you drink.
+
+Why people believe it: People see the scale drop after a sweaty session.
+
+What to do: Fat loss comes from eating a little less and moving more over weeks. Drink water when you sweat.</item>
+        <item>Only old people get heart attacks::MYTH
+
+The truth: Heart attacks are increasingly seen in people in their 30s and 40s. Smoking, diabetes, high blood pressure, high cholesterol, obesity, stress and family history all play a part.
+
+Why people believe it: Heart disease is more common with age.
+
+What to do: Check your blood pressure, sugar and cholesterol from age 30 to 35 onwards. Do not smoke, walk daily and eat less fried food. Chest pain, sweating and breathlessness need emergency care at any age.</item>
+        <item>Eggs are bad for everyone\'s cholesterol::DEPENDS
+
+The truth: For most healthy people, an egg a day does not significantly raise heart risk. Saturated fat and trans fat affect blood cholesterol more than the cholesterol in food. People with high cholesterol, diabetes or heart disease should ask their doctor how many to eat.
+
+Why people believe it: Egg yolks contain cholesterol, so they were blamed for decades.
+
+What to do: Prefer boiled or poached eggs to fried in lots of oil or ghee. Add vegetables.</item>
+        <item>Vaccines cause autism::MYTH
+
+The truth: Large studies covering millions of children in many countries have found no link between vaccines and autism. The original claim was based on a fraudulent study that was withdrawn.
+
+Why people believe it: Signs of autism usually become noticeable at about the same age that children receive several vaccines, so some parents saw a connection.
+
+What to do: Vaccines prevent serious diseases such as polio, measles and typhoid. Follow the national immunisation schedule and ask your doctor or health worker if you have questions.</item>
+        <item>Carrots give you perfect eyesight::PARTLY TRUE
+
+The truth: Carrots contain beta-carotene which your body turns into vitamin A. Vitamin A is needed for healthy vision, and a lack of it can cause night blindness. But eating extra carrots does not fix short or long sight.
+
+Why people believe it: A wartime story said pilots saw well because of carrots.
+
+What to do: Eat a variety of colourful vegetables, eggs and fish. Wear your glasses and have your eyes checked yearly.</item>
+        <item>Eating at night makes you fat::PARTLY TRUE
+
+The truth: Weight depends on total calories across the day, not the clock. But late, heavy meals often mean extra snacking, cause acidity and make sleep worse, which indirectly increases weight.
+
+Why people believe it: Night-time snacks tend to be sweets and fried food.
+
+What to do: Eat dinner 2 to 3 hours before bed, keep it light, and choose daal, vegetables or soup instead of heavy gravies.</item>
+        <item>Skipping meals helps you lose weight::MYTH
+
+The truth: Skipping meals usually leads to extreme hunger and overeating later. It can cause weak muscles, dizziness, low blood sugar and bad mood.
+
+Why people believe it: Less food in means fewer calories, which sounds logical.
+
+What to do: Eat regular smaller meals with protein and vegetables. If you want to try fasting, ask your doctor first.</item>
+        <item>Feed a cold, starve a fever::MYTH
+
+The truth: Your body needs fluids and energy to fight any infection, including a fever. Fever raises water loss, so drinking enough is the most important thing.
+
+Why people believe it: An old saying that is repeated without evidence.
+
+What to do: Drink plenty of fluids and ORS. Eat light foods like khichdi, soup, banana and toast as your appetite allows.</item>
+        <item>We use only 10 percent of our brain::MYTH
+
+The truth: Brain scans show that we use virtually all parts of the brain, and even when sleeping most regions are active.
+
+Why people believe it: Self-help books and films repeated the idea.
+
+What to do: Look after your brain with sleep, exercise, learning new things and social contact.</item>
+        <item>Sitting close to the TV damages your eyes::MOSTLY MYTH
+
+The truth: It can cause temporary eye strain but not permanent damage. Children who sit close may need glasses, so it can be a clue to short sight.
+
+Why people believe it: Parents have said this for generations.
+
+What to do: Sit at a comfortable distance and take breaks. If a child squints or sits very close to the screen, get their eyes checked.</item>
+        <item>Fruit sugar is as bad as white sugar::PARTLY TRUE
+
+The truth: Whole fruit contains fibre, water and vitamins that slow sugar absorption and fill you up. Fruit juice removes much of the fibre and is closer to a sugary drink. People with diabetes should take fruit in small portions.
+
+Why people believe it: Both contain sugar.
+
+What to do: Eat whole fruit rather than juice. Two to three servings a day are fine for most people.</item>
+        <item>Detox drinks flush toxins from your body::MYTH
+
+The truth: Your liver and kidneys already clear waste every day. No drink or tea can speed this up. Products sold as cleanses can cause dehydration or harm.
+
+Why people believe it: Marketing uses the word detox to sell drinks and powders.
+
+What to do: Support your organs: drink water, eat vegetables and fibre, sleep well, avoid smoking and limit sweets and fried food. Lemon or mint water is fine as a refreshing drink.</item>
+        <item>Honey is safe for everyone and cures everything::PARTLY TRUE
+
+The truth: Honey soothes a sore throat and cough in older children and adults, and is a better sweetener than white sugar. But it is still sugar, so people with diabetes must count it. It must never be given to babies under 1 year because of the risk of infant botulism. It does not cure all illnesses.
+
+Why people believe it: Honey is mentioned in the Quran and in traditional medicine, which is respected, but that does not mean it replaces treatment.
+
+What to do: A teaspoon in warm water for a cough is fine for adults and children over 1. Keep it small if you have diabetes.</item>
+        <item>Milk makes mucus and worsens a cold::MYTH
+
+The truth: Studies show milk does not increase mucus production. It can feel thicker in the mouth for a moment, which creates the impression.
+
+Why people believe it: Many people report feeling more phlegm after milk.
+
+What to do: If you feel better without milk when you have a cold, skip it, but it is not required. Take fluids.</item>
+        <item>Drinking cold water after a meal causes problems::MOSTLY MYTH
+
+The truth: There is no strong evidence that cold water harms digestion in healthy people. Some people with acidity or a sensitive throat feel better with room-temperature water.
+
+Why people believe it: Traditional beliefs about hot and cold.
+
+What to do: Drink what you are comfortable with. Avoid very large amounts of any drink while eating.</item>
+        <item>Stop your antibiotic as soon as you feel better::MYTH
+
+The truth: Feeling better does not mean all the bacteria are gone. Stopping early can allow the stronger ones to survive and cause the infection to return, resistant to the medicine.
+
+Why people believe it: People do not like taking medicines.
+
+What to do: Take antibiotics exactly as prescribed for the full course. Never take leftover antibiotics or take them without a prescription.</item>
+        <item>Shaving makes hair grow back thicker::MYTH
+
+The truth: Shaving cuts hair at the surface. It looks thicker because the blunt tip is no longer tapered. Hair thickness and speed of growth are not changed.
+
+Why people believe it: The stubble feels coarse.
+
+What to do: Shave whenever you like. Use a clean razor to avoid skin infection.</item>
+        <item>Stress and spicy food cause stomach ulcers::MOSTLY MYTH
+
+The truth: Most stomach ulcers are caused by an infection with the bacteria H. pylori or by long-term painkiller use such as ibuprofen and diclofenac. Stress and spicy food can make symptoms worse but do not usually cause ulcers.
+
+Why people believe it: People notice pain after spicy food.
+
+What to do: If you have repeated burning stomach pain, see a doctor for testing and treatment. Avoid taking painkillers on an empty stomach.</item>
+        <item>Muscle turns into fat when you stop exercising::MYTH
+
+The truth: Muscle and fat are different tissues and cannot turn into each other. When you stop exercising, muscles shrink and fat can build up if you keep eating the same amount.
+
+Why people believe it: The body shape changes in the same direction at the same time.
+
+What to do: Keep moving regularly and adjust your food when you cut down your activity.</item>
+        <item>Tea and coffee dehydrate you::MOSTLY MYTH
+
+The truth: In usual amounts (about 3 to 4 cups) tea and coffee still add to your fluids. Large amounts of caffeine can disturb sleep, increase acidity and raise the heart rate.
+
+Why people believe it: Caffeine is a mild diuretic.
+
+What to do: Keep to 2 to 4 cups a day, with little sugar, and not late in the evening. Drink water too.</item>
+        <item>If it is natural or herbal, it is safe::MYTH
+
+The truth: Many poisons are natural. Herbal products can cause allergies, liver or kidney injury and can interact with medicines. Some imported or street products contain hidden steroids or heavy metals.
+
+Why people believe it: Natural sounds gentle.
+
+What to do: Tell your doctor about any herbal product. Avoid products that claim to cure diabetes, cancer or other serious conditions. Prefer well-known foods like honey, ginger and kalonji in food amounts.</item>
+        <item>Roza (fasting) is dangerous for everyone::DEPENDS
+
+The truth: For most healthy adults fasting is safe and can even improve blood sugar and weight. People with diabetes on medicines, kidney disease, heart disease, and those who are ill, frail or on regular medicines must ask their doctor before fasting. Islam also gives allowances for the sick and the traveller.
+
+Why people believe it: Fasting means long gaps without food and water.
+
+What to do: Eat suhoor with protein and fibre, break the fast with dates and water, avoid heavy fried food, and drink plenty between iftar and suhoor. See Ramadan tips in the Assistant.</item>
+        <item>A headache usually means high blood pressure::MOSTLY MYTH
+
+The truth: Most headaches come from tension, dehydration, lack of sleep, eye strain or migraine. High blood pressure usually has no symptoms at all, which is why it is called the silent killer.
+
+Why people believe it: Many people feel their head when worried about blood pressure.
+
+What to do: Check your blood pressure regularly. A sudden severe headache, especially with weakness, confusion or vision change, needs urgent care.</item>
+        <item>Lemon water on an empty stomach burns fat::MYTH
+
+The truth: Lemon water is refreshing and low in calories, and it helps you drink more water, but it does not burn fat. Weight loss comes from the overall food and activity pattern.
+
+Why people believe it: Social media health trends.
+
+What to do: Enjoy it if you like it. People with acidity or sensitive teeth should dilute it and rinse their mouth afterwards.</item>
+        <item>Ghee and oil are always bad::DEPENDS
+
+The truth: Fat is essential for the body. Problems come from too much, from reused frying oil and from trans fats. A small amount of ghee, olive oil or mustard oil in cooking is fine for most people.
+
+Why people believe it: Fat has more calories per gram than other foods.
+
+What to do: Use a teaspoon or two per meal, measure rather than pour, and avoid deep-fried food and reused oil. People with high cholesterol or heart disease should follow their doctor\'s limit.</item>
+        <item>Gur or brown sugar is much healthier than white sugar::PARTLY TRUE
+
+The truth: Gur has tiny amounts of minerals, but your body treats it as sugar. It raises blood sugar and adds calories just like white sugar.
+
+Why people believe it: It looks more natural and traditional.
+
+What to do: Use any sweetener in small amounts. People with diabetes must count gur and honey as sugar.</item>
+        <item>You can catch up on lost sleep at the weekend::PARTLY TRUE
+
+The truth: A long sleep can reduce tiredness, but it does not fully reverse the effects of poor sleep during the week on the heart, sugar control and mood. A regular schedule is best.
+
+Why people believe it: It feels good to sleep late.
+
+What to do: Aim for 7 to 9 hours every night at about the same time.</item>
+    </string-array>
+    <string-array name="info_recipes">
+        <item>Moong daal khichdi (sick-day comfort food)::Allergens: None common
+Good for: Stomach upset, acidity, recovery after illness, light dinner
+
+Ingredients: Half cup rice, half cup yellow moong daal, 4 cups water, quarter teaspoon turmeric, salt, 1 teaspoon ghee or oil, half teaspoon cumin.
+
+Method:
+1.
+Wash rice and daal together.
+2.
+Boil with turmeric, salt and water for 25 minutes on low heat until very soft.
+3.
+Heat ghee, add cumin until it crackles and pour over.
+4.
+Eat warm with plain dahi if you tolerate milk.
+
+Tip: Add grated carrot or peas for extra vitamins. Make it more watery for someone who is very weak.</item>
+        <item>Chicken yakhni soup::Allergens: None common
+Good for: Colds, weakness, sore throat, recovery
+
+Ingredients: 250 g halal chicken with bone, 1 small onion, 1 inch ginger, 3 garlic cloves, 4 black peppercorns, 1 cinnamon stick, 4 cups water, salt, coriander.
+
+Method:
+1.
+Put everything except coriander in a pot.
+2.
+Boil, then simmer for 40 minutes.
+3.
+Strain and skim off the fat.
+4.
+Add chopped coriander and serve warm.
+
+Tip: Drink it slowly in small cups. Keep the shredded chicken for a protein-rich meal.</item>
+        <item>Moong daal soup::Allergens: None common
+Good for: Diabetes, weight loss, sick days, light dinner
+
+Ingredients: 1 cup yellow moong daal, 4 cups water, 2 garlic cloves, half teaspoon cumin, turmeric, salt, juice of half a lemon, 1 teaspoon oil.
+
+Method:
+1.
+Boil the daal with turmeric and salt until soft.
+2.
+Blend lightly.
+3.
+Fry garlic and cumin in the oil and add to the soup.
+4.
+Finish with lemon juice.
+
+Tip: Add spinach for iron. Lemon helps iron absorption.</item>
+        <item>Palak daal (spinach lentils)::Allergens: None common
+Good for: Anaemia, diabetes, heart health, high fibre
+
+Ingredients: 1 cup masoor or moong daal, 2 cups chopped spinach, 1 onion, 1 tomato, 3 garlic cloves, turmeric, cumin, salt, 1 tablespoon oil, lemon.
+
+Method:
+1.
+Boil daal with turmeric until soft.
+2.
+Fry onion, garlic and tomato in the oil.
+3.
+Add daal and spinach and cook 5 minutes.
+4.
+Squeeze lemon on top.
+
+Tip: Do not drink tea right after, as it reduces iron absorption. Take it with lemon or orange.</item>
+        <item>Chana chaat salad::Allergens: None common
+Good for: Diabetes, weight control, fibre and protein
+
+Ingredients: 1 cup boiled chickpeas, 1 cucumber, 1 tomato, half an onion, coriander, green chilli, lemon, pinch of chaat masala.
+
+Method:
+1.
+Chop the vegetables.
+2.
+Mix everything with the chickpeas.
+3.
+Add lemon juice and chaat masala.
+Serve fresh.
+
+Tip: A filling snack instead of samosa. People with a sensitive stomach can skip the chilli.</item>
+        <item>Besan chilla (savoury gram flour pancake)::Allergens: Check packet for wheat traces
+Good for: Protein breakfast, diabetes friendly
+
+Ingredients: 1 cup besan, about 1 cup water, 1 chopped onion, 1 tomato, coriander, green chilli, half teaspoon ajwain, salt, very little oil.
+
+Method:
+1.
+Mix besan with water into a thin batter and rest 10 minutes.
+2.
+Add the chopped vegetables and spices.
+3.
+Cook thin pancakes on a non-stick tawa with a few drops of oil, 2 minutes each side.
+
+Tip: Serve with mint chutney or plain dahi.</item>
+        <item>Vegetable daliya::Allergens: Gluten
+Good for: Breakfast, cholesterol, constipation, long-lasting energy
+
+Ingredients: 1 cup daliya (cracked wheat), 2 cups mixed chopped vegetables (carrot, peas, beans), 1 onion, 1 inch ginger, turmeric, salt, 3 cups water, 1 teaspoon oil.
+
+Method:
+1.
+Saute onion and ginger in the oil.
+2.
+Add vegetables and daliya and stir for 2 minutes.
+3.
+Add water, turmeric and salt.
+4.
+Cover and cook 20 minutes until soft.
+
+Tip: Keep a bowl in the fridge for the next day. Sweet version: cook in milk with a date.</item>
+        <item>Egg bhurji with vegetables::Allergens: Egg
+Good for: Protein breakfast, low carbohydrate
+
+Ingredients: 2 eggs, 1 onion, 1 tomato, half capsicum, coriander, salt, black pepper, 1 teaspoon oil.
+
+Method:
+1.
+Cook the chopped vegetables in the oil for 3 minutes.
+2.
+Pour in the beaten eggs.
+3.
+Stir gently until just set.
+4.
+Serve with one roti or brown bread.
+
+Tip: Boiled eggs with salad are even lighter.</item>
+        <item>Tawa chicken tikka::Allergens: Milk (dahi)
+Good for: Weight loss, protein, high satisfaction
+
+Ingredients: 300 g boneless halal chicken, half cup plain dahi, 1 teaspoon ginger garlic paste, 1 tablespoon tikka masala, juice of 1 lemon, salt, 1 teaspoon oil.
+
+Method:
+1.
+Marinate the chicken in everything else for at least 2 hours.
+2.
+Cook on a non-stick tawa or bake at 200 C for 20 minutes, turning once.
+3.
+Serve with salad and mint chutney.
+
+Tip: Cook chicken fully until no pink remains and juices run clear.</item>
+        <item>Lauki chana daal::Allergens: None common
+Good for: Acidity, weight loss, blood pressure
+
+Ingredients: 1 cup chana daal soaked for 1 hour, 2 cups cubed lauki (bottle gourd), 1 onion, 1 tomato, turmeric, cumin, salt, 1 tablespoon oil.
+
+Method:
+1.
+Fry onion and cumin in the oil.
+2.
+Add tomato, turmeric, daal and lauki with 2 cups water.
+3.
+Pressure cook for 4 whistles or boil for 35 minutes.
+
+Tip: Lauki is cooling and very low in calories.</item>
+        <item>Cucumber raita::Allergens: Milk
+Good for: Cooling, digestion, summer
+
+Ingredients: 1 cup plain dahi, half a grated cucumber, a pinch of roasted cumin, mint, a pinch of salt.
+
+Method:
+1.
+Whisk the dahi.
+2.
+Fold in the cucumber, cumin and mint.
+3.
+Serve chilled.
+
+Tip: Use less salt if you have high blood pressure.</item>
+        <item>Talbina (barley porridge)::Allergens: Gluten, milk (optional)
+Good for: Sick days, cholesterol, comfort, the Sunnah
+
+Ingredients: 2 tablespoons barley flour, 1 cup water, 1 cup milk (or all water), 1 teaspoon honey or 1 date (optional).
+
+Method:
+1.
+Mix the flour with the water to a smooth paste.
+2.
+Cook on low heat for 10 minutes stirring.
+3.
+Add milk and cook 5 more minutes.
+4.
+Sweeten with honey only if you are not diabetic.
+
+Tip: Not for people with gluten allergy or coeliac disease.</item>
+        <item>Date and oat energy bites::Allergens: Gluten (oats), tree nuts
+Good for: Quick energy, pre-walk snack
+
+Ingredients: 8 seedless dates, half cup oats, 2 tablespoons almonds, 1 teaspoon kalonji.
+
+Method:
+1.
+Blend to a sticky mix.
+2.
+Roll into small balls.
+3.
+Chill 30 minutes.
+
+Tip: Keep to 2 a day. Leave out almonds for a nut allergy. Count as sugar if diabetic.</item>
+        <item>Masoor daal (everyday lentils)::Allergens: None common
+Good for: Iron, protein, everyday family meal
+
+Ingredients: 1 cup masoor daal, 3 cups water, 1 onion, 1 tomato, 2 garlic cloves, turmeric, cumin, salt, 1 tablespoon oil, coriander.
+
+Method:
+1.
+Boil the daal with turmeric until soft, about 20 minutes.
+2.
+Heat the oil, fry cumin, onion and garlic until golden.
+3.
+Pour over the daal and add tomato, simmer 5 minutes.
+4.
+Garnish with coriander.
+
+Tip: Eat with whole wheat roti and salad.</item>
+        <item>Baked fish tikka::Allergens: Fish, milk (dahi)
+Good for: Omega-3 for heart and brain, weight loss
+
+Ingredients: 300 g firm fish fillets, 3 tablespoons plain dahi, 1 teaspoon ginger garlic paste, 1 tablespoon tikka masala, lemon juice, salt, 1 teaspoon oil.
+
+Method:
+1.
+Marinate the fish for 30 minutes.
+2.
+Bake at 200 C for 12 to 15 minutes or cook on a tawa, turning once.
+3.
+Serve with lemon and salad.
+
+Tip: Eat fish twice a week. Check it is fresh with no strong smell.</item>
+        <item>Bhuna chana (roasted chickpeas snack)::Allergens: None common
+Good for: Crunchy snack instead of chips
+
+Ingredients: 1 cup boiled chickpeas, a few drops of oil, salt, chaat masala, lemon.
+
+Method:
+1.
+Pat the chickpeas dry.
+2.
+Toss with a little oil and bake at 200 C for 25 to 30 minutes until crisp, shaking once.
+3.
+Season with chaat masala and lemon.
+
+Tip: Use very little salt if you have high blood pressure.</item>
+        <item>Mixed vegetable curry (low oil)::Allergens: None common
+Good for: Fibre, vitamins, heart health
+
+Ingredients: 3 cups mixed vegetables (carrot, beans, cauliflower, peas), 1 onion, 2 tomatoes, ginger garlic, turmeric, coriander powder, cumin, salt, 1 tablespoon oil.
+
+Method:
+1.
+Fry onion and ginger garlic in the oil.
+2.
+Add tomato and spices and cook until soft.
+3.
+Add vegetables and a little water.
+4.
+Cover and cook 15 minutes until tender.
+
+Tip: Cook vegetables until just tender, not mushy, to keep their vitamins.</item>
+        <item>Vegetable pulao with brown rice::Allergens: None common
+Good for: More fibre than white rice, slower sugar rise
+
+Ingredients: 1 cup brown rice (soaked 30 minutes), 1 cup mixed vegetables, 1 onion, 2 cloves, 1 cinnamon stick, 2 cardamom, cumin, salt, 1 tablespoon oil, 2 and a half cups water.
+
+Method:
+1.
+Fry the whole spices and onion in the oil.
+2.
+Add vegetables, drained rice, salt and water.
+3.
+Cook covered for 30 minutes until soft.
+
+Tip: Take a small portion with raita and a salad.</item>
+        <item>Chicken and vegetable soup::Allergens: None common
+Good for: Cold, recovery, light dinner
+
+Ingredients: 150 g boneless chicken, 1 carrot, 1 celery stick or a few cabbage leaves, half an onion, 1 garlic clove, black pepper, salt, 4 cups water.
+
+Method:
+1.
+Simmer everything for 30 minutes.
+2.
+Shred the chicken.
+3.
+Season with pepper and a squeeze of lemon.
+
+Tip: Do not thicken with cream. Use a little cornflour only if needed.</item>
+        <item>Fruit chaat with yogurt::Allergens: Milk
+Good for: Dessert replacement, vitamin C
+
+Ingredients: 1 apple, 1 banana, 1 orange, a handful of grapes, half cup plain dahi, a pinch of cinnamon, optional 1 teaspoon honey.
+
+Method:
+1.
+Chop the fruit.
+2.
+Top with dahi and sprinkle cinnamon.
+3.
+Serve immediately.
+
+Tip: People with diabetes should keep fruit to one small serving at a time.</item>
+        <item>Banana oat smoothie::Allergens: Milk, gluten (oats)
+Good for: Quick breakfast, energy, potassium
+
+Ingredients: 1 ripe banana, 2 tablespoons oats, 1 cup milk, a pinch of cinnamon, 2 ice cubes.
+
+Method:
+1.
+Blend everything until smooth.
+2.
+Drink fresh.
+
+Tip: No added sugar needed. Use plain milk.</item>
+        <item>Date kheer with low sugar::Allergens: Milk
+Good for: A sweet treat with less sugar
+
+Ingredients: 2 cups milk, 3 tablespoons rice, 4 chopped dates, a pinch of cardamom, a few chopped pistachios.
+
+Method:
+1.
+Cook the rice in the milk on low heat for 30 minutes, stirring.
+2.
+Add the dates for the last 10 minutes.
+3.
+Add cardamom and top with pistachios.
+
+Tip: Dates give sweetness, so no sugar is needed. Still a treat, so enjoy a small bowl.</item>
+        <item>Hara bhara kabab (baked)::Allergens: Gluten if breadcrumbs are used
+Good for: Vegetarian protein snack
+
+Ingredients: 1 cup boiled peas, 1 cup spinach, 1 boiled potato, 2 tablespoons besan, green chilli, ginger, cumin, salt, a few drops of oil.
+
+Method:
+1.
+Blend the spinach and peas coarsely and mix with the mashed potato and besan.
+2.
+Shape into patties.
+3.
+Bake at 200 C for 20 minutes, turning once.
+
+Tip: Serve with mint chutney and a salad.</item>
+        <item>Spinach and egg scramble::Allergens: Egg
+Good for: Iron, protein, quick breakfast
+
+Ingredients: 2 eggs, a handful of chopped spinach, half an onion, salt, pepper, 1 teaspoon oil.
+
+Method:
+1.
+Soften the onion and spinach in the oil.
+2.
+Add beaten eggs.
+3.
+Stir until set.
+
+Tip: Add a squeeze of lemon on top.</item>
+        <item>Methi (fenugreek) daal::Allergens: None common
+Good for: Blood sugar friendly, iron
+
+Ingredients: 1 cup moong or masoor daal, 1 cup chopped fresh methi leaves, 1 onion, 2 garlic cloves, turmeric, cumin, salt, 1 tablespoon oil.
+
+Method:
+1.
+Boil the daal with turmeric until soft.
+2.
+Fry onion, garlic and cumin, add methi and cook 3 minutes.
+3.
+Mix into the daal and simmer 5 minutes.
+
+Tip: Rinse methi well to reduce bitterness.</item>
+        <item>Sattu (roasted gram flour) drink::Allergens: None common
+Good for: Summer cooler, protein, energy
+
+Ingredients: 2 tablespoons roasted gram flour (sattu or bhuna chana powder), 1 glass cold water, lemon, a pinch of salt and roasted cumin.
+
+Method:
+1.
+Mix the flour into the water until smooth.
+2.
+Add lemon, salt and cumin.
+3.
+Drink fresh.
+
+Tip: A filling, low-cost drink. Use less salt if you have high blood pressure.</item>
+        <item>Mint and coriander chutney::Allergens: None common
+Good for: Healthy replacement for ketchup and sauces
+
+Ingredients: 1 cup mint, 1 cup coriander, 1 green chilli, 1 garlic clove, juice of 1 lemon, a pinch of salt, 2 tablespoons water or plain dahi.
+
+Method:
+1.
+Blend everything into a smooth paste.
+2.
+Keep in the fridge for up to 3 days.
+
+Tip: Use it on sandwiches, kababs and chaat.</item>
+        <item>Chicken daliya (hearty one-pot)::Allergens: Gluten
+Good for: Protein plus fibre, filling dinner
+
+Ingredients: 1 cup daliya, 150 g boneless chicken, 1 cup mixed vegetables, 1 onion, ginger garlic, turmeric, salt, pepper, 1 tablespoon oil, 4 cups water.
+
+Method:
+1.
+Fry onion and ginger garlic, add chicken pieces and cook 5 minutes.
+2.
+Add vegetables, daliya, spices and water.
+3.
+Cover and cook 25 minutes until soft.
+
+Tip: A good meal for people who want to lose weight or build muscle.</item>
+    </string-array>
+    <string-array name="info_vitamins">
+        <item>Vitamin A::What it does: Keeps your eyes, skin and immune system healthy.
+
+Good sources: Carrots, sweet potato, spinach and other leafy greens, mango, papaya, eggs, liver, milk, fish.
+
+Signs of too little: Night blindness, dry eyes, dry skin, frequent infections.
+
+Good to know: Too much preformed vitamin A from supplements is harmful. Do not take high-dose supplements without a doctor.</item>
+        <item>Vitamin B12::What it does: Makes red blood cells and keeps nerves healthy.
+
+Good sources: Meat, fish, eggs, milk, dahi, cheese. Not found in plants, so strict vegetarians may need supplements.
+
+Signs of too little: Tiredness, pale skin, tingling or numbness in hands and feet, sore tongue, memory problems.
+
+Good to know: Common in vegetarians and older adults, and in people taking long-term acid or sugar medicines. A blood test confirms it.</item>
+        <item>Vitamin C::What it does: Helps wound healing, iron absorption and immunity.
+
+Good sources: Oranges, malta, kinnow, lemon, guava, amla, tomato, capsicum, strawberries, cabbage.
+
+Signs of too little: Bleeding gums, easy bruising, slow healing, tiredness.
+
+Good to know: Eat fresh. Cooking for long destroys it. Guava has more vitamin C than orange.</item>
+        <item>Vitamin D::What it does: Builds strong bones and supports muscles and immunity.
+
+Good sources: Sunlight on skin, eggs, fatty fish, fortified milk.
+
+Signs of too little: Bone and muscle pain, tiredness, frequent fractures, in children bowed legs.
+
+Good to know: Very common in Pakistan. 15 to 20 minutes of morning sun on arms and face a few times a week helps. Test before taking high doses.</item>
+        <item>Vitamin E::What it does: An antioxidant that protects cells and skin.
+
+Good sources: Almonds, sunflower seeds, groundnuts, olive oil, spinach.
+
+Signs of too little: Rare. Nerve problems in severe cases.
+
+Good to know: A handful of nuts a day is enough. Supplements are rarely needed.</item>
+        <item>Vitamin K::What it does: Needed for blood clotting and strong bones.
+
+Good sources: Spinach, methi, cabbage, broccoli, saag, soybeans.
+
+Signs of too little: Easy bleeding or bruising (rare).
+
+Good to know: People on blood thinners such as warfarin should keep their green leafy intake steady and ask their doctor.</item>
+        <item>Iron::What it does: Carries oxygen in the blood.
+
+Good sources: Red meat, liver, chicken, daal, chickpeas, spinach, dates, jaggery, sesame, fortified flour.
+
+Signs of too little: Tiredness, pale skin, breathlessness, dizziness, hair loss, brittle nails, craving ice or chalk.
+
+Good to know: Take iron foods with vitamin C (lemon, orange). Avoid tea and milk at the same meal. A blood test tells if you need iron tablets.</item>
+        <item>Calcium::What it does: Builds bones and teeth and helps muscles and nerves work.
+
+Good sources: Milk, dahi, cheese, paneer, saag, almonds, sesame, small fish with bones.
+
+Signs of too little: Brittle bones, cramps, tingling.
+
+Good to know: Adults need about 1,000 mg a day. Vitamin D helps your body use it. Too much from supplements can form kidney stones.</item>
+        <item>Zinc::What it does: Helps immunity, wound healing, taste and growth.
+
+Good sources: Meat, chicken, eggs, chickpeas, pumpkin seeds, cashews, whole grains, milk.
+
+Signs of too little: Frequent infections, slow healing, hair loss, loss of taste.
+
+Good to know: Do not take high-dose zinc for long without advice.</item>
+        <item>Magnesium::What it does: Supports muscles, nerves, heart rhythm and sleep.
+
+Good sources: Nuts, seeds, whole grains, spinach, bananas, beans.
+
+Signs of too little: Muscle cramps, twitching, tiredness.
+
+Good to know: Food sources are safest. Excess from supplements can cause diarrhoea.</item>
+        <item>Iodine::What it does: Needed to make thyroid hormone.
+
+Good sources: Iodised salt, fish, milk, eggs.
+
+Signs of too little: Goitre (swelling in the neck), tiredness, weight gain, feeling cold.
+
+Good to know: Use iodised salt in small amounts. Do not exceed 1 teaspoon of salt a day.</item>
+        <item>Potassium::What it does: Balances salt and helps control blood pressure and muscle function.
+
+Good sources: Bananas, potatoes, oranges, coconut water, spinach, beans, dahi.
+
+Signs of too little: Weakness, cramps, irregular heartbeat in severe cases.
+
+Good to know: People with kidney disease or on certain blood pressure medicines must ask their doctor before increasing potassium.</item>
+        <item>Omega-3 fats::What it does: Good for the heart and brain.
+
+Good sources: Fatty fish such as salmon, sardine and mackerel, walnuts, flax seeds, chia seeds.
+
+Signs of too little: Dry skin and eyes, poor concentration (not specific).
+
+Good to know: Eat fish twice a week. Fish oil capsules are not necessary for most people.</item>
+        <item>Folate and B vitamins::What it does: Make new cells and release energy from food.
+
+Good sources: Leafy greens, daal, chickpeas, oranges, whole grains, eggs.
+
+Signs of too little: Tiredness, mouth sores, pale skin.
+
+Good to know: Whole grains and daal cover most needs.</item>
+        <item>Fibre::What it does: Keeps the gut healthy, lowers cholesterol and steadies blood sugar.
+
+Good sources: Daliya, oats, whole wheat roti, daal, beans, vegetables, fruit with skin.
+
+Signs of too little: Constipation, feeling hungry soon after meals, high cholesterol.
+
+Good to know: Aim for 25 to 30 g a day. Increase slowly and drink more water.</item>
+    </string-array>
+    <string-array name="info_conditions">
+        <item>Diabetes (sugar)::What it is: A condition where the body cannot keep blood sugar in the normal range. Type 2 is the commonest and is linked to weight, inactivity and family history.
+
+Symptoms: Frequent urination, excessive thirst and hunger, tiredness, blurred vision, slow-healing wounds, tingling in the feet. Many people have no symptoms.
+
+Tests: Fasting sugar, HbA1c and a random sugar test.
+
+Daily care: Daily walks, less sugar and refined flour, whole grains, vegetables, small portions, regular medicines or insulin as prescribed, foot care and a yearly eye, kidney and foot check.
+
+See a doctor urgently: See a doctor straight away for vomiting, deep breathing, confusion, very high readings or very low readings with shakiness and sweating.</item>
+        <item>High blood pressure (BP)::What it is: When the force of blood on the artery walls stays too high. It usually causes no symptoms but damages the heart, brain, kidneys and eyes over time.
+
+Symptoms: Often none. Sometimes headaches, dizziness or nosebleeds in very high readings.
+
+Tests: Readings on two or more days with a good cuff. Normal is below about 120/80.
+
+Daily care: Less salt (under 1 teaspoon a day), more vegetables and fruit, daily walking, healthy weight, no smoking, less stress, regular medicines.
+
+See a doctor urgently: Seek emergency care for chest pain, severe headache, weakness on one side, trouble speaking or very high readings with symptoms.</item>
+        <item>High cholesterol::What it is: Too much bad (LDL) cholesterol in the blood builds up in the arteries and raises the risk of heart attack and stroke.
+
+Symptoms: No symptoms. It is found by a blood test (lipid profile).
+
+Tests: Lipid profile, usually after fasting 9 to 12 hours.
+
+Daily care: Less fried food, ghee and processed meat, more daliya, oats, daal, vegetables and fish, walking, weight loss, no smoking, medicines if prescribed.
+
+See a doctor urgently: See a doctor for chest pain or breathlessness on walking.</item>
+        <item>Thyroid problems::What it is: The thyroid gland controls your metabolism. Underactive (hypothyroid) slows the body, overactive (hyperthyroid) speeds it up.
+
+Symptoms: Underactive: tiredness, weight gain, feeling cold, dry skin, constipation, hair loss. Overactive: weight loss, palpitations, anxiety, sweating, tremor.
+
+Tests: A TSH blood test, sometimes T3 and T4.
+
+Daily care: Take medicine as prescribed, at the same time daily, on an empty stomach. Do not stop it on your own. Keep a regular follow-up.
+
+See a doctor urgently: See a doctor for a swelling in the neck, trouble swallowing, or a very fast heartbeat.</item>
+        <item>Anaemia (low haemoglobin)::What it is: Too few red blood cells or too little haemoglobin, most often because of low iron.
+
+Symptoms: Tiredness, pale skin and eyelids, breathlessness, dizziness, fast heartbeat, headaches.
+
+Tests: A CBC with haemoglobin, and iron studies if needed. The Eyelid scan in this app can hint at it but cannot confirm it.
+
+Daily care: Iron foods with vitamin C, treat the cause, iron tablets only after a test and as advised. Do not drink tea right after meals.
+
+See a doctor urgently: See a doctor for chest pain, severe breathlessness, black stool or heavy bleeding.</item>
+        <item>Fatty liver::What it is: Extra fat in the liver, usually linked to excess weight, sugar, and inactivity. It is reversible in the early stage.
+
+Symptoms: Often none. Sometimes tiredness or an uncomfortable feeling in the upper right belly.
+
+Tests: Ultrasound and liver function tests.
+
+Daily care: Lose 5 to 10 percent of body weight, cut sugary drinks and fried food, walk daily, avoid alcohol, control diabetes.
+
+See a doctor urgently: See a doctor for yellow eyes, swollen belly, vomiting blood or black stool.</item>
+        <item>Asthma::What it is: Long-term swelling of the airways that causes wheezing, cough and breathlessness, often triggered by dust, smoke, cold air, pollen or exercise.
+
+Symptoms: Wheeze, night or early-morning cough, chest tightness, breathlessness.
+
+Tests: Spirometry and a doctor\'s assessment.
+
+Daily care: Use the preventer inhaler daily as prescribed, carry the reliever, know your triggers, avoid smoke and dust, and keep a written action plan.
+
+See a doctor urgently: Go to emergency if the reliever does not help, you cannot speak a full sentence, or lips turn blue.</item>
+        <item>Acid reflux and gastritis::What it is: Stomach acid coming up the food pipe or irritating the stomach lining.
+
+Symptoms: Burning in the chest or upper belly, sour taste, bloating, nausea, worse after heavy or spicy meals or lying down.
+
+Tests: A doctor may test for H. pylori or do an endoscopy if symptoms persist.
+
+Daily care: Smaller meals, avoid late dinners, less fried and spicy food, tea, coffee and fizzy drinks, lose belly fat, raise the head of the bed, stop smoking.
+
+See a doctor urgently: See a doctor for trouble swallowing, vomiting, black stool, weight loss or chest pain.</item>
+        <item>Arthritis and joint pain::What it is: Joint swelling and pain. Osteoarthritis is wear and tear of the cartilage and is common with age and weight. Rheumatoid arthritis is an immune problem.
+
+Symptoms: Joint pain, stiffness (especially in the morning), swelling, reduced movement.
+
+Tests: Examination, X-rays and blood tests.
+
+Daily care: Gentle daily exercise, weight loss, warm compresses, strong thigh muscles, vitamin D and calcium, avoid long immobility.
+
+See a doctor urgently: See a doctor for a hot, red, swollen joint, fever, or morning stiffness lasting more than an hour.</item>
+        <item>Migraine::What it is: A recurring severe headache, often on one side, with nausea and sensitivity to light and sound.
+
+Symptoms: Throbbing headache lasting hours to days, nausea, light sensitivity, sometimes an aura of flashing lights.
+
+Tests: Diagnosed from symptoms. A doctor rules out other causes.
+
+Daily care: Find and avoid triggers (missed meals, poor sleep, strong smells, stress, dehydration), rest in a dark quiet room, regular sleep and meals, and doctor-advised medicines.
+
+See a doctor urgently: Go to emergency for the worst headache of your life, sudden onset, confusion, weakness, fever with stiff neck.</item>
+        <item>Hepatitis A, B and C::What it is: Viral infections of the liver. A is from contaminated food and water, B and C are from blood and body fluids (unsafe injections, shared razors, infected blood).
+
+Symptoms: Tiredness, loss of appetite, dark urine, yellow eyes and skin, abdominal pain. Many people have no symptoms for years.
+
+Tests: Blood tests for the virus.
+
+Daily care: Vaccinate against A and B. Use new syringes, do not share razors or toothbrushes, and use a licensed clinic for any procedure. Hepatitis C can now be cured with medicines.
+
+See a doctor urgently: See a doctor for yellow eyes, dark urine, or if you may have been exposed.</item>
+        <item>Dengue and malaria::What it is: Mosquito-borne fevers. Dengue is spread by day-biting Aedes mosquitoes breeding in clean stagnant water, malaria by Anopheles mosquitoes.
+
+Symptoms: High fever, severe headache and body pain, pain behind the eyes, rash, nausea, chills with sweating.
+
+Tests: Blood tests (dengue NS1 or antibody, malaria smear or rapid test).
+
+Daily care: Remove standing water, use repellent and nets, wear long sleeves, rest and drink plenty of fluids. Avoid aspirin and ibuprofen in dengue.
+
+See a doctor urgently: Go to hospital for bleeding, severe stomach pain, repeated vomiting, drowsiness or a fast drop in platelets.</item>
+    </string-array>
+    <string-array name="info_habits">
+        <item>A healthy morning::Start the day with water, a short prayer or quiet time, and light movement. Eat a proper breakfast with protein and fibre such as eggs, daliya, or roti with vegetables. Morning sunlight sets your body clock and boosts vitamin D.</item>
+        <item>Wash your hands the right way::Use soap and water for at least 20 seconds: palms, backs, between fingers and under nails. Wash before eating and cooking and after the toilet, coughing or touching dirty surfaces. This prevents diarrhoea, typhoid, hepatitis A and many colds.</item>
+        <item>Brush and floss::Brush twice a day for 2 minutes with fluoride toothpaste, and clean between teeth once a day. Rinse your mouth after meals and see a dentist every 6 to 12 months. Healthy gums are linked with a healthier heart and better blood sugar.</item>
+        <item>Walk daily::Aim for 30 minutes of brisk walking most days, or about 7,000 to 8,000 steps. A 10 minute walk after each meal helps blood sugar. Start small and add 5 minutes every week.</item>
+        <item>Eat mindfully::Sit down to eat, put the phone away, chew slowly and stop when about 80 percent full. Use a smaller plate, fill half of it with vegetables and salad, a quarter with protein and a quarter with whole grains.</item>
+        <item>Sleep well::Adults need 7 to 9 hours. Keep a fixed bedtime, keep the room dark and cool, avoid screens and heavy meals before bed, and avoid caffeine after 4 pm.</item>
+        <item>Limit sugar, salt and oil::Sugar: under 6 teaspoons a day for adults including drinks. Salt: under 1 teaspoon a day including pickles and snacks. Oil: measure it, about 3 to 4 teaspoons a day per person for cooking. Read labels and avoid reused frying oil.</item>
+        <item>Drink enough water::About 6 to 8 glasses of fluids a day, more in summer. Keep a bottle near you, drink a glass on waking and before each meal. Pale yellow urine is the goal.</item>
+        <item>Protect your eyes and ears::Follow 20-20-20 for screens, wear sunglasses in strong sun and protective glasses for dust. Keep earphone volume under 60 percent and take breaks every hour.</item>
+        <item>Take care of your mind::Prayer and remembrance, time in nature, friends and family, gratitude, and talking about worries all protect mental health. If sadness, worry or anger lasts more than 2 weeks, speak to a doctor or counsellor.</item>
+        <item>Safe sun, clean air::Take morning sun for vitamin D but avoid the strongest hours of 11 to 4 and use a hat or sunscreen. On smoggy days wear a mask outdoors and keep windows closed during the worst hours.</item>
+        <item>Know your numbers::After age 30 to 35 check your blood pressure, blood sugar, cholesterol, weight and waist at least once a year. Many serious diseases are silent for years and easy to control when found early.</item>
+        <item>Move every hour::If you sit for long, stand and move every 30 to 45 minutes. Stretch your neck, shoulders and back. A standing or walking break lowers the harm of sitting.</item>
+        <item>Avoid tobacco in every form::Cigarettes, shisha, naswar, gutka, paan with tobacco and vaping all harm the heart, lungs and mouth and cause cancer. Quitting at any age brings benefits within days. Use the Quit smoking tool.</item>
+    </string-array>
+    <string-array name="info_seasons">
+        <item>Summer and heat::Drink water often, even if not thirsty. Wear loose light cotton clothes and a hat. Avoid the sun from 11 to 4. Take ORS, lemon water, lassi or sattu if you sweat a lot. Heatstroke signs: very hot dry skin, confusion, fast pulse, no sweating, fainting. Move to shade, cool the body with wet cloths and fan, and get emergency help at once.</item>
+        <item>Winter care::Wear layers and cover head and ears. Keep your home warm but ventilated. Dry skin: moisturise after bathing. Eat warm soups, daal, nuts, citrus fruits. Take winter sun for vitamin D. Colds spread indoors, so wash hands and air rooms. Never use charcoal or gas heaters in a closed room: carbon monoxide poisoning can kill silently.</item>
+        <item>Monsoon and dengue season::Avoid standing water, empty coolers, buckets and pots weekly, use repellent and nets. Drink only boiled or filtered water, eat freshly cooked food, wash vegetables well and avoid street food. Wash hands often. Keep ORS at home for diarrhoea. Dengue signs: sudden high fever, pain behind the eyes, body ache.</item>
+        <item>Smog and air pollution::On high pollution days limit outdoor exercise, wear a well-fitting N95 mask outdoors, keep windows closed in peak hours and use a damp cloth to wipe dust. Drink warm fluids. People with asthma, heart or lung disease and children should stay indoors and keep medicines handy. See a doctor for persistent cough, wheeze or chest tightness.</item>
+        <item>Ramadan health::Suhoor: protein and fibre (eggs, daal, oats, dahi), plenty of water, avoid very salty food. Iftar: dates and water first, then a light meal; avoid too many fried foods and sweets. Drink 6 to 8 glasses between iftar and suhoor. People with diabetes, kidney or heart disease should talk to their doctor before fasting and about their medicine timings. Break the fast if you feel faint or very unwell.</item>
+        <item>Eid and festival food::Enjoy but do not overeat. Eat a normal light breakfast before the feast, take small portions of rich dishes and sweets, fill half the plate with salad and vegetables, walk after meals, and keep to your medicines. People with diabetes should check their sugar and avoid the whole day of sweets.</item>
+        <item>Travel health::Carry your medicines in hand luggage, ORS, a first-aid kit, hand sanitiser, sunscreen and any repellent. Drink bottled or boiled water. Keep moving on long journeys and stretch your legs every 2 hours. Check vaccines (for example typhoid, hepatitis A and meningitis for Umrah or Hajj) with a doctor 4 to 6 weeks before.</item>
+        <item>Exam and study stress::Sleep at least 7 hours, as memory is stored during sleep. Study in blocks of 45 minutes with a 10 minute break. Eat regular meals, drink water and walk daily. Slow breathing before a test calms the body. Talk to a parent or teacher if the pressure feels too much.</item>
+    </string-array>
+    <string name="info_title_myths">Truth or myth</string>
+    <string name="info_intro_myths">Common health beliefs explained: is it true, why people believe it, and what to do. Tap a card to read the full explanation. Search to find one quickly.</string>
+    <string name="info_title_vitamins">Vitamins and minerals</string>
+    <string name="info_intro_vitamins">What each nutrient does, which everyday foods give it, the signs of too little, and what to watch for. Get a test before taking high-dose supplements.</string>
+    <string name="info_title_conditions">Common conditions explained</string>
+    <string name="info_intro_conditions">Plain explanations of common conditions: what they are, symptoms, tests, daily care and the warning signs. For awareness only. Your doctor decides your treatment.</string>
+    <string name="info_title_habits">Healthy daily habits</string>
+    <string name="info_intro_habits">Small habits that protect your health every day. Start with one.</string>
+    <string name="info_title_seasons">Season and special days</string>
+    <string name="info_intro_seasons">Health care for summer, winter, monsoon, smog, Ramadan, Eid, travel and exams.</string>
+    <string name="tool_vitamins">Vitamins and minerals</string>
+    <string name="tool_vitamins_sub">Sources, signs, safe use</string>
+    <string name="tool_conditions">Conditions explained</string>
+    <string name="tool_conditions_sub">Sugar, BP, thyroid and more</string>
+    <string name="tool_habits">Healthy habits</string>
+    <string name="tool_habits_sub">Daily routines that work</string>
+    <string name="tool_seasons">Seasons and special days</string>
+    <string name="tool_seasons_sub">Summer, Ramadan, travel</string>
+    <string name="search_hint">Search this list</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="info_overthinking">
+        <item>What overthinking is::Overthinking means going over the same thoughts again and again without reaching an answer. It comes in two kinds: rumination (replaying the past: \'why did I say that?\') and worry (rehearsing the future: \'what if it goes wrong?\'). It feels like problem solving, but it usually only makes you tired, tense and more anxious. It is very common, it is not a character flaw, and it can be trained down, like a muscle.</item>
+        <item>Step 1: Notice it and name it::Simply say to yourself: \'I am overthinking right now.\' Naming the pattern creates a small gap between you and the thought. A thought is not a fact and not an order. Many people find it helpful to say: \'I am having the thought that...\' instead of believing it as truth.</item>
+        <item>Step 2: Ask: can I do something about this?::Draw two circles. In the inside circle write what you can influence (your effort, your words, your next step). In the outside circle write what you cannot control (other people\'s opinions, the past, results, the future). Spend your energy only on the inside circle. For the outside circle, do your part and then leave the result to Allah. The Prophet taught: tie your camel, then trust in Allah (Tirmidhi). Effort is yours, outcome is His.</item>
+        <item>Step 3: Fact or thought?::Write the worry down. Under it make two columns: \'Evidence for\' and \'Evidence against\'. Then ask: What is the most likely outcome, not the worst? If a friend told me this, what would I say to them? Our minds are better at predicting disasters than at predicting what actually happens. Most of what we fear never occurs, and we cope better than we expect with what does.</item>
+        <item>Set a daily worry time::Pick 15 minutes (for example 6 pm) as your worry time. When a worry comes at another time, write one line in a notebook and tell yourself: \'I will think about this at 6.\' At worry time, read the list. Most worries will feel smaller or be already solved. This trains the brain that worrying has a place and does not need to run all day.</item>
+        <item>Ground yourself: 5-4-3-2-1::When your mind races, come back to the present using your senses. Name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell and 1 you can taste. Take your time with each. This pulls attention out of thoughts and into the body and the room.</item>
+        <item>Slow breathing::Breathe in through the nose for 4 counts and out slowly through the mouth for 6 counts, for 2 minutes. A longer breath out tells the nervous system it is safe. Use the Calm breathing tool in this app.</item>
+        <item>Move your body::A brisk 10 to 20 minute walk lowers stress hormones and breaks the loop of thoughts. Walk outside if you can, notice the sky, trees and your steps. Exercise is one of the best natural treatments for anxious thinking.</item>
+        <item>Brain dump before bed::If thoughts keep you awake, write everything on paper for 5 minutes: worries, tasks, ideas. Next to each write one small action for tomorrow or \'nothing to do\'. If you are still awake after 20 minutes, get up, sit in dim light, do something quiet (read, dhikr) and return to bed when sleepy. Do not watch the clock.</item>
+        <item>Cut the fuel::Constant news, social media and comparing your life with others feed overthinking. Set limits: no phone for the first and last hour of the day, mute accounts that make you feel worse, and check news once a day. Too much caffeine and too little sleep also make thoughts louder.</item>
+        <item>Dhikr, dua and prayer::Prayer is a built-in daily pause for the mind. Remembrance of Allah brings calm to hearts (Quran 13:28). Many people find peace in repeating \'Hasbunallahu wa ni\'mal wakeel\' (Allah is enough for us and the best disposer of affairs), in making dua for ease, and in remembering that \'with hardship comes ease\' (Quran 94:5 and 6). Combine them with slow breathing. This supports, and does not replace, practical steps and professional help when needed.</item>
+        <item>Take one small step::Overthinking thrives on vague big problems. Shrink the problem into the smallest next action that takes 2 minutes: send one message, write the first line, make one call. Action reduces anxiety more than thinking does. For decisions, set a deadline, choose the \'good enough\' option and move on.</item>
+        <item>Talk about it::Share your worries with someone you trust: a family member, a friend, a teacher or an elder. Saying it out loud often shows it more clearly and lightens the load. You do not have to carry everything alone.</item>
+        <item>Be kind to yourself::Speak to yourself like you would to a friend you love. Everybody makes mistakes. You can learn from the past without punishing yourself over and over. Forgive yourself and seek Allah\'s forgiveness.</item>
+        <item>When to get professional help::Please speak to a doctor or a counsellor if overthinking lasts more than 2 weeks, disturbs your sleep, appetite, studies or work, comes with panic attacks, chest pain, shaking or feeling hopeless, or if you use things like smoking or too much screen time to escape it. Therapy (especially cognitive behavioural therapy) works very well. If you ever think about harming yourself, tell someone you trust immediately and go to the nearest hospital or call emergency services. You matter.</item>
+    </string-array>
+    <string name="info_title_overthinking">Overthinking and a calm mind</string>
+    <string name="info_intro_overthinking">Why the mind loops, and practical steps that work: CBT-style tools, grounding, breathing, and Islamic remembrance. Try one step today.</string>
+    <string name="tool_overthink">Overthinking help</string>
+    <string name="tool_overthink_sub">Calm your racing mind</string>
+    <string name="tool_worry">Worry journal</string>
+    <string name="tool_worry_sub">Sort worries step by step</string>
+    <string name="q_overthink">Overthinking check</string>
+    <string name="q_overthink_sub">Do thoughts loop?</string>
+    <string name="wj_title">Worry journal</string>
+    <string name="wj_intro">Write a worry, then answer a few questions. This is a simple CBT-style exercise to separate facts from fears and find one small step. Entries stay on this phone.</string>
+    <string name="wj_q1">1. What am I worrying about?</string>
+    <string name="wj_q2">2. What is the evidence for and against it?</string>
+    <string name="wj_q3">3. What is the most likely outcome?</string>
+    <string name="wj_q4">4. Can I do something about it?</string>
+    <string name="wj_yes">Yes</string>
+    <string name="wj_part">Partly</string>
+    <string name="wj_no">No</string>
+    <string name="wj_q5">5. One small step I can take (2 minutes)</string>
+    <string name="wj_save">Save and get my plan</string>
+    <string name="wj_need">Please write the worry first.</string>
+    <string name="wj_past">PAST WORRIES</string>
+    <string name="wj_none">No saved worries yet.</string>
+    <string name="wj_plan">Your plan</string>
+    <string name="wj_plan_yes">This is within your control. Do the small step you wrote today, then stop. Once you have acted, you can let the thought go.</string>
+    <string name="wj_plan_part">Do the part that is yours (the small step), and let go of the rest. Make dua and leave the result to Allah.</string>
+    <string name="wj_plan_no">This is outside your control, so more thinking will not change it. Practise letting go: slow breathing, the 5-4-3-2-1 grounding, a short walk, dhikr and dua. Do something absorbing for 20 minutes.</string>
+    <string name="wj_delete">Delete</string>
+</resources>
