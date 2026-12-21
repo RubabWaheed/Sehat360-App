@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <LinearLayout
+            android:id="@+id/rBanner"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp">
+            <ImageView
+                android:id="@+id/rBannerIcon"
+                android:layout_width="28dp" android:layout_height="28dp"
+                android:importantForAccessibility="no" />
+            <TextView
+                android:id="@+id/rLabel"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:layout_marginStart="10dp"
+                android:textColor="?attr/colorPrimary" android:textSize="16sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/rBpm"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:gravity="center" android:textColor="?attr/colorOnSurface"
+            android:textSize="48sp" android:textStyle="bold" />
+        <TextView
+            android:id="@+id/rBigCaption"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="13sp" />
+
+        <com.sehatscan360.app.ui.common.ZoneBarView
+            android:id="@+id/rZone"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/rMessage"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:lineSpacingExtra="3dp" android:textColor="?attr/colorOnSurface" />
+
+
+        <TextView
+            android:id="@+id/rCompare"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:gravity="center"
+            android:textColor="?attr/colorPrimary" android:textSize="13sp" android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/rEmergency"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:background="@color/warningContainer"
+            android:padding="12dp" android:text="@string/emergency_text"
+            android:textColor="@color/onWarning" android:textStyle="bold" android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/rTipsTitle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/what_you_can_do"
+            android:textColor="?attr/colorOnSurface" android:textSize="15sp" android:textStyle="bold" />
+        <LinearLayout
+            android:id="@+id/rTips"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/rDetailsTitle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="@string/result_details_title"
+            android:textColor="?attr/colorOnSurface" android:textSize="15sp" android:textStyle="bold" />
+        <LinearLayout
+            android:id="@+id/rDetails"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" />
+        <TextView
+            android:id="@+id/rQuality"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+
+        <Switch
+            android:id="@+id/swResting"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:minHeight="48dp" android:text="@string/was_resting"
+            android:textColor="?attr/colorOnSurface" />
+        <CheckBox
+            android:id="@+id/cbChest"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/chest_pain"
+            android:textColor="?attr/colorOnSurface" />
+        <TextView
+            android:id="@+id/rExperimental"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+
+        <EditText
+            android:id="@+id/etNote"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:autofillHints="" android:hint="@string/note_hint"
+            android:importantForAutofill="no" android:inputType="textCapSentences" android:maxLines="3" />
+        <Button
+            android:id="@+id/btnShare" style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="end" android:text="@string/share" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/disclaimer" android:textColor="?attr/colorOnSurfaceVariant" android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>
