@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
+
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <uses-feature android:name="android.hardware.sensor.stepcounter" android:required="false" />
+
+    <queries>
+        <intent><action android:name="android.speech.action.RECOGNIZE_SPEECH" /></intent>
+    </queries>
+
+    <application
+        android:name=".SehatApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SehatScan360">
+
+        <activity
+            android:name=".ui.auth.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.auth.LoginActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.auth.SignupActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.auth.ForgotActivity" android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.MainActivity" android:exported="false" />
+        <activity android:name=".ui.scan.HeartScanActivity" android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.scan.ScanHubActivity" android:exported="false" />
+        <activity android:name=".ui.scan.AudioScanActivity" android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.scan.EyelidScanActivity" android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.snapshot.HealthSnapshotActivity" android:exported="false" />
+        <activity android:name=".ui.history.DeletedScansActivity" android:exported="false" />
+        <activity android:name=".ui.about.AboutAiActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminRequestsActivity" android:exported="false" />
+        <activity android:name=".ui.onboarding.OnboardingActivity" android:exported="false" />
+        <activity android:name=".ui.tools.BreathingActivity" android:exported="false"
+            android:screenOrientation="portrait" />
+        <activity android:name=".ui.tools.BmiActivity" android:exported="false" />
+        <activity android:name=".ui.tools.WaterActivity" android:exported="false" />
+        <activity android:name=".ui.tests.ReactionActivity" android:exported="false" />
+        <activity android:name=".ui.tests.BreathHoldActivity" android:exported="false" />
+        <activity android:name=".ui.tests.VisionActivity" android:exported="false" />
+        <activity android:name=".ui.tests.VitalsActivity" android:exported="false" />
+        <activity android:name=".ui.tools.MedicineActivity" android:exported="false" />
+        <activity android:name=".ui.tools.DietActivity" android:exported="false" />
+        <activity android:name=".ui.tools.IngredientActivity" android:exported="false" />
+        <activity android:name=".ui.tools.CalorieActivity" android:exported="false" />
+        <activity android:name=".ui.tools.InfoActivity" android:exported="false" />
+        <activity android:name=".ui.tools.LifeActivity" android:exported="false" />
+        <activity android:name=".ui.history.HistoryActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminAllScansActivity" android:exported="false" />
+        <activity android:name=".ui.tools.FoodCheckActivity" android:exported="false" />
+        <activity android:name=".ui.tools.QuizActivity" android:exported="false" />
+        <activity android:name=".ui.tools.WorryActivity" android:exported="false" />
+        <activity android:name=".ui.tools.MemoryActivity" android:exported="false" />
+        <activity android:name=".ui.tools.AmslerActivity" android:exported="false" />
+        <activity android:name=".ui.tools.BalanceActivity" android:exported="false" />
+        <activity android:name=".ui.tools.StepsActivity" android:exported="false" />
+        <activity android:name=".ui.tools.FoodDiaryActivity" android:exported="false" />
+        <activity android:name=".ui.tools.WorkoutActivity" android:exported="false" />
+        <activity android:name=".ui.tests.HearingActivity" android:exported="false" />
+        <activity android:name=".ui.tools.SymptomActivity" android:exported="false" />
+        <activity android:name=".ui.tools.MedicalIdActivity" android:exported="false" />
+        <activity android:name=".ui.achievements.AchievementsActivity" android:exported="false" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <activity android:name=".ui.admin.AdminActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminUserActivity" android:exported="false" />
+        <activity android:name=".ui.admin.AdminAuditActivity" android:exported="false" />
+        <receiver android:name=".reminder.MedReceiver" android:exported="false" />
+        <receiver android:name=".reminder.BootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="androidx.appcompat.app.AppLocalesMetadataHolderService"
+            android:enabled="false"
+            android:exported="false">
+            <meta-data android:name="autoStoreLocales" android:value="true" />
+        </service>
+    </application>
+</manifest>
